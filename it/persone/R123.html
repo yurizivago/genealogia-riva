@@ -1,0 +1,226 @@
+<!doctype html>
+<html lang="it"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Rodolfo Giovanni Riva — Archivio genealogico della famiglia Riva</title>
+<style>
+:root{--bg:#f4f1ea;--card:#fffdf8;--ink:#2a2620;--muted:#8a8272;--line:#c9c2b4;--gold:#b08d57}
+@media(prefers-color-scheme:dark){:root{--bg:#1a1815;--card:#242019;--ink:#ece7dc;--muted:#9a9284;--line:#4a4335;--gold:#c9a86a}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:-apple-system,Segoe UI,Roboto,sans-serif;
+  line-height:1.62;padding:30px 20px 60px}
+a{color:inherit;text-decoration-color:var(--line);text-underline-offset:2px}
+a:hover{text-decoration-color:var(--gold)}
+h1,h2,h3,h4,h5{font-family:"Iowan Old Style","Palatino Linotype",Palatino,Georgia,serif;line-height:1.25}
+.ord{text-transform:none}
+.kick{font-size:12px;letter-spacing:3px;text-transform:uppercase;color:var(--gold);font-weight:600}
+.wrap{max-width:900px;margin:0 auto}
+.sheet{background:var(--card);border:1px solid var(--line);border-radius:16px;
+  box-shadow:0 10px 40px rgba(0,0,0,.07)}
+.badge{display:inline-block;font-size:11.5px;letter-spacing:.4px;border:1px solid var(--gold);
+  color:var(--gold);border-radius:999px;padding:2px 10px}
+.badge.grezza{border-color:var(--line);color:var(--muted)}
+figure{margin:18px 0}
+figure img{width:100%;height:auto;border:1px solid var(--line);border-radius:8px;display:block;background:#fff}
+.ritratto{max-width:340px;margin:0 auto 22px}
+.trascrizione{background:rgba(176,141,87,.07);border-left:3px solid var(--gold);
+  padding:12px 16px;border-radius:0 8px 8px 0;font-size:14.5px}
+.lingue{display:flex;gap:4px;justify-content:center;font-size:12.5px}
+.topbar .lingue{justify-content:flex-end}
+.lingue a{padding:2px 10px;border:1px solid var(--line);border-radius:999px;text-decoration:none;color:var(--muted)}
+.lingue a:hover{border-color:var(--gold);color:var(--ink)}
+.lingue a.on{background:var(--gold);border-color:var(--gold);color:#fff}
+header .lingue{margin-bottom:14px}
+.avviso{font-size:12.5px;color:var(--muted);margin:0 0 14px;font-style:italic}
+blockquote{border-left:3px solid var(--line);margin:16px 0;padding:2px 16px;color:var(--muted)}
+
+.topbar{max-width:900px;margin:0 auto 18px;display:flex;justify-content:space-between;
+  align-items:center;font-size:13px;color:var(--muted);gap:14px;flex-wrap:wrap}
+article{padding:34px 40px 40px}
+article h1{font-size:34px;margin:0 0 4px}
+.sub{color:var(--muted);font-size:15px;margin:0 0 4px}
+.tit{color:var(--gold);font-size:13.5px;letter-spacing:.6px;text-transform:uppercase;margin:0 0 18px}
+.dati{display:grid;grid-template-columns:max-content 1fr;gap:6px 18px;margin:0 0 26px;
+  padding:18px 20px;background:rgba(176,141,87,.06);border-radius:12px;font-size:14px}
+.dati dt{color:var(--muted);font-size:11.5px;text-transform:uppercase;letter-spacing:.4px;padding-top:3px}
+.dati dd{margin:0}
+article h2{font-size:23px;margin:30px 0 10px;padding-bottom:6px;border-bottom:1px solid var(--line)}
+article h3{font-size:18px;margin:24px 0 8px}
+article h5{font-size:15px;margin:26px 0 6px;color:var(--gold)}
+.vuota{color:var(--muted);font-style:italic}
+.riassunto{margin:0 0 26px;padding:16px 22px;background:var(--card);border:1px solid var(--line);
+  border-left:4px solid var(--gold);border-radius:0 12px 12px 0;font-size:15.5px;line-height:1.7}
+.riassunto p{margin:0}
+.riassunto p:first-child{font-size:16.5px}
+.sez > summary{list-style:none;cursor:pointer;position:relative;outline:none}
+.sez > summary::-webkit-details-marker{display:none}
+.sez > summary::before{content:"▾";position:absolute;left:-20px;top:.55em;font-size:12px;
+  color:var(--muted);transition:transform .15s ease;display:inline-block}
+.sez:not([open]) > summary::before{transform:rotate(-90deg)}
+.sez > summary:hover::before{color:var(--gold)}
+.sez > summary h2,.sez > summary h3,.sez > summary h5{margin-top:26px}
+.sez:not([open]) > summary h2{border-bottom-style:dashed}
+.corpo-sez{margin-left:0}
+@media(max-width:640px){article{padding:24px 20px 30px}.dati{grid-template-columns:1fr;gap:2px 0}
+  .dati dd{margin-bottom:8px}}
+</style></head><body>
+<div class="topbar">
+  <a href="../index.html">‹ Albero genealogico</a>
+  <nav class="lingue"><a class="on" href="../../it/persone/R123.html" hreflang="it" data-l="it">Italiano</a><a class="" href="../../en/persone/R123.html" hreflang="en" data-l="en">English</a><a class="" href="../../es/persone/R123.html" hreflang="es" data-l="es">Español</a><a class="" href="../../fr/persone/R123.html" hreflang="fr" data-l="fr">Français</a><a class="" href="../../de/persone/R123.html" hreflang="de" data-l="de">Deutsch</a></nav>
+  <span><span class="badge">scheda verificata sul libro</span></span>
+  <span><a href="R122.html">‹ precedente</a> · <a href="R124.html">successiva ›</a></span>
+</div>
+<div class="wrap sheet"><article>
+  <h1>Rodolfo Giovanni Riva</h1>
+  <p class="sub">n. 22 giugno 1780 · † 2 gennaio 1827</p>
+  <p class="tit">123</p>
+  
+  <dl class='dati'><dt>Titolo</dt><dd>Conte</dd><dt>Professione</dt><dd>Ufficiale del 1. reggimento svizzero, poi avvocato e presidente del Tribunale di Lugano</dd><dt>Cariche</dt><dd>Primo tenente nel 1. reggimento svizzero capitolato per la Francia (1797)<br>Capitano e capo del partito cisalpino nella Rivoluzione di Lugano (1798)<br>Comandante della compagnia ticinese del 1. Reggimento svizzero (1805–1810)<br>Municipale di Lugano (1811)<br>Sindaco di Lugano (1813–1815)<br>Presidente del Tribunale di I. istanza (distrettuale) di Lugano (1818/1819–1827)</dd><dt>Nascita</dt><dd>22 giugno 1780</dd><dt>Morte</dt><dd>2 gennaio 1827</dd><dt>Padre</dt><dd><a href="R110.html">Antonio Francesco Riva 110</a></dd><dt>Madre</dt><dd><a href="S005.html">Marianna Riva 336</a></dd><dt>Moglie</dt><dd>Chiara Riva 306</dd><dt>Matrimonio</dt><dd>1 dicembre 1809</dd><dt>Figli</dt><dd>Antonio Giovan Battista 128<br>Marianna 129<br>Regina Lucrezia 130<br>Carlotta 131</dd><dt>Fratelli</dt><dd><a href="R119.html">Giovanni Battista 119</a><br><a href="R120.html">Regina Lucrezia 120</a><br><a href="R121.html">Stefano Francesco 121</a><br><a href="R122.html">Carlotta 122</a><br><a href="R124.html">Margherita Francesca 124</a><br><a href="R125.html">Maria Maddalena 125</a><br><a href="R126.html">Giovanni Pietro 126</a></dd><dt>Residenza</dt><dd>Lugano (nel 1809 a dozzina presso il fratello Stefano); un quarto della casa in Verla</dd><dt>Sepoltura</dt><dd>Lugano, chiesa di Sant&#x27;Antonio (sepolcro gentilizio)</dd><dt>Fonte</dt><dd>Storia della famiglia Riva, vol. II, pp. 285–295</dd></dl>
+  <aside class="riassunto"><p><strong>Conte · capitano nella «Rivoluzione di Lugano» (1798) · ufficiale napoleonico · sindaco e presidente del Tribunale di Lugano</strong><br />
+n. 22 giugno 1780, Lugano · † 2 gennaio 1827, Lugano<br />
+figlio di <a href="R110.html">Antonio Francesco Riva 110</a> e <a href="S005.html">Marianna Riva 336</a><br />
+⚭ Chiara Riva 306 (1° dicembre 1809)</p></aside>
+  
+  <figure class="scan"><a href="../../img/II-287.jpg" target="_blank"><img src="../../img/II-287.jpg" loading="lazy" alt=""></a></figure>
+
+<p><em>«123. RODOLFO, 1780-1827. Proprietà: dott. Waldo Riva.»</em></p>
+<details class="sez" open><summary><h2>Biografia</h2></summary><div class="corpo-sez">
+<p>Quinto degli otto figli di <a href="R110.html">Antonio Francesco Riva 110</a> e di <a href="S005.html">Marianna Riva 336</a>, nasce il 22 giugno 1780. Studia nel collegio di S. Antonio — il collegio luganese dei Padri Somaschi — e il 5 dicembre 1790 è accolto quale confratello della Congregazione della SS. Annunziata.</p>
+<p>A diciassette anni prende servizio nel 1. reggimento svizzero, capitolato poi per la Francia, quale primo tenente: comincia così una carriera militare di undici campagne e dodici anni di servizio.</p>
+<p>Con il fratello <a href="R121.html">Stefano Francesco 121</a> è tra i promotori della <strong>rivoluzione luganese del 14-15 febbraio 1798</strong>, della quale è capo del partito cisalpino e capitano. Comanda, con Zaccaria Rè di Sonvico e con Stefano, il drappello di quindici patriotti che nella notte sul 15 febbraio penetra nell'Albergo svizzero fino alle camere dei rappresentanti elvetici Stockmann e Bumann e li fa prigionieri. Complici nel complotto sono i patrioti rifugiatisi a Campione e a Bissone, ai quali si uniscono Giacomo Barca di Bioggio, G. B. Quadri dei Vigotti, Giovanni Reali di Cadro, Zaccaria Rè, Giuseppe e Paolo Galeazzi e il dott. Gerolamo Lepori di Lugano. Il 12 giugno 1799 il Governo provvisorio pone sotto sequestro i suoi beni e quelli di Stefano, insieme a quelli degli altri congiurati.</p>
+<p>Rientrato nei ranghi francesi, è nella 1. mezza brigata elvetica levata dal Direttorio nel 1799 e posta al comando di Massena; dopo la battaglia di Zurigo è capitano nel 1. Reggimento svizzero sotto Napoleone e dal 1805 al 1810 comanda la compagnia ticinese. Guerreggia in Germania, poi ai confini della Spagna; fa parte dell'esercito dell'Ovest destinato a calare in Inghilterra e tiene il mare per molti mesi al comando di una flottiglia (la necrologia ricorda il presidio delle isole di Ré e di Oléron). Incorporato il suo reggimento nell'esercito d'Italia, fa le campagne del Friuli e del regno di Napoli, reprime il brigantaggio nelle montagne di Piacenza e di Parma e opera in Calabria — assedi di Reggio e di Scilla — dove rimane ferito in uno scontro.</p>
+<p>Ottenuto il comando del deposito generale del suo corpo a Torino, ma logorato nella salute «per le lunghe disastrose fatiche militari», chiede e ottiene un onorevole congedo: torna in patria a ventinove anni. Si dedica allora alla scienza legale — era già stato per lungo tempo capitan Relatore nel Consiglio di guerra —, consegue il grado di avvocato ed è chiamato alla presidenza del Tribunale di Lugano, «dove alla scienza, alla giustizia ed alla imparzialità sa accoppiare il disinteresse, lo zelo per l'orfano, l'amore al tapino ed all'oppresso ed il benessere dei cittadini».</p>
+<p>Il 1° dicembre 1809 sposa Chiara Riva 306, figlia del marchese Giacomo 298 e di Chiara Guaita, nata il 3 dicembre 1786; con istromento di cauzione dotale del 1° ottobre 1809 la istituisce usufruttuaria generale, assieme ai figli, se fosse rimasta vedova. Ne ha quattro figli: Antonio Giovan Battista 128, Marianna 129, Regina Lucrezia 130 e Carlotta 131.</p>
+<p>Municipale nel 1811 e <strong>sindaco di Lugano dal 1813 al 1815</strong>, svolge una parte di primo piano negli avvenimenti che portano e seguono la cosiddetta rivoluzione di Giubiasco, il movimento a sfondo democratico di opposizione alle nuove costituzioni decretate nel febbraio 1814 dalla Dieta svizzera radunata a Zurigo. Il 13 settembre 1814, per decisione della Municipalità di Lugano, si porta a Bellinzona con il sacerdote don Filippo Bianchi, ex cappuccino, per indurre il commissario federale col. Sonnenberg e il restaurato Piccolo Consiglio a rimettere in libertà i membri detenuti della Reggenza provvisoria: riesce nell'intento la sera stessa, e fa desistere il Sonnenberg da ogni atto di forza «parlandogli da militare a militare». Ottiene inoltre che il Piccolo Consiglio ordini la convocazione delle assemblee dei circoli per redigere una nuova costituzione.</p>
+<p>È presidente del Tribunale di I. istanza di Lugano; in riconoscimento dei servizi resi alla Comunità di Lugano nella vertenza con i Padri Riformati degli Angeli ottiene la concessione di un diritto di banco nella chiesa di S. Maria dell'Ospitale. È curatore di Felice Bellasi — interdetto il 10 novembre 1824 con decreto del Tribunale di I. istanza per cattiva amministrazione — e in quell'ufficio è poi sostituito dal fratello <a href="R119.html">Giovanni Battista 119</a>; ne segue una lunga contesa, nella quale interviene anche il Consiglio di Stato.</p>
+<p>Muore il 2 gennaio 1827, colpito d'apoplessia, senza lasciare testamento; portato in pompa a S. Antonio, è tumulato nel sepolcro gentilizio. Era in quei giorni elettore del circolo di Lugano e candidato proposto dal collegio elettorale al Gran Consiglio e per il Tribunale di I. istanza. La «Gazzetta Ticinese» del 7 gennaio 1827 ne pubblica un'ampia necrologia.</p>
+<p>La successione — una sostanza netta di lire 66.922 — è assegnata al figlio Antonio 128 quale erede fidecommissario e apre un lungo conflitto fra la vedova Chiara, i cognati <a href="R119.html">Giovanni Battista 119</a> e <a href="R126.html">Pietro 126</a> e i figli ormai maggiorenni, sulla tutela dei minori e sull'amministrazione dei beni.</p>
+<details class="sez" open><summary><h3>Cronologia</h3></summary><div class="corpo-sez">
+<ul>
+<li>1780-06-22: nasce a Lugano</li>
+<li>1790-12-05: studia nel collegio di S. Antonio; è accolto confratello della Congregazione della SS. Annunziata</li>
+<li>1797: a 17 anni, primo tenente nel 1. reggimento svizzero capitolato per la Francia</li>
+<li>1798-02-14/15: capitano e capo del partito cisalpino nella rivoluzione di Lugano; con Zaccaria Rè e <a href="R121.html">Stefano 121</a> cattura all'Albergo svizzero i rappresentanti elvetici Stockmann e Bumann</li>
+<li>1799-06-12: il Governo provvisorio sequestra i suoi beni e quelli di Stefano <em>(p. 285 lo chiama «Rodolfo (122)»: refuso, v. <a href="#refusi-del-libro-sul-numero">Refusi del libro sul numero</a>)</em></li>
+<li>1799: nella 1. mezza brigata elvetica al comando di Massena; capitano dopo la battaglia di Zurigo</li>
+<li>1805–1810: comandante della compagnia ticinese del 1. Reggimento svizzero</li>
+<li>1809: congedato, torna in patria a 29 anni</li>
+<li>1809-04-19: il Municipio risponde alla sua interpellanza sulla taglia sul fuoco — vi è tenuto anche vivendo a dozzina presso <a href="R121.html">Stefano 121</a></li>
+<li>1809-10-01: istromento di cauzione dotale a favore della futura moglie, istituita usufruttuaria generale con i figli in caso di vedovanza</li>
+<li>1809-11-11: rilascia al fratello <a href="R119.html">Giovanni Battista 119</a> la ricevuta di L. 495 a saldo del riscatto del livello sulla Colombera di Genestrerio</li>
+<li>1809-12-01: sposa Chiara Riva 306</li>
+<li>1811: municipale di Lugano</li>
+<li>1813–1815: sindaco di Lugano</li>
+<li>1814-09-13: missione a Bellinzona con don Filippo Bianchi; ottiene dal commissario federale Sonnenberg la liberazione dei membri della Reggenza provvisoria</li>
+<li>1818-02-27: il Consiglio di Stato lo ringrazia per aver conciliato la vertenza fra il Comune di Sessa e gli eredi del fu prevosto Alberti, qualificandolo «Presidente del Tribunale Distrettuale di Lugano»</li>
+<li>1819: presidente del Tribunale di I. istanza <em>(così p. 288; ma la lettera del 27 febbraio 1818 lo dice già presidente, e la necrologia del 1827 parla di un impiego esercitato «da 13 anni in qua», cioè dal 1814 circa)</em></li>
+<li>1824-11-10: Felice Bellasi, di cui è curatore, è interdetto per cattiva amministrazione; gli subentra il fratello <a href="R119.html">Giovanni Battista 119</a></li>
+<li>1825 (primavera): dopo la scomparsa di un'eruzione esantematica, soggiace al primo di tre attacchi d'apoplessia</li>
+<li>1827-01-02: muore d'apoplessia, senza testamento; tumulato a S. Antonio nel sepolcro gentilizio</li>
+<li>1827-01-03: il Municipio ne dà notizia al Consiglio di Stato</li>
+<li>1827-01-07: la «Gazzetta Ticinese» pubblica la necrologia</li>
+<li>1827-07-06: approvato l'inventario successorio; sostanza netta L. 66.922:5:5</li>
+<li>1845-03-11: divisione della sostanza relitta (rogito notaio Giuseppe Reali)</li>
+</ul>
+</div></details><details class="sez" open><summary><h3>Patrimonio</h3></summary><div class="corpo-sez">
+<p>L'inventario successorio, allestito da Pasquale Lucchini e approvato il <strong>6 luglio 1827</strong>, indica una sostanza netta di <strong>lire 66.922, soldi 5 e denari 5</strong>.</p>
+<table>
+<thead>
+<tr>
+<th>Attivo</th>
+<th style="text-align: right;">Stima</th>
+<th style="text-align: right;">Aumenti</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Casa in Verla, 1/4</td>
+<td style="text-align: right;">L. 10.000</td>
+<td style="text-align: right;">+ L. 3.000</td>
+</tr>
+<tr>
+<td>Masseria Genestrè</td>
+<td style="text-align: right;">L. 12.000</td>
+<td style="text-align: right;">+ L. 3.983</td>
+</tr>
+<tr>
+<td>Masseria Genestrè Colombara</td>
+<td style="text-align: right;">L. 9.000</td>
+<td style="text-align: right;">+ L. 4.903</td>
+</tr>
+<tr>
+<td>Sedime casa Colombara</td>
+<td style="text-align: right;">L. 6.000</td>
+<td style="text-align: right;"></td>
+</tr>
+<tr>
+<td>Masseria Besazio</td>
+<td style="text-align: right;">L. 43.000</td>
+<td style="text-align: right;">+ L. 12.226</td>
+</tr>
+<tr>
+<td>Cantina Caprino</td>
+<td style="text-align: right;">L. 2.941</td>
+<td style="text-align: right;"></td>
+</tr>
+<tr>
+<td>Bosco Stabio</td>
+<td style="text-align: right;">L. 1.385</td>
+<td style="text-align: right;"></td>
+</tr>
+<tr>
+<td>Prato Meride</td>
+<td style="text-align: right;">L. 1.440</td>
+<td style="text-align: right;"></td>
+</tr>
+<tr>
+<td>Prato Genestrè</td>
+<td style="text-align: right;">L. 1.410</td>
+<td style="text-align: right;"></td>
+</tr>
+<tr>
+<td>Terra Besazio</td>
+<td style="text-align: right;">L. 1.680</td>
+<td style="text-align: right;"></td>
+</tr>
+</tbody>
+</table>
+<p>Al passivo, le ragioni dotali della vedova di cui al rogito 1° dicembre 1809 (L. 10.000), l'antifatto (L. 5.000) e le gioie promesse <em>ante nuptias</em> (L. 1.500).</p>
+<p>I beni sono assegnati ad Antonio 128, erede fidecommissario. Con istromento dell'11 marzo 1845, rogito notaio Giuseppe Reali, gli eredi procedono alla divisione della sostanza relitta in due parti: la prima, di L. 213.272 cantonali, al figlio avv. Giov. Battista Riva (128), rappresentato con procura da Milano dall'avv. Massimiliano Magatti; la seconda, di L. 59.647:5 + 12.000, «agli eredi fu Emilio Riva» — e comprende per L. 12.000 la casa <em>alias</em> Cusani in Lugano, contrada di Santa Catterina, coerente da una parte con la strada cantonale, dall'altra con l'avv. Pietro Peri e ancora con Antonio Riva (Istituto S. Anna).</p>
+<details class="sez" open><summary><h4>La rivoluzione di Lugano (14-15 febbraio 1798)</h4></summary><div class="corpo-sez">
+<p class="trascrizione">«Rodolfo è uno dei promotori della rivoluzione luganese del 14-15 febbraio 1798, capo del partito cisalpino e capitano. Comanda con Zaccaria Rè di Sonvico e Stefano (121) il drappello di quindici patriotti che nella notte sul 15 febbraio 1798 riesce a penetrare nell'Albergo svizzero, sino nelle camere dei rappresentanti elvetici Stockmann e Bumann ed a farli prigionieri» (<em>Storia della famiglia Riva</em>, vol. II, p. 285)</p>
+</div></details><details class="sez" open><summary><h4>La missione a Bellinzona (13 settembre 1814)</h4></summary><div class="corpo-sez">
+<p>«Per decisione della Municipalità di Lugano si porta a Bellinzona il 13 settembre 1814, con il sacerdote don Filippo Bianchi, ex cappuccino, per indurre il Commissario federale Col. Sonnenberg ed il restaurato Piccolo Consiglio a rimettere in libertà i membri della Reggenza provvisoria, detenuti, e riesce nell'intento la sera stessa. Fa pure desistere il Sonnenberg da ogni atto di forza che possa eccitare maggiormente la popolazione, parlandogli da militare a militare» (<em>Storia della famiglia Riva</em>, vol. II, p. 288)</p>
+</div></details><details class="sez" open><summary><h4>La morte (2 gennaio 1827)</h4></summary><div class="corpo-sez">
+<p>Il giorno seguente il Municipio scrive al Consiglio di Stato: «ieri sera passò a miglior vita in conseguenza d'un colpo d'apoplessia il signor Rodolfo Riva, altro degli elettori del circolo di Lugano, e candidato proposto dal collegio elettorale al Gran Consiglio e per il Tribunale di I. istanza. Nel partecipare al Consiglio di Stato questo infausto avvenimento la Municipalità attende le sue superiori disposizioni perchè, ove lo creda, sia di nuovo convocato il circolo onde passare al rimpiazzo dell'illustre defunto nella sua qualità di elettore» (<em>Storia della famiglia Riva</em>, vol. II, p. 288)</p>
+</div></details><details class="sez" open><summary><h4>La necrologia della «Gazzetta Ticinese» (7 gennaio 1827)</h4></summary><div class="corpo-sez">
+<p>«Fu questi il recentemente tolto ai vivi Illustriss. sig. Conte Rodolfo Riva, Presidente al Tribunale in patria, impiego che da 13 anni in qua esercitava con universale soddisfazione. […] Nato egli in Lugano l'anno 1780, e compiuti con rapidità gli umani studi nel rinnovato collegio de' Padri Somaschi di sua patria, intraprese a scorrere la militare carriera, come a ciò la vivacità del suo spirito lo inclinava; in età d'anni 17 ebbe la carica di primo tenente nel primo reggimento svizzero capitolato colla Francia» (<em>Storia della famiglia Riva</em>, vol. II, p. 293)</p>
+<p>«Dopo finalmente undici campagne e dodici anni di assiduo servizio fu destinato al comando del generale deposito di reclutamento militare in Torino, cui potè soddisfare per poco tempo, poichè debolitata e deteriorata la sua salute dalle fatiche sotto i gravosi vessilli di Marte, fu costretto a chiedere il suo congedo. Il che ottenuto nelle più onorifiche forme si restituì alla patria in età di soli anni 29. […] Dopo la scomparsa nella primavera del 1825 di una eruzione esantematica soggiacque, questo intrepido militare, probo cittadino, ed integerrimo magistrato a tre attacchi di apoplessia, l'ultimo dei quali lo ha funestamente rapito all'affezione de' suoi ammiratori il giorno 2 gennaio 1827» (<em>Storia della famiglia Riva</em>, vol. II, p. 294)</p>
+</div></details><details class="sez" open><summary><h4>La vedova Chiara e la tutela dei figli (1827-1830)</h4></summary><div class="corpo-sez">
+<p>Il 10 gennaio 1827 il Municipio, ritenendo provvisoria la nomina a tutori e curatori dei minori dei sigg. Gio. Batta e Pietro Riva, risolve di aggiungervi anche la vedova Chiara; il 30 gennaio il municipale Giovanni Morosini viene chiamato a sostituirli tutti e tre, e l'8 febbraio — avendo Chiara «ragioni da far valere sulla tutela dell'eredità di Rodolfo» — il Municipio conferma curatore il Morosini. Il 26 luglio 1827 Chiara reclama ancora perché non venne nominata tutrice dei figli come vuole la legge; il 19 settembre il Consiglio di Stato la nomina curatrice della sola figlia minorenne Carlotta 131.</p>
+<p>Il 28 dicembre 1829 il Municipio la denuncia al Consiglio di Stato per mancata presentazione dei conti dei figli minori; il 3 febbraio 1830, visto l'attestato del dott. fisico Giuseppe Tela confermato dal dott. fisico Leoni (soffre di una febbre periodica), le accorda un nuovo termine, ma il 3 marzo i conti sono respinti. Il 15 marzo 1830 <a href="R119.html">Giovanni Battista 119</a>, procuratore dei nipoti Antonio 128 e Marianna 129 — dichiarati maggiorenni con rogito Crispino Lurati del 10 novembre 1829 e sentenza del 9 marzo 1830 —, fa pubblicare una grida che ingiunge a massari e debitori del fu Rodolfo di non pagare nelle mani della madre e già curatrice; il 1° aprile Chiara replica con una contro-grida a tutela delle proprie ragioni dotali e d'usufrutto e di quelle della figlia minorenne Carlotta.</p>
+<p>Nel giugno 1829 Chiara era intanto ricorsa al Gran Consiglio per opporsi al ricorso del cognato <a href="R126.html">Pietro 126</a>, che chiedeva la grazia sovrana del riconoscimento di un figlio naturale avuto nel 1820 da Rosa Cantù: il Gran Consiglio nega la legittimazione. Chiara muore il 2 luglio 1866.</p>
+</div></details><details class="sez" open><summary><h4>Refusi del libro sul numero</h4></summary><div class="corpo-sez">
+<p>In quattro luoghi il libro designa Rodolfo con il numero <strong>122</strong>, che è invece quello della sorella <a href="R122.html">Carlotta 122</a>. Il refuso è certo: il capitolo a lui dedicato si intitola «123. RODOLFO» (p. 285) e il contesto è ogni volta inequivocabile. Nelle citazioni riportate in questa scheda il numero è lasciato com'è stampato, con la correzione fra parentesi quadre.</p>
+<ul>
+<li>p. 285: «il Governo provvisorio pone sotto sequestro i beni di Stefano (121) e di Rodolfo (122 [<em>recte</em> 123])»</li>
+<li>p. 292: «a tutti i massari e debitori del fu Rodolfo (122 [<em>recte</em> 123])»</li>
+<li>p. 300: «Chiara vedova fu conte Rodolfo (122 [<em>recte</em> 123])»</li>
+<li>p. 300: «della parte acquistata dagli eredi fu Rodolfo (122 [<em>recte</em> 123]) del Palazzo in Verla»</li>
+</ul>
+<p>Alla p. 292 anche la vedova è chiamata «la vedova Chiara Riva (122)» e «donna Chiara Riva (122)»: il numero di Chiara Riva 306 è <strong>306</strong>; 122 resta Carlotta.</p>
+<p>Nelle schede il numero è già quello corretto. Restano invece <strong>non</strong> risolti, perché il libro non basta a deciderli: la data d'inizio della presidenza del Tribunale (v. Cronologia, 1819) e l'identità degli «eredi fu Emilio Riva» (v. Patrimonio).</p>
+</div></details></div></details></div></details><details class="sez" open><summary><h2>Documenti</h2></summary><div class="corpo-sez">
+<details class="sez" open><summary><h5>Ricevuta al fratello Giovanni Battista (1809)</h5></summary><div class="corpo-sez">
+<p>Il capitano Rodolfo dichiara di aver ricevuto dal fratello, il consigliere di Stato <a href="R119.html">Giovanni Battista 119</a>, L. 495 cantonali a saldo del riscatto della sua porzione di livello sulla possessione della Colombera a Genestrerio, e libera in perpetuo quel fondo dal canone annuo. Testimoni Carlo Battaglini e Pietro Riva.</p>
+<figure class="scan"><a href="../../img/II-289.jpg" target="_blank"><img src="../../img/II-289.jpg" loading="lazy" alt=""></a></figure>
+
+<p>Didascalia del libro: <em>«Ricevuta 11 novembre 1809 di Rodolfo (123) al fratello Gio. Battista (119)»</em> (p. 289)</p>
+<p>Trascrizione: «Lugano li 11. 9mbre 1809. — Colla presente privata scrittura, che avrà ad aver forza di pubblico giurato Instromento, il Cittad.o Capitano Rodolfo Riva f.[iglio] ex C.te Antonio, g.[erman]o [di] Gio: Batta d[i] Lugano, confessa d'avere avute e ricevute dal Cittad.o Consigliere di Stato Gio: Batta Riva di lui fratello la somma di lire quattrocento novantacinque Cantonali, quali sono in saldo del prezzo di riscatto di quella porzione di livello imposto sulla possessione della Colombera, Territ.o di Genestre[rio], Distretto di Mendrisio, di ragione del prefato Consig.re di Stato Cittad.o Gio: Batta, già spettante al fu di lui Genitore ed al predetto Cittad.o Cap.o Rodolfo toccato nelle divisioni seguite coi suoi fratelli, e consistente nell'annuale prestazione di stajo tre f[ru]mentata, e stajo quattro miglio, il tutto a tenore di quanto prescrive la legge del Gran Consiglio di questo Cantone sulla redenzione delle Decime e Livelli. Mediante poi la osservata delle suddette £. 495 il prenotato Cittad.o Cap.o Rodolfo ha liberato, e libera in perpetuo la suddetta possessione della Colombera da un tale annuo canone, ciò con obbligo di sua persona, e beni in forma, e sotto la rifazione d'ogni danno, e spese, […]. — Rodolfo Riva. — Carlo Battaglini Testimonio. — Pietro Riva Testimonio»</p>
+</div></details><details class="sez" open><summary><h5>Lettera del Consiglio di Stato (1818)</h5></summary><div class="corpo-sez">
+<p>Il Landamanno e Consiglio di Stato ringraziano Rodolfo, presidente del Tribunale distrettuale di Lugano, per aver conciliato la vertenza fra il Comune di Sessa e gli eredi del fu prevosto Alberti — la stessa Sessa verso cui il padre <a href="R110.html">Antonio Francesco 110</a> vantava un credito.</p>
+<figure class="scan"><a href="../../img/II-290.jpg" target="_blank"><img src="../../img/II-290.jpg" loading="lazy" alt=""></a></figure>
+
+<p>Didascalia del libro: <em>«Lettera del Consiglio di Stato a Rodolfo (123) firmata dal landamanno Maggi e dal segretario V. Dalberti»</em> (p. 290)</p>
+<p>Trascrizione: «N. 3240. Bellinzona, 27 Febbrajo 1818. — Il Landamanno, e Consiglio di Stato della Repubblica e Cantone del Ticino. — Al Molto Illustre Sig.r Rodolfo Riva, Presidente del Tribunale Distrettuale di Lugano. — Abbiamo sentito con piacere dal di Lei foglio di jeri l'altro, che la vertenza agitata tra il Comune di Sessa, e gli Eredi del fu Prevosto Alberti sia stata col di Lei mezzo conciliata. Esternandole la nostra piena soddisfazione per un tale risultamento della di Lei opera, la salutiamo distintamente. — Pel Consiglio di Stato, Il Landamano Reggente Maggi. — Il Segretario di Stato V. Dalberti»</p></div></details></div></details>
+</article></div>
+<script>try{document.querySelectorAll('.lingue a').forEach(a=>a.addEventListener('click',()=>localStorage.setItem('lang',a.dataset.l)))}catch(e){}</script></body></html>

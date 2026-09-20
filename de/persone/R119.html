@@ -1,0 +1,135 @@
+<!doctype html>
+<html lang="de"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Giovanni Battista Riva — Genealogisches Archiv der Familie Riva</title>
+<style>
+:root{--bg:#f4f1ea;--card:#fffdf8;--ink:#2a2620;--muted:#8a8272;--line:#c9c2b4;--gold:#b08d57}
+@media(prefers-color-scheme:dark){:root{--bg:#1a1815;--card:#242019;--ink:#ece7dc;--muted:#9a9284;--line:#4a4335;--gold:#c9a86a}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:-apple-system,Segoe UI,Roboto,sans-serif;
+  line-height:1.62;padding:30px 20px 60px}
+a{color:inherit;text-decoration-color:var(--line);text-underline-offset:2px}
+a:hover{text-decoration-color:var(--gold)}
+h1,h2,h3,h4,h5{font-family:"Iowan Old Style","Palatino Linotype",Palatino,Georgia,serif;line-height:1.25}
+.ord{text-transform:none}
+.kick{font-size:12px;letter-spacing:3px;text-transform:uppercase;color:var(--gold);font-weight:600}
+.wrap{max-width:900px;margin:0 auto}
+.sheet{background:var(--card);border:1px solid var(--line);border-radius:16px;
+  box-shadow:0 10px 40px rgba(0,0,0,.07)}
+.badge{display:inline-block;font-size:11.5px;letter-spacing:.4px;border:1px solid var(--gold);
+  color:var(--gold);border-radius:999px;padding:2px 10px}
+.badge.grezza{border-color:var(--line);color:var(--muted)}
+figure{margin:18px 0}
+figure img{width:100%;height:auto;border:1px solid var(--line);border-radius:8px;display:block;background:#fff}
+.ritratto{max-width:340px;margin:0 auto 22px}
+.trascrizione{background:rgba(176,141,87,.07);border-left:3px solid var(--gold);
+  padding:12px 16px;border-radius:0 8px 8px 0;font-size:14.5px}
+.lingue{display:flex;gap:4px;justify-content:center;font-size:12.5px}
+.topbar .lingue{justify-content:flex-end}
+.lingue a{padding:2px 10px;border:1px solid var(--line);border-radius:999px;text-decoration:none;color:var(--muted)}
+.lingue a:hover{border-color:var(--gold);color:var(--ink)}
+.lingue a.on{background:var(--gold);border-color:var(--gold);color:#fff}
+header .lingue{margin-bottom:14px}
+.avviso{font-size:12.5px;color:var(--muted);margin:0 0 14px;font-style:italic}
+blockquote{border-left:3px solid var(--line);margin:16px 0;padding:2px 16px;color:var(--muted)}
+
+.topbar{max-width:900px;margin:0 auto 18px;display:flex;justify-content:space-between;
+  align-items:center;font-size:13px;color:var(--muted);gap:14px;flex-wrap:wrap}
+article{padding:34px 40px 40px}
+article h1{font-size:34px;margin:0 0 4px}
+.sub{color:var(--muted);font-size:15px;margin:0 0 4px}
+.tit{color:var(--gold);font-size:13.5px;letter-spacing:.6px;text-transform:uppercase;margin:0 0 18px}
+.dati{display:grid;grid-template-columns:max-content 1fr;gap:6px 18px;margin:0 0 26px;
+  padding:18px 20px;background:rgba(176,141,87,.06);border-radius:12px;font-size:14px}
+.dati dt{color:var(--muted);font-size:11.5px;text-transform:uppercase;letter-spacing:.4px;padding-top:3px}
+.dati dd{margin:0}
+article h2{font-size:23px;margin:30px 0 10px;padding-bottom:6px;border-bottom:1px solid var(--line)}
+article h3{font-size:18px;margin:24px 0 8px}
+article h5{font-size:15px;margin:26px 0 6px;color:var(--gold)}
+.vuota{color:var(--muted);font-style:italic}
+.riassunto{margin:0 0 26px;padding:16px 22px;background:var(--card);border:1px solid var(--line);
+  border-left:4px solid var(--gold);border-radius:0 12px 12px 0;font-size:15.5px;line-height:1.7}
+.riassunto p{margin:0}
+.riassunto p:first-child{font-size:16.5px}
+.sez > summary{list-style:none;cursor:pointer;position:relative;outline:none}
+.sez > summary::-webkit-details-marker{display:none}
+.sez > summary::before{content:"▾";position:absolute;left:-20px;top:.55em;font-size:12px;
+  color:var(--muted);transition:transform .15s ease;display:inline-block}
+.sez:not([open]) > summary::before{transform:rotate(-90deg)}
+.sez > summary:hover::before{color:var(--gold)}
+.sez > summary h2,.sez > summary h3,.sez > summary h5{margin-top:26px}
+.sez:not([open]) > summary h2{border-bottom-style:dashed}
+.corpo-sez{margin-left:0}
+@media(max-width:640px){article{padding:24px 20px 30px}.dati{grid-template-columns:1fr;gap:2px 0}
+  .dati dd{margin-bottom:8px}}
+</style></head><body>
+<div class="topbar">
+  <a href="../index.html">‹ Stammbaum</a>
+  <nav class="lingue"><a class="" href="../../it/persone/R119.html" hreflang="it" data-l="it">Italiano</a><a class="" href="../../en/persone/R119.html" hreflang="en" data-l="en">English</a><a class="" href="../../es/persone/R119.html" hreflang="es" data-l="es">Español</a><a class="" href="../../fr/persone/R119.html" hreflang="fr" data-l="fr">Français</a><a class="on" href="../../de/persone/R119.html" hreflang="de" data-l="de">Deutsch</a></nav>
+  <span><span class="badge">am Buch überprüfter Eintrag</span></span>
+  <span><a href="S005.html">‹ vorherige</a> · <a href="R120.html">nächste ›</a></span>
+</div>
+<div class="wrap sheet"><article>
+  <h1>Giovanni Battista Riva</h1>
+  <p class="sub">geb. 18 Juli 1773 · † 29 September 1834</p>
+  <p class="tit">119</p>
+  
+  <dl class='dati'><dt>Titel</dt><dd>Conte</dd><dt>Beruf</dt><dd>possidente<br>politico<br>militare</dd><dt>Ämter</dt><dd>Capitano comandante del Corpo dei volontari di Lugano (1797)<br>Segretario del Comune di Lugano (1801)<br>Membro del Governo provvisorio del Cantone Ticino (1802)<br>Deputato al Gran Consiglio (1803–1815)<br>Membro del Piccolo Consiglio / Consigliere di Stato (1809)<br>Sindaco di Lugano (1818–1821)<br>Deputato alla Dieta federale (1831–1833)</dd><dt>Auszeichnungen</dt><dd>Decorazione del Giglio (Francia, 1814)</dd><dt>Geburt</dt><dd>18 Juli 1773</dd><dt>Tod</dt><dd>29 September 1834</dd><dt>Vater</dt><dd><a href="R110.html">Antonio Francesco Riva 110</a></dd><dt>Mutter</dt><dd><a href="S005.html">Marianna Riva 336</a></dd><dt>Kinder</dt><dd>Marianna 127</dd><dt>Geschwister</dt><dd><a href="R120.html">Regina Lucrezia 120</a><br><a href="R121.html">Stefano Francesco 121</a><br><a href="R122.html">Carlotta 122</a><br><a href="R123.html">Rodolfo Giovanni 123</a><br><a href="R124.html">Margherita Francesca 124</a><br><a href="R125.html">Maria Maddalena 125</a><br><a href="R126.html">Giovanni Pietro 126</a></dd><dt>Wohnsitz</dt><dd>Lugano, Contrada di Verla</dd><dt>Grabstätte</dt><dd>Lugano, chiesa di Santa Marta</dd><dt>Quelle</dt><dd>Storia della famiglia Riva, vol. II, pp. 252–266</dd></dl>
+  <aside class="riassunto"><p><strong>Graf · Stadtpräsident von Lugano · Staatsrat · Wohltäter des Spitals</strong><br />
+geb. 18. Juli 1773, Lugano · † 29. September 1834, Lugano<br />
+erstgeborener Sohn von <a href="R110.html">Antonio Francesco Riva 110</a> und <a href="S005.html">Marianna Riva 336</a><br />
+uneheliche Tochter: Marianna 127 (von Maria Frolli)</p></aside>
+  
+  <figure class="scan"><a href="../../img/II-253.jpg" target="_blank"><img src="../../img/II-253.jpg" loading="lazy" alt=""></a></figure>
+
+<p><em>Graf G.B. Riva, Wohltäter des Spitals, Stadtpräsident von Lugano, 1773–1834</em>. Das Gemälde befindet sich im Museo d'Arte della Svizzera italiana (Lugano). Eigentum: Riva</p>
+<details class="sez" open><summary><h2>Biografie</h2></summary><div class="corpo-sez">
+<p>Als Erstgeborener von <a href="R110.html">Antonio Francesco Riva 110</a> und <a href="S005.html">Marianna Riva 336</a> ist er die herausragende Persönlichkeit seiner Generation: Militär, Magistrat und langjähriger gemässigter Politiker, ein Protagonist der Jahre, die vom Ancien Régime zum Kanton Tessin führten.</p>
+<p>Als Externer des Collegio di Sant'Antonio (April 1783) wird er am 17. Dezember als Mitbruder in die Kongregation der Santissima Annunziata aufgenommen. Am 28. Juni 1797 wird er zum Hauptmann und Kommandanten des Freiwilligenkorps der Gemeinde Lugano ernannt; 1798 steht er auf der Liste der Jakobiner und befehligt den Platz von Bissone, als Lugano von den Cisalpinen überrascht wird. 1799 kämpft er mit den Cisalpinen in Mendrisio, und das Haus Riva gehört bei der Plünderung zu den am schwersten verwüsteten («Die Familien Agnelli, Capra, Lepori und Riva bieten ein ziemlich unheilvolles Bild von der Wut dieser Furien […]. Diese drei letzten Familien hatten, nach einer Plünderung, die ihre Häuser in einen Zustand versetzt, in dem sie kaum noch bewohnbar sind, den betrüblichen Anblick, […] jenen Teil ihres Vermögens zerrissen zu sehen, den ihre Plünderer nicht wegschaffen konnten», <em>Storia della famiglia Riva</em>, Bd. II, S. 254)</p>
+<p>In die Heimat zurückgekehrt, ist er Sekretär der Gemeinde Lugano (1801), dann Mitglied der Provisorischen Regierung (27. September 1802) und, nach der napoleonischen Mediationsakte, Abgeordneter im Grossen Rat (1803–1815) sowie Mitglied des Kleinen Rats und Staatsrat (1809). 1814 wird ihm vom Bruder des Königs von Frankreich die Lilien-Dekoration verliehen.</p>
+<p>Von 1818 bis 1821 Stadtpräsident von Lugano, verwaltet er das Ehrwürdige Spital von Santa Maria und leiht der Gemeinde wiederholt hohe Summen, deren grosser Gläubiger er bis zu seinem Tod bleibt. Als Gemässigter gründet er 1830 in Bellinzona mit den Anwälten Dotti, Molo und Reali die Zeitung «L'Iride»; von 1831 bis 1833 ist er Abgeordneter in der Eidgenössischen Tagsatzung. Unverheiratet, hatte er mit der Dienstmagd Maria Frolli eine uneheliche Tochter, Marianna 127, geboren am 22. Februar 1817.</p>
+<p>Von «einer unbezwingbaren Krankheit» heimgesucht, zieht er sich im April 1834 von seinen Ämtern zurück und stirbt am 29. September 1834. Er ist in Santa Marta in Lugano beigesetzt; dem Spital vermacht er 9.600 Lire.</p>
+<details class="sez" open><summary><h3>Chronologie</h3></summary><div class="corpo-sez">
+<ul>
+<li>1773-07-18: geboren in Lugano</li>
+<li>1783: Externer des Collegio di Sant'Antonio; Mitbruder der Santissima Annunziata</li>
+<li>1797-06-28: Hauptmann und Kommandant des Freiwilligenkorps von Lugano</li>
+<li>1798: auf der Liste der Jakobiner; befehligt den Platz von Bissone</li>
+<li>1799: kämpft mit den Cisalpinen in Mendrisio; das Haus Riva wird geplündert</li>
+<li>1801: Sekretär der Gemeinde Lugano</li>
+<li>1802-09-27: Mitglied der Provisorischen Regierung</li>
+<li>1803–1815: Abgeordneter im Grossen Rat</li>
+<li>1809: Mitglied des Kleinen Rats (Staatsrat)</li>
+<li>1814: Verleihung der Lilien-Dekoration</li>
+<li>1817-02-22: Geburt der unehelichen Tochter Marianna 127 von Maria Frolli</li>
+<li>1818–1821: Stadtpräsident von Lugano</li>
+<li>1830: gründet in Bellinzona die Zeitung «L'Iride»</li>
+<li>1831–1833: Abgeordneter in der Eidgenössischen Tagsatzung</li>
+<li>1834-07-18: verfasst sein Testament</li>
+<li>1834-09-29: stirbt in Lugano; beigesetzt in Santa Marta; vermacht dem Spital 9.600 Lire</li>
+</ul>
+</div></details><details class="sez" open><summary><h3>Vermögen</h3></summary><div class="corpo-sez">
+<p>Bei seinem Tod schätzt das Inventar (8. Oktober 1834, Notar Dr. Crispino Lurati) das Vermögen auf L. 415.575 — davon Kapitalien und Forderungen für L. 277.980, grösstenteils Darlehen an die Gemeinde Lugano — mit Besitzungen in Verla, in Bioggio («Il Chiosone», Gutshof an der Barca), in Caprino, Cademario und an der Colombera. Alleinerbe ist sein Bruder <a href="R121.html">Stefano 121</a>, mit Nutzniessung für die Tochter Marianna 127. Unter den Vermächtnissen: L. 9.600 an das Spital von Lugano, L. 3.000 an die Magd Maria Frolli (Mutter der unehelichen Tochter), L. 14.000 an die Schwester <a href="R124.html">Margherita 124</a>.</p>
+</div></details></div></details><details class="sez" open><summary><h2>Dokumente</h2></summary><div class="corpo-sez">
+<details class="sez" open><summary><h5>Brief des Regierungskommissärs (1808)</h5></summary><div class="corpo-sez">
+<p>Der Regierungskommissär des Kantons Tessin im Bezirk Lugano schreibt «an den Bürger Ex-Graf Gio. Batta Riva» wegen des Streits mit der ehemaligen Herrschaft <strong>Mauensee</strong> (Kanton Luzern).</p>
+<figure class="scan"><a href="../../img/II-255.jpg" target="_blank"><img src="../../img/II-255.jpg" loading="lazy" alt=""></a></figure>
+
+<p class="trascrizione">«Schweizerische Eidgenossenschaft. Kanton Tessin. Der Regierungskommissär im Bezirk Lugano. — An den Bürger Ex-Graf Gio. Batta Riva. — Ich übersende Euch hierbei Abschrift der Antwort, die die Regierung des Kantons Luzern unserem Kleinen Rat in Bezug auf den bekannten, zwischen Euch und den jetzigen Auftraggebern Riva mit der ehemaligen Herrschaft Mauensee schwebenden Streit erteilt hat, und bitte Euch, mir den Empfang zu bestätigen. Gruss und Hochachtung. Der Regierungskommissär [Unterschrift]. — Lugano, 28. Oktober 1808»</p>
+</div></details><details class="sez" open><summary><h5>Verleihung der Lilien-Dekoration (1814)</h5></summary><div class="corpo-sez">
+<p>Der Ritterhauptmann F. Bianchi teilt Giovanni Battista die Verleihung der Dekoration der «Lilie» durch S.K.H. Monsieur, den Bruder des Königs von Frankreich, mit.</p>
+<figure class="scan"><a href="../../img/II-258.jpg" target="_blank"><img src="../../img/II-258.jpg" loading="lazy" alt=""></a></figure>
+
+<p class="trascrizione">«Zürich, den ersten Dezember 1814. — Erlauchtester Herr Graf und Staatsrat! Da einige Personen aus den vornehmsten Familien der Schweiz von S.M. dem König von Frankreich oder [von den] Königlichen Prinzen die Lilien-Dekoration erhalten und erlangt haben, war ich so kühn, es auf mich zu nehmen, dieselbe Gunst für einige Herren des Kantons Tessin und für Euer Erlauchtestes Gnaden namentlich zu erbitten. S.K.H. Monsieur, der Bruder des Königs, an den meine Bitte durch einige meiner Bekannten gerichtet wurde, geruhte sie zu gewähren, und ich habe heute die grösste Ehre und Freude, ihm das gebührende Patentschreiben zusammen mit der Dekoration zu übersenden. Die Lilien-Dekoration ist zwar kein Ritterorden, aber immer ein Ehrenzeichen, das S.M. als Belohnung für gewisse Dienste verleiht; alle Prinzen, Marschälle, Offiziere und der Adel tragen sie, und dieses Erkennungszeichen kann in allen Ländern nur als Empfehlung dienen. Verzeiht die Freiheit, die ich mir genommen habe, und seid überzeugt, dass mein einziges Ziel war, sie Männern zu verschaffen, die in der Lage sind, sie mit Ehren zu tragen […]. — Ergebenster Gehorsamster Diener F. Bianchi, Hauptmann, Ritter der Ehrenlegion, mit der Lilie dekoriert»</p>
+</div></details><details class="sez" open><summary><h5>Beschluss des Kleinen Rats — Tausch mit den Somasker-Patres (1815)</h5></summary><div class="corpo-sez">
+<p>Staatsrat Riva erhält die Erlaubnis, den Somasker-Patres den Mehrbetrag eines Grundstückstauschs zu bezahlen.</p>
+<figure class="scan"><a href="../../img/II-260.jpg" target="_blank"><img src="../../img/II-260.jpg" loading="lazy" alt=""></a></figure>
+
+<p class="trascrizione">«Auszug aus den Protokollen der Beratungen des Kleinen Rats des Kantons Tessin. Sitzung vom 2. März 1815. Vizepräsidium des Rats Zeglio. — Nach Einsicht in die gestrige Bittschrift des Bürgers Staatsrats Gio. Batta Riva von Lugano, mit der er bittet, den Patres Somaskern von Lugano den Mehrbetrag eines zwischen ihm und den genannten Patres Somaskern erfolgten Grundstückstauschs bezahlen zu dürfen, dessen Betrag er bisher kraft der Verfügung des Regierungsbeschlusses vom 16. Februar 1811 Nr. 2874 zurückbehalten hat; beschliesst der Kleine Rat, nach Einsicht in den genannten Beschluss: Dem Bittsteller wird gestattet, die genannte Zahlung an die Patres Somasker von Lugano zu leisten. Diese haben die aus der Zahlung sich ergebende Summe im Kanton sicher anzulegen und der Regierung diese Anlage nachzuweisen […]. Für den gleichlautenden Auszug, Bellinzona, den 2. März 1815. Der Staatssekretär B. Pellegrini»</p>
+</div></details><details class="sez" open><summary><h5>Quittung des Spitals S. Maria, unterzeichnet vom Stadtpräsidenten G. B. Riva (1820)</h5></summary><div class="corpo-sez">
+<p>Als Stadtpräsident verwaltet G. B. Riva das Ehrwürdige Spital S. Maria von Lugano und unterzeichnet die Quittung über ein Vermächtnis aus der Erbschaft Bellasi.</p>
+<figure class="scan"><a href="../../img/II-261.jpg" target="_blank"><img src="../../img/II-261.jpg" loading="lazy" alt=""></a></figure>
+
+<p class="trascrizione">«Lugano, den 4. November 1820. — Die Gemeindeverwaltung des Ehrw. Spitals S. Maria von Lugano, und in ihrem Namen der Herr Stadtpräsident Graf D. Giovanni Battista Riva, erklärt, vom Erlauchtesten Herrn Giulio Bellasi, im Namen der Erben des verstorbenen Erlauchtesten Herrn D. Pietro Bellasi von Lugano, in guten Goldmünzen […] die Summe von dreitausendachthundertsiebenundachtzig Lire und sechzehn Soldi (£ 3887.16) […] zur Begleichung der letzten Rate des dem genannten Ehrwürdigen Spital S. Maria hinterlassenen Vermächtnisses erhalten und tatsächlich empfangen zu haben […]. Und zu Urkund. Für die Gemeindeverwaltung, der Stadtpräsident G. B. Riva»</p></div></details></div></details>
+</article></div>
+<script>try{document.querySelectorAll('.lingue a').forEach(a=>a.addEventListener('click',()=>localStorage.setItem('lang',a.dataset.l)))}catch(e){}</script></body></html>

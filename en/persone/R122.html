@@ -1,0 +1,105 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Carlotta Riva — Riva Family Genealogical Archive</title>
+<style>
+:root{--bg:#f4f1ea;--card:#fffdf8;--ink:#2a2620;--muted:#8a8272;--line:#c9c2b4;--gold:#b08d57}
+@media(prefers-color-scheme:dark){:root{--bg:#1a1815;--card:#242019;--ink:#ece7dc;--muted:#9a9284;--line:#4a4335;--gold:#c9a86a}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:-apple-system,Segoe UI,Roboto,sans-serif;
+  line-height:1.62;padding:30px 20px 60px}
+a{color:inherit;text-decoration-color:var(--line);text-underline-offset:2px}
+a:hover{text-decoration-color:var(--gold)}
+h1,h2,h3,h4,h5{font-family:"Iowan Old Style","Palatino Linotype",Palatino,Georgia,serif;line-height:1.25}
+.ord{text-transform:none}
+.kick{font-size:12px;letter-spacing:3px;text-transform:uppercase;color:var(--gold);font-weight:600}
+.wrap{max-width:900px;margin:0 auto}
+.sheet{background:var(--card);border:1px solid var(--line);border-radius:16px;
+  box-shadow:0 10px 40px rgba(0,0,0,.07)}
+.badge{display:inline-block;font-size:11.5px;letter-spacing:.4px;border:1px solid var(--gold);
+  color:var(--gold);border-radius:999px;padding:2px 10px}
+.badge.grezza{border-color:var(--line);color:var(--muted)}
+figure{margin:18px 0}
+figure img{width:100%;height:auto;border:1px solid var(--line);border-radius:8px;display:block;background:#fff}
+.ritratto{max-width:340px;margin:0 auto 22px}
+.trascrizione{background:rgba(176,141,87,.07);border-left:3px solid var(--gold);
+  padding:12px 16px;border-radius:0 8px 8px 0;font-size:14.5px}
+.lingue{display:flex;gap:4px;justify-content:center;font-size:12.5px}
+.topbar .lingue{justify-content:flex-end}
+.lingue a{padding:2px 10px;border:1px solid var(--line);border-radius:999px;text-decoration:none;color:var(--muted)}
+.lingue a:hover{border-color:var(--gold);color:var(--ink)}
+.lingue a.on{background:var(--gold);border-color:var(--gold);color:#fff}
+header .lingue{margin-bottom:14px}
+.avviso{font-size:12.5px;color:var(--muted);margin:0 0 14px;font-style:italic}
+blockquote{border-left:3px solid var(--line);margin:16px 0;padding:2px 16px;color:var(--muted)}
+
+.topbar{max-width:900px;margin:0 auto 18px;display:flex;justify-content:space-between;
+  align-items:center;font-size:13px;color:var(--muted);gap:14px;flex-wrap:wrap}
+article{padding:34px 40px 40px}
+article h1{font-size:34px;margin:0 0 4px}
+.sub{color:var(--muted);font-size:15px;margin:0 0 4px}
+.tit{color:var(--gold);font-size:13.5px;letter-spacing:.6px;text-transform:uppercase;margin:0 0 18px}
+.dati{display:grid;grid-template-columns:max-content 1fr;gap:6px 18px;margin:0 0 26px;
+  padding:18px 20px;background:rgba(176,141,87,.06);border-radius:12px;font-size:14px}
+.dati dt{color:var(--muted);font-size:11.5px;text-transform:uppercase;letter-spacing:.4px;padding-top:3px}
+.dati dd{margin:0}
+article h2{font-size:23px;margin:30px 0 10px;padding-bottom:6px;border-bottom:1px solid var(--line)}
+article h3{font-size:18px;margin:24px 0 8px}
+article h5{font-size:15px;margin:26px 0 6px;color:var(--gold)}
+.vuota{color:var(--muted);font-style:italic}
+.riassunto{margin:0 0 26px;padding:16px 22px;background:var(--card);border:1px solid var(--line);
+  border-left:4px solid var(--gold);border-radius:0 12px 12px 0;font-size:15.5px;line-height:1.7}
+.riassunto p{margin:0}
+.riassunto p:first-child{font-size:16.5px}
+.sez > summary{list-style:none;cursor:pointer;position:relative;outline:none}
+.sez > summary::-webkit-details-marker{display:none}
+.sez > summary::before{content:"▾";position:absolute;left:-20px;top:.55em;font-size:12px;
+  color:var(--muted);transition:transform .15s ease;display:inline-block}
+.sez:not([open]) > summary::before{transform:rotate(-90deg)}
+.sez > summary:hover::before{color:var(--gold)}
+.sez > summary h2,.sez > summary h3,.sez > summary h5{margin-top:26px}
+.sez:not([open]) > summary h2{border-bottom-style:dashed}
+.corpo-sez{margin-left:0}
+@media(max-width:640px){article{padding:24px 20px 30px}.dati{grid-template-columns:1fr;gap:2px 0}
+  .dati dd{margin-bottom:8px}}
+</style></head><body>
+<div class="topbar">
+  <a href="../index.html">‹ Family tree</a>
+  <nav class="lingue"><a class="" href="../../it/persone/R122.html" hreflang="it" data-l="it">Italiano</a><a class="on" href="../../en/persone/R122.html" hreflang="en" data-l="en">English</a><a class="" href="../../es/persone/R122.html" hreflang="es" data-l="es">Español</a><a class="" href="../../fr/persone/R122.html" hreflang="fr" data-l="fr">Français</a><a class="" href="../../de/persone/R122.html" hreflang="de" data-l="de">Deutsch</a></nav>
+  <span><span class="badge">record verified against the book</span></span>
+  <span><a href="R121.html">‹ previous</a> · <a href="R123.html">next ›</a></span>
+</div>
+<div class="wrap sheet"><article>
+  <h1>Carlotta Riva</h1>
+  <p class="sub">b. 25 February 1779</p>
+  <p class="tit">122</p>
+  
+  <dl class='dati'><dt>Title</dt><dd>Contessa</dd><dt>Born</dt><dd>25 February 1779</dd><dt>Father</dt><dd><a href="R110.html">Antonio Francesco Riva 110</a></dd><dt>Mother</dt><dd><a href="S005.html">Marianna Riva 336</a></dd><dt>Husband</dt><dd>Francesco Saverio Riva 168<br>Carlo Riva 170</dd><dt>Marriage</dt><dd>1806-06-08<br>1831-09-21</dd><dt>Children</dt><dd>Erminia (monaca delle Agostiniane)</dd><dt>Siblings</dt><dd><a href="R119.html">Giovanni Battista 119</a><br><a href="R120.html">Regina Lucrezia 120</a><br><a href="R121.html">Stefano Francesco 121</a><br><a href="R123.html">Rodolfo Giovanni 123</a><br><a href="R124.html">Margherita Francesca 124</a><br><a href="R125.html">Maria Maddalena 125</a><br><a href="R126.html">Giovanni Pietro 126</a></dd><dt>Residence</dt><dd>Genestrerio</dd><dt>Source</dt><dd>Storia della famiglia Riva, vol. II, pp. 284–285</dd></dl>
+  <aside class="riassunto"><p><strong>Countess Riva · separated from her first husband, marries her brother-in-law as her second husband</strong><br />
+b. 25 February 1779<br />
+daughter of <a href="R110.html">Antonio Francesco Riva 110</a> and <a href="S005.html">Marianna Riva 336</a><br />
+⚭ 1. Francesco Saverio Riva 168 (8 June 1806)<br />
+⚭ 2. Carlo Riva 170 (21 September 1831)</p></aside>
+  
+  <details class="sez" open><summary><h2>Biography</h2></summary><div class="corpo-sez">
+<p>Fourth of the eight children of <a href="R110.html">Antonio Francesco Riva 110</a> and <a href="S005.html">Marianna Riva 336</a>, she was born on 25 February 1779.</p>
+<p>On 8 June 1806 she married her first cousin Francesco Saverio Riva 168, son of Francesco Saverio Riva 114 and Maddalena Riva 409 (daughter of the nobleman Giulio). By will her father had settled on her as dowry a <em>schelba</em> of 4,000 lire, of which 2,000 were paid to her on account by her brothers on the very day of the wedding.</p>
+<p>The agreement with her husband did not last: already in the autumn of 1806 she left his home and took refuge with her brother <a href="R119.html">Giovanni Battista 119</a>. On 29 October 1806 the latter asked the Municipality of Lugano for authorisation for Carlotta, separated from her husband, to give him power of attorney to pursue her claims before the courts; in the absence of their uncle Raffaele 115 he asked that Giacomo 298 and Giorgio 303 be appointed. The Municipality granted the authorisation.</p>
+<p>She lived at Genestrerio. In poor health, she received from her brother <a href="R126.html">Pietro 126</a> a letter urging her to look after herself; Giovanni Battista too was ill. Her daughter Erminia, born during the first marriage to spouses already separated, was an Augustinian nun. In Giovanni Battista's will there is a bequest of 720 lire «to the nieces Maddalena and Erminia of Carlotta».</p>
+<p>Her first husband having died, on 21 September 1831 she married as her second husband her brother-in-law Carlo Riva 170.</p>
+<details class="sez" open><summary><h3>Chronology</h3></summary><div class="corpo-sez">
+<ul>
+<li>1779-02-25: born</li>
+<li>1806-06-08: marries Francesco Saverio Riva 168; her brothers pay her 2,000 lire on account of the <em>scherpa</em> (trousseau) of 4,000</li>
+<li>1806 (autumn): leaves her husband and takes refuge with her brother <a href="R119.html">Giovanni Battista 119</a></li>
+<li>1806-10-29: Giovanni Battista asks the Municipality of Lugano to authorise her to give power of attorney against her husband; the authorisation is granted <em>(p. 259 of the book gives 23 October and Giacomo (307))</em></li>
+<li>1831-09-21: marries as her second husband Carlo Riva 170</li>
+</ul>
+<details class="sez" open><summary><h4>Dowry</h4></summary><div class="corpo-sez">
+<p>«By a will made a few days before his death, received by the notary Vegezzi, her father had settled on her as dowry a <em>schelba</em> of 4,000 lire, of which 2,000 lire were paid to her on account by her brothers on 8 June 1806» (<em>Storia della famiglia Riva</em>, vol. II, p. 284)</p>
+</div></details><details class="sez" open><summary><h4>The separation from her first husband</h4></summary><div class="corpo-sez">
+<p>«At odds with her husband already in the autumn of 1806, she left his home and took refuge with her brother Giov. Batt. (119). On 29 October 1806 G. B. Riva (119) asks the Municipality of Lugano for authorisation, so that Carlotta, separated from her husband Francesco Saverio, may give him power of attorney to pursue before the courts the claims supporting her case against her consort, which is possible only with the concurrence of two of her close brothers-in-law. In the absence of Raffaele (115), he asks that Giacomo (298) and Giorgio (303) be appointed. The Municipality grants the authorisation» (<em>Storia della famiglia Riva</em>, vol. II, pp. 284-285)</p>
+</div></details><details class="sez" open><summary><h4>Her health and her daughter Erminia</h4></summary><div class="corpo-sez">
+<p>«In poor health, her brother Pietro (126) writes to her "if you continue to spend the last days of your life in ill health, it seems to me that this is neither prudent nor much in keeping with what God prescribes for us, namely to live as long as we can, and as well as we can". Her brother Giobatta (119) is also ill. Her daughter Erminia, born during the first marriage to spouses who were separated, is an Augustinian nun. Her first husband, Francesco Saverio (168), having died, on 21 September 1831 she married Carlo Riva (170), her brother-in-law» (<em>Storia della famiglia Riva</em>, vol. II, p. 285)</p></div></details></div></details></div></details>
+</article></div>
+<script>try{document.querySelectorAll('.lingue a').forEach(a=>a.addEventListener('click',()=>localStorage.setItem('lang',a.dataset.l)))}catch(e){}</script></body></html>

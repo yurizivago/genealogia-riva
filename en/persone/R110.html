@@ -1,0 +1,155 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Antonio Francesco Riva — Riva Family Genealogical Archive</title>
+<style>
+:root{--bg:#f4f1ea;--card:#fffdf8;--ink:#2a2620;--muted:#8a8272;--line:#c9c2b4;--gold:#b08d57}
+@media(prefers-color-scheme:dark){:root{--bg:#1a1815;--card:#242019;--ink:#ece7dc;--muted:#9a9284;--line:#4a4335;--gold:#c9a86a}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:-apple-system,Segoe UI,Roboto,sans-serif;
+  line-height:1.62;padding:30px 20px 60px}
+a{color:inherit;text-decoration-color:var(--line);text-underline-offset:2px}
+a:hover{text-decoration-color:var(--gold)}
+h1,h2,h3,h4,h5{font-family:"Iowan Old Style","Palatino Linotype",Palatino,Georgia,serif;line-height:1.25}
+.ord{text-transform:none}
+.kick{font-size:12px;letter-spacing:3px;text-transform:uppercase;color:var(--gold);font-weight:600}
+.wrap{max-width:900px;margin:0 auto}
+.sheet{background:var(--card);border:1px solid var(--line);border-radius:16px;
+  box-shadow:0 10px 40px rgba(0,0,0,.07)}
+.badge{display:inline-block;font-size:11.5px;letter-spacing:.4px;border:1px solid var(--gold);
+  color:var(--gold);border-radius:999px;padding:2px 10px}
+.badge.grezza{border-color:var(--line);color:var(--muted)}
+figure{margin:18px 0}
+figure img{width:100%;height:auto;border:1px solid var(--line);border-radius:8px;display:block;background:#fff}
+.ritratto{max-width:340px;margin:0 auto 22px}
+.trascrizione{background:rgba(176,141,87,.07);border-left:3px solid var(--gold);
+  padding:12px 16px;border-radius:0 8px 8px 0;font-size:14.5px}
+.lingue{display:flex;gap:4px;justify-content:center;font-size:12.5px}
+.topbar .lingue{justify-content:flex-end}
+.lingue a{padding:2px 10px;border:1px solid var(--line);border-radius:999px;text-decoration:none;color:var(--muted)}
+.lingue a:hover{border-color:var(--gold);color:var(--ink)}
+.lingue a.on{background:var(--gold);border-color:var(--gold);color:#fff}
+header .lingue{margin-bottom:14px}
+.avviso{font-size:12.5px;color:var(--muted);margin:0 0 14px;font-style:italic}
+blockquote{border-left:3px solid var(--line);margin:16px 0;padding:2px 16px;color:var(--muted)}
+
+.topbar{max-width:900px;margin:0 auto 18px;display:flex;justify-content:space-between;
+  align-items:center;font-size:13px;color:var(--muted);gap:14px;flex-wrap:wrap}
+article{padding:34px 40px 40px}
+article h1{font-size:34px;margin:0 0 4px}
+.sub{color:var(--muted);font-size:15px;margin:0 0 4px}
+.tit{color:var(--gold);font-size:13.5px;letter-spacing:.6px;text-transform:uppercase;margin:0 0 18px}
+.dati{display:grid;grid-template-columns:max-content 1fr;gap:6px 18px;margin:0 0 26px;
+  padding:18px 20px;background:rgba(176,141,87,.06);border-radius:12px;font-size:14px}
+.dati dt{color:var(--muted);font-size:11.5px;text-transform:uppercase;letter-spacing:.4px;padding-top:3px}
+.dati dd{margin:0}
+article h2{font-size:23px;margin:30px 0 10px;padding-bottom:6px;border-bottom:1px solid var(--line)}
+article h3{font-size:18px;margin:24px 0 8px}
+article h5{font-size:15px;margin:26px 0 6px;color:var(--gold)}
+.vuota{color:var(--muted);font-style:italic}
+.riassunto{margin:0 0 26px;padding:16px 22px;background:var(--card);border:1px solid var(--line);
+  border-left:4px solid var(--gold);border-radius:0 12px 12px 0;font-size:15.5px;line-height:1.7}
+.riassunto p{margin:0}
+.riassunto p:first-child{font-size:16.5px}
+.sez > summary{list-style:none;cursor:pointer;position:relative;outline:none}
+.sez > summary::-webkit-details-marker{display:none}
+.sez > summary::before{content:"▾";position:absolute;left:-20px;top:.55em;font-size:12px;
+  color:var(--muted);transition:transform .15s ease;display:inline-block}
+.sez:not([open]) > summary::before{transform:rotate(-90deg)}
+.sez > summary:hover::before{color:var(--gold)}
+.sez > summary h2,.sez > summary h3,.sez > summary h5{margin-top:26px}
+.sez:not([open]) > summary h2{border-bottom-style:dashed}
+.corpo-sez{margin-left:0}
+@media(max-width:640px){article{padding:24px 20px 30px}.dati{grid-template-columns:1fr;gap:2px 0}
+  .dati dd{margin-bottom:8px}}
+</style></head><body>
+<div class="topbar">
+  <a href="../index.html">‹ Family tree</a>
+  <nav class="lingue"><a class="" href="../../it/persone/R110.html" hreflang="it" data-l="it">Italiano</a><a class="on" href="../../en/persone/R110.html" hreflang="en" data-l="en">English</a><a class="" href="../../es/persone/R110.html" hreflang="es" data-l="es">Español</a><a class="" href="../../fr/persone/R110.html" hreflang="fr" data-l="fr">Français</a><a class="" href="../../de/persone/R110.html" hreflang="de" data-l="de">Deutsch</a></nav>
+  <span><span class="badge">record verified against the book</span></span>
+  <span><a href="S005.html">next ›</a></span>
+</div>
+<div class="wrap sheet"><article>
+  <h1>Antonio Francesco Riva</h1>
+  <p class="sub">b. 20 May 1735 · † 28 May 1806</p>
+  <p class="tit">110</p>
+  
+  <dl class='dati'><dt>Title</dt><dd>Conte</dd><dt>Occupation</dt><dd>Fiscale e capitano di giustizia dei XII Cantoni</dd><dt>Born</dt><dd>20 May 1735</dd><dt>Died</dt><dd>28 May 1806</dd><dt>Father</dt><dd>Giovan Battista Riva 100</dd><dt>Mother</dt><dd>Margherita Raimondi 100</dd><dt>Wife</dt><dd><a href="S005.html">Marianna Riva 336</a></dd><dt>Marriage</dt><dd>8 July 1772</dd><dt>Children</dt><dd><a href="R119.html">Giovanni Battista 119</a><br><a href="R120.html">Regina Lucrezia 120</a><br><a href="R121.html">Stefano Francesco 121</a><br><a href="R122.html">Carlotta 122</a><br><a href="R123.html">Rodolfo Giovanni 123</a><br><a href="R124.html">Margherita Francesca 124</a><br><a href="R125.html">Maria Maddalena 125</a><br><a href="R126.html">Giovanni Pietro 126</a></dd><dt>Residence</dt><dd>Lugano, Contrada di Verla (poi Via Pretorio)</dd><dt>Burial</dt><dd>Lugano, chiesa di Sant&#x27;Antonio (sepolcro gentilizio)</dd><dt>Source</dt><dd>Storia della famiglia Riva, vol. II, pp. 222–231</dd></dl>
+  <aside class="riassunto"><p><strong>Count · public prosecutor and captain of justice of the XII Cantons</strong><br />
+b. 20 May 1735 · d. 28 May 1806, Lugano<br />
+⚭ <a href="S005.html">Marianna Riva 336</a> (8 July 1772)</p></aside>
+  
+  <details class="sez" open><summary><h2>Biography</h2></summary><div class="corpo-sez">
+<p>Firstborn son of Giovanni Battista Riva 100 and Margherita Raimondi 100, he was born on 20 May 1735. In 1760 the XII Cantons appointed him public prosecutor (<em>fiscale</em>) and captain of justice; he lived in the Contrada di Verla in Lugano. Nothing is known of his childhood or studies.</p>
+<p>On 8 July 1772 he married <a href="S005.html">Marianna Riva 336</a> (b. 26 July 1743 – d. 25 November 1795), daughter of Giovan Battista 277 and Marianna Castoreo. </p>
+<p>They had eight children: <a href="R119.html">Giovanni Battista 119</a>, <a href="R120.html">Regina Lucrezia 120</a>, <a href="R121.html">Stefano Francesco 121</a>, <a href="R122.html">Carlotta 122</a>, <a href="R123.html">Rodolfo Giovanni 123</a>, <a href="R124.html">Margherita Francesca 124</a>, <a href="R125.html">Maria Maddalena 125</a> and <a href="R126.html">Giovanni Pietro 126</a>.</p>
+<p>In 1782 he was in Milan, whence he returned to Lugano on 5 February.</p>
+<p>With the Revolution he lost his title of count: on 14 March 1798 the Provisional Council of Lugano imposed on him a forced loan of 6,000 lire «under penalty of military execution», addressing him as «citizen ex-count Antonio Riva». The Riva family were in fact among the largest creditors of the Commune of Lugano and of Sessa.</p>
+<p>A former judge, at the assembly of 1 May 1805 he was re-elected among the municipal councillors, but on 3 May he was unable to take the oath «on account of ill health».</p>
+<details class="sez" open><summary><h3>Chronology</h3></summary><div class="corpo-sez">
+<ul>
+<li>1735-05-20: born in Lugano</li>
+<li>1760: appointed public prosecutor and captain of justice of the XII Cantons</li>
+<li>1772-07-08: marries <a href="S005.html">Marianna Riva 336</a></li>
+<li>1782: is in Milan, whence he returns to Lugano on 5 February</li>
+<li>1788: is cited as a creditor of the Commune of Sessa</li>
+<li>1790-05-05: leases his estates at Rancate to Antonio Premoli, for twelve years from 1792</li>
+<li>1798-03-14: the provisional government of Lugano imposes a forced loan of 6,000 lire on him</li>
+<li>1805-05-01: is elected municipal councillor by the assembly, but on 3 May he is ill and does not attend</li>
+<li>1806-05-28: dies in Lugano, buried in the church of Sant'Antonio</li>
+<li>1809-10-13: his sons <a href="R119.html">Giovanni Battista 119</a>, <a href="R121.html">Stefano Francesco 121</a>, <a href="R123.html">Rodolfo Giovanni 123</a> and <a href="R126.html">Giovanni Pietro 126</a> divide the house in Verla among themselves</li>
+</ul>
+</div></details><details class="sez" open><summary><h3>Estate</h3></summary><div class="corpo-sez">
+<ul>
+<li>Dwelling house in the Contrada di Verla</li>
+<li>One third of a house bordering the Bianchi property</li>
+<li>One sixth of a house in the Contrada Canova</li>
+</ul>
+<details class="sez" open><summary><h4>The credit owed by the Commune of Sessa</h4></summary><div class="corpo-sez">
+<p class="trascrizione">«A reference to the Riva counts can be found in the 1788 budget of the Commune of Sessa: the commune's debt amounted to 17,197 lire, and the interest to 658 lire. Bertoliatti observes: "Burdensome for the communal finances [of the Commune of Sessa] was the debt to the Rivas of Lugano, whose interest devoured almost the entire tax. Tradition has it that the debt arose from a macabre incident: while the Carnevalone was being danced in the square, a masked group parodying a procession of friars placed two or three coffins in the middle of the stage and then, chanting psalms, moved away, leaving the coffins covered with sheets. Someone – after a pause – came up and saw with horror that the coffins held real corpses, sacrilegiously exhumed from the cemetery of Sessa. The authors of the masquerade could not be traced, the commune was held responsible and sentenced to pay a fine of thousands... No document, however, supports the legend; neither the many judicial protocols consulted from 1528 onwards nor the federal registers make any mention of the event." A passage from the protocols reports that the old debt to the Rivas of Lugano "arose from loans on notes for the lawsuits that had run their course and for entails", which does not rule out that part of the debt originated in the case over the grisly affair» (<em>Storia della famiglia Riva</em>, vol. II, pp. 222-224)
+«Antonio assists the commune of Sessa in a dispute concerning... the remains of the provost Don Alberti, buried at Santa Maria di Sessa and claimed by the relatives from Bedigliora. The dispute costs the Commune 4 pounds of the finest chocolate, given to Count Riva for legal advice and for defending the communal interests» (<em>Storia della famiglia Riva</em>, vol. II, p. 230)</p>
+</div></details><details class="sez" open><summary><h4>The forced loan imposed by the Commune of Lugano</h4></summary><div class="corpo-sez">
+<p>«The Provisional Council, set up in Lugano to oppose the Cisalpine patriots (exponents of the old regime, which was tending to revive after the patriots had been driven out of Bissone, where they had withdrawn, by the Lugano volunteers), instituted a forced loan of which Antonio Riva was especially the victim, being served the following decree: "Lugano, 14 March 1798. The Provisional Council, by order of the most illustrious Captain Regent, has ordered the family of citizen ex-count Antonio Riva to pay forthwith 6 thousand lire as a forced loan at the rate current in Lugano, under penalty of military execution in case of resistance. For the Provisional Council, Stoppani, secretary". In 1800 the Rivas raised the interest rate on their credit to 2.75%, and from 3% to 3.5-4% in 1812; following the Fontanelli occupation and the sentences in the Stoppani-Airoldi trial (1814-1815) the Riva estate demanded 5%. A delegation had no success. The Rivas began enforcement proceedings; the commune could find no other lender; in this predicament the gallows humour of the mayor Alberti saved the situation: "the commune owns nothing of its own except the Prepositural Church [<em>that is, the cathedral of San Lorenzo</em>]; if the noble counts Riva wish to carry it off, we shall not oppose the writ... Help yourselves..." Discomfited, the Rivas would have nothing to do with the church and waited, bombarding the commune with writs and reminders, until the Provost, Dr Martino Rossi, G. Rossi of Castelrotto and Bertoli of Novaggio raised the necessary sum» (<em>Storia della famiglia Riva</em>, vol. II, pp. 224 and 230)</p>
+</div></details><details class="sez" open><summary><h4>Lease of the Rancate estates to Antonio Premoli</h4></summary><div class="corpo-sez">
+<p>«On 5 May 1790 Antonio Francesco granted a lease to Antonio Premoli, son of the late Giovanni, acting for himself and for his cousin Giovan Battista, son of the late Pietro, of the estates of Rancate and adjoining territories, starting from Martinmas 1792 and valid for twelve years. The tenant farmer must pay the landlord each year nine <em>moggia</em> of wheat, nine of rye, sixteen <em>staia</em> of millet, two of walnuts, eight capons of two pounds each, eight pullets, four dozen eggs, half of the wine and two Milanese scudi. All this appears from the deed of the notary Abundius Bernaskonus de Ripa» (<em>Storia della famiglia Riva</em>, vol. II, p. 224)</p>
+</div></details><details class="sez" open><summary><h4>The division of the Palazzo di Verla</h4></summary><div class="corpo-sez">
+<p>On 13 October 1809 his sons <a href="R119.html">Giovanni Battista 119</a>, <a href="R121.html">Stefano Francesco 121</a>, <a href="R123.html">Rodolfo Giovanni 123</a> and <a href="R126.html">Giovanni Pietro 126</a> divided the house in Verla: «The half to the right of the main door on entering shall go to Gio. Batta and Stefano; the other half to Rodolfo and Pietro. The salon and the room hung with green tapestry in the noble apartment shall go to the first half, the small drawing room and the room hung with yellow to the second. The great staircase and the gallery shall be common. The farmyard shall likewise be common, and the cellar half to each side, as well as the portico for storing firewood. The granary above the cellar shall go to Gio. Batta and Stefano. To spare Rodolfo and Pietro the servitude of passage to reach the farmyard, cellar and granary, a door shall be opened at the end of the garden on the boundary with the farmhouse, which shall serve as access for Gio. Batta and Stefano. Each of the brothers sharing in the division shall be free to cede to the other his own portion of house and garden on such terms as they may agree. The rent of the house let to Maria Corazzini shall be collected half by each side» (<em>Storia della famiglia Riva</em>, vol. II, pp. 230-231)</p>
+</div></details></div></details></div></details><details class="sez" open><summary><h2>Documents</h2></summary><div class="corpo-sez">
+<details class="sez" open><summary><h5>Receipt (1772)</h5></summary><div class="corpo-sez">
+<p>Receipt from <a href="R110.html">Antonio Francesco 110</a> to his brother Carlo 113, 8 October 1772. 
+He acknowledges a debt of 200 scudi; he signs «C.te Fiscale Ant.o Riva»</p>
+<figure class="scan"><a href="../../img/II-225.jpg" target="_blank"><img src="../../img/II-225.jpg" loading="lazy" alt=""></a></figure>
+
+<p class="trascrizione">«1772, on 8 October in Lugano. — These are two hundred and twenty-three simple lire of the State at the rate current in Lugano, which I the undersigned confess and declare to be a true and real debt, to be given and paid to the Noble Lord Count Don Carlo Riva, my dearest brother, for an equal 200 scudi allotted to me in the division, to be paid to the aforesaid brother of mine; which, under obligation of myself and of my movable and immovable goods, present and future, I have promised and do promise to return to him within one year from now, promising also, for the duration of the delay in payment, to pay him interest at the rate of four per cent per year […] of lost profit and consequent damage. And in witness thereof. — C.te Fiscale Ant.o Riva, I affirm the above»
+[Addition of 19 February 1774: in payment of the said £ 200 Antonio cedes to his brother Carlo the fourth part due to him of certain deeds of annuity and rents which the four brothers held against Giovanni Ambrogio Melchioni of Bardino — a total credit of about £ 800.]</p>
+</div></details><details class="sez" open><summary><h5>Payment order (1772)</h5></summary><div class="corpo-sez">
+<p>Payment order from Francesco Saverio 114 to his brother <a href="R110.html">Antonio Francesco 110</a>, 26 September 1772.</p>
+<figure class="scan"><a href="../../img/II-226.jpg" target="_blank"><img src="../../img/II-226.jpg" loading="lazy" alt=""></a></figure>
+
+<p class="trascrizione">«1772, 26 September, Lugano. — The Count Fiscale Antonio Riva, my brother, shall pay those £ 43:8:10 of Milan which he owes me as equalisation of our divisions, as appears from the accounts, to the children of the late Lord Sebastiano Tornielli, on account of my portion of the debt we owe them for house rents; which portion of mine amounts to £ 91. And in witness thereof. — Count Francesco Saverio Riva»</p>
+</div></details><details class="sez" open><summary><h5>Letter (1774)</h5></summary><div class="corpo-sez">
+<p>Letter from his sister Sister Francesca Luisa 118a to <a href="R110.html">Antonio Francesco 110</a>, 4 August 1774.
+She recalls the death of their brother Carlo 113 and thanks him for sending the 40 lire left to her by the deceased</p>
+<figure class="scan"><a href="../../img/II-223.jpg" target="_blank"><img src="../../img/II-223.jpg" loading="lazy" alt=""></a></figure>
+
+<p class="trascrizione">«Dearest Brother, — I am much obliged to you for the promptness you showed in sending me the 40 lire left to me by my dear brother Carlino. I have not words enough to express the grief I have suffered, and still suffer, for the loss of this brother: I assure you that in this world I have never had an equal affliction, and I cannot in any way recover, however hard I try. Do not, then, let yourself be afflicted overmuch by those debts you have to settle, since the Lord is the Provider of all, so that I hope He will provide for you too; but take care [so] that you do not bring some harm upon yourself, for that would be the worst of all. Give my respects to my Lady Sister-in-law, and tell her that I wish for the honour of being able to serve her in some way. I beg you to give a kiss in my name to my dear little nephew, who I am told is very handsome and spirited. If I can obey you in anything, command me […], for I shall do so most gladly. Forgive me if I send you this letter with so many scribbles in it, for I lack the time to write it out again; meanwhile with all my heart I remain yours, dearest Brother. — Como San Colombano, 4 August 1774. — Your most affectionate Sister Sister Francesca Luisa Riva.»</p>
+</div></details><details class="sez" open><summary><h5>Settlement (1774)</h5></summary><div class="corpo-sez">
+<p>Deed of settlement of accounts with Giovanni Melchioni, 19 February 1774.
+Signed by the brothers <a href="R110.html">Antonio Francesco 110</a>, Carlo 113, Francesco Saverio 114 and Raffaele 115</p>
+<figure class="scan"><a href="../../img/II-227.jpg" target="_blank"><img src="../../img/II-227.jpg" loading="lazy" alt=""></a></figure>
+
+<p class="trascrizione">«1774, 19 February, in Lugano. — The accounts having been closed today between Us the undersigned brothers, sons of the late Lord Count Giambattista Riva of this place, and Lord Giambattista Melchione of Bardino, concerning the annuity interest on the 3 capital sums which he owes us, and all payments made up to this day having been credited to him, he appears as debtor — in settlement of those interests matured and maturing in the current year 1774 — for the sum of two hundred and fifty lire of Milanese currency, we having moreover remitted to him more than one hundred lire which would be due to us beyond the said sum according to our rights. And in witness thereof. — C.te Fiscale Ant.o Riva, I affirm. — Co. Carlo Riva. — Co. Francesco Riva. — Co. Rafaele Riva. — Giamb.ta Melchioni, I affirm»</p>
+</div></details><details class="sez" open><summary><h5>Receipt (1774)</h5></summary><div class="corpo-sez">
+<p>Receipt to his great-uncle Count Abbot Francesco Saverio 98, Montagnola, 14 September 1774</p>
+<figure class="scan"><a href="../../img/II-228.jpg" target="_blank"><img src="../../img/II-228.jpg" loading="lazy" alt=""></a></figure>
+
+<p class="trascrizione">«1774, 14 September, in Montagnola. — We receive from the Lord Uncle Count Abbot Riva twenty-four <em>gigliati</em> in value, which at the current rate make £ 381 of Milan, and are on account of the remaining price of the portion of the Colombera estate sold by Us to him; which money we intend to pay to Donna Lucrezia our sister, on account of the share due to us of what is owed to her for the interest on the remainder of her dowry. — Fiscale Antonio Riva, I affirm. — Count Francesco Saverio Riva, I affirm»</p>
+</div></details><details class="sez" open><summary><h5>Obligation (1782)</h5></summary><div class="corpo-sez">
+<p>Obligation to his brother Raffaele 115, 15 July 1782. 
+He must deliver three <em>moggia</em> of grain from the new harvest</p>
+<figure class="scan"><a href="../../img/II-229.jpg" target="_blank"><img src="../../img/II-229.jpg" loading="lazy" alt=""></a></figure>
+
+<p class="trascrizione">«1782, 15 July. — At the harvest of the new grain I the undersigned promise to have delivered to the Lord Count Raffaele Riva three <em>moggia</em>, half wheat and half rye. And in witness thereof. — Co. Antonio Riva».</p>
+<p>Receipt: «1782, 3 September. I confess to have received the aforesaid three <em>moggia</em>, and in witness thereof. — Raffaele Co. Riva»</p></div></details></div></details>
+</article></div>
+<script>try{document.querySelectorAll('.lingue a').forEach(a=>a.addEventListener('click',()=>localStorage.setItem('lang',a.dataset.l)))}catch(e){}</script></body></html>

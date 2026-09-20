@@ -1,0 +1,110 @@
+<!doctype html>
+<html lang="it"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Regina Lucrezia Riva — Archivio genealogico della famiglia Riva</title>
+<style>
+:root{--bg:#f4f1ea;--card:#fffdf8;--ink:#2a2620;--muted:#8a8272;--line:#c9c2b4;--gold:#b08d57}
+@media(prefers-color-scheme:dark){:root{--bg:#1a1815;--card:#242019;--ink:#ece7dc;--muted:#9a9284;--line:#4a4335;--gold:#c9a86a}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:-apple-system,Segoe UI,Roboto,sans-serif;
+  line-height:1.62;padding:30px 20px 60px}
+a{color:inherit;text-decoration-color:var(--line);text-underline-offset:2px}
+a:hover{text-decoration-color:var(--gold)}
+h1,h2,h3,h4,h5{font-family:"Iowan Old Style","Palatino Linotype",Palatino,Georgia,serif;line-height:1.25}
+.ord{text-transform:none}
+.kick{font-size:12px;letter-spacing:3px;text-transform:uppercase;color:var(--gold);font-weight:600}
+.wrap{max-width:900px;margin:0 auto}
+.sheet{background:var(--card);border:1px solid var(--line);border-radius:16px;
+  box-shadow:0 10px 40px rgba(0,0,0,.07)}
+.badge{display:inline-block;font-size:11.5px;letter-spacing:.4px;border:1px solid var(--gold);
+  color:var(--gold);border-radius:999px;padding:2px 10px}
+.badge.grezza{border-color:var(--line);color:var(--muted)}
+figure{margin:18px 0}
+figure img{width:100%;height:auto;border:1px solid var(--line);border-radius:8px;display:block;background:#fff}
+.ritratto{max-width:340px;margin:0 auto 22px}
+.trascrizione{background:rgba(176,141,87,.07);border-left:3px solid var(--gold);
+  padding:12px 16px;border-radius:0 8px 8px 0;font-size:14.5px}
+.lingue{display:flex;gap:4px;justify-content:center;font-size:12.5px}
+.topbar .lingue{justify-content:flex-end}
+.lingue a{padding:2px 10px;border:1px solid var(--line);border-radius:999px;text-decoration:none;color:var(--muted)}
+.lingue a:hover{border-color:var(--gold);color:var(--ink)}
+.lingue a.on{background:var(--gold);border-color:var(--gold);color:#fff}
+header .lingue{margin-bottom:14px}
+.avviso{font-size:12.5px;color:var(--muted);margin:0 0 14px;font-style:italic}
+blockquote{border-left:3px solid var(--line);margin:16px 0;padding:2px 16px;color:var(--muted)}
+
+.topbar{max-width:900px;margin:0 auto 18px;display:flex;justify-content:space-between;
+  align-items:center;font-size:13px;color:var(--muted);gap:14px;flex-wrap:wrap}
+article{padding:34px 40px 40px}
+article h1{font-size:34px;margin:0 0 4px}
+.sub{color:var(--muted);font-size:15px;margin:0 0 4px}
+.tit{color:var(--gold);font-size:13.5px;letter-spacing:.6px;text-transform:uppercase;margin:0 0 18px}
+.dati{display:grid;grid-template-columns:max-content 1fr;gap:6px 18px;margin:0 0 26px;
+  padding:18px 20px;background:rgba(176,141,87,.06);border-radius:12px;font-size:14px}
+.dati dt{color:var(--muted);font-size:11.5px;text-transform:uppercase;letter-spacing:.4px;padding-top:3px}
+.dati dd{margin:0}
+article h2{font-size:23px;margin:30px 0 10px;padding-bottom:6px;border-bottom:1px solid var(--line)}
+article h3{font-size:18px;margin:24px 0 8px}
+article h5{font-size:15px;margin:26px 0 6px;color:var(--gold)}
+.vuota{color:var(--muted);font-style:italic}
+.riassunto{margin:0 0 26px;padding:16px 22px;background:var(--card);border:1px solid var(--line);
+  border-left:4px solid var(--gold);border-radius:0 12px 12px 0;font-size:15.5px;line-height:1.7}
+.riassunto p{margin:0}
+.riassunto p:first-child{font-size:16.5px}
+.sez > summary{list-style:none;cursor:pointer;position:relative;outline:none}
+.sez > summary::-webkit-details-marker{display:none}
+.sez > summary::before{content:"▾";position:absolute;left:-20px;top:.55em;font-size:12px;
+  color:var(--muted);transition:transform .15s ease;display:inline-block}
+.sez:not([open]) > summary::before{transform:rotate(-90deg)}
+.sez > summary:hover::before{color:var(--gold)}
+.sez > summary h2,.sez > summary h3,.sez > summary h5{margin-top:26px}
+.sez:not([open]) > summary h2{border-bottom-style:dashed}
+.corpo-sez{margin-left:0}
+@media(max-width:640px){article{padding:24px 20px 30px}.dati{grid-template-columns:1fr;gap:2px 0}
+  .dati dd{margin-bottom:8px}}
+</style></head><body>
+<div class="topbar">
+  <a href="../index.html">‹ Albero genealogico</a>
+  <nav class="lingue"><a class="on" href="../../it/persone/R120.html" hreflang="it" data-l="it">Italiano</a><a class="" href="../../en/persone/R120.html" hreflang="en" data-l="en">English</a><a class="" href="../../es/persone/R120.html" hreflang="es" data-l="es">Español</a><a class="" href="../../fr/persone/R120.html" hreflang="fr" data-l="fr">Français</a><a class="" href="../../de/persone/R120.html" hreflang="de" data-l="de">Deutsch</a></nav>
+  <span><span class="badge">scheda verificata sul libro</span></span>
+  <span><a href="R119.html">‹ precedente</a> · <a href="R121.html">successiva ›</a></span>
+</div>
+<div class="wrap sheet"><article>
+  <h1>Regina Lucrezia Riva</h1>
+  <p class="sub">n. 2 giugno 1775 · † 1 marzo 1810</p>
+  <p class="tit">120</p>
+  
+  <dl class='dati'><dt>Titolo</dt><dd>Contessa</dd><dt>Nascita</dt><dd>2 giugno 1775</dd><dt>Morte</dt><dd>1 marzo 1810</dd><dt>Padre</dt><dd><a href="R110.html">Antonio Francesco Riva 110</a></dd><dt>Madre</dt><dd><a href="S005.html">Marianna Riva 336</a></dd><dt>Marito</dt><dd>Giuseppe Morosini</dd><dt>Matrimonio</dt><dd>4 maggio 1794</dd><dt>Figli</dt><dd>Antonio Morosini (morto giovane, 1807)<br>Giuseppa Morosini (in Bellisomi, di Pavia)</dd><dt>Fratelli</dt><dd><a href="R119.html">Giovanni Battista 119</a><br><a href="R121.html">Stefano Francesco 121</a><br><a href="R122.html">Carlotta 122</a><br><a href="R123.html">Rodolfo Giovanni 123</a><br><a href="R124.html">Margherita Francesca 124</a><br><a href="R125.html">Maria Maddalena 125</a><br><a href="R126.html">Giovanni Pietro 126</a></dd><dt>Residenza</dt><dd>Lugano</dd><dt>Sepoltura</dt><dd>Vezia (esequie nella chiesa di Sant&#x27;Antonio, Lugano)</dd><dt>Fonte</dt><dd>Storia della famiglia Riva, vol. II, pp. 267–273</dd></dl>
+  <aside class="riassunto"><p><strong>Contessa Riva, in Morosini</strong><br />
+n. 2 giugno 1775 · † 1° marzo 1810, sepolta a Vezia<br />
+figlia di <a href="R110.html">Antonio Francesco Riva 110</a> e <a href="S005.html">Marianna Riva 336</a><br />
+⚭ Giuseppe Morosini (4 maggio 1794)</p></aside>
+  
+  <details class="sez" open><summary><h2>Biografia</h2></summary><div class="corpo-sez">
+<p>Seconda figlia di <a href="R110.html">Antonio Francesco Riva 110</a> e di <a href="S005.html">Marianna Riva 336</a>, il 4 maggio 1794 sposa il nobile Giuseppe Morosini fu Luigi, nel 1785 <em>cancelliere sostituto</em> del magnifico consiglio della Comunità di Lugano e nel 1801 <em>municipale</em>. Alla vigilia delle nozze il padre le costituisce una dote di 20.000 lire di Lugano; lo sposo aggiunge una controdote di 10.000 lire e un ricco corredo di gioielli. Regina rinuncia ai propri diritti ereditari a favore dei fratelli.</p>
+<p>Dal matrimonio nascono almeno due figli: <strong>Antonio Morosini</strong>, morto ancor giovinetto il 16 gennaio 1807 (da tre anni convittore in Sant'Antonio, sepolto nella tomba gentilizia dei Riva), e <strong>Giuseppa Morosini</strong>, che sposerà Carlo Bellisomi di Pavia.</p>
+<p>Si spegne il 1° marzo 1810. Il suo cadavere, trasportato nella chiesa di Sant'Antonio, è ricevuto dalla famiglia religiosa dei Padri Somaschi; dopo le esequie, la sera stessa, per sua volontà è portata a Vezia, presso la villa della famiglia Morosini. A saldo della dote materna, il 20 dicembre 1817 la figlia Giuseppa, ormai in Bellisoni, riceve dagli zii Riva 5.289 lire.</p>
+<details class="sez" open><summary><h3>Cronologia</h3></summary><div class="corpo-sez">
+<ul>
+<li>1775-06-02: nasce</li>
+<li>1794-05-04: sposa Giuseppe Morosini fu Luigi (contratto nuziale del 3 maggio)</li>
+<li>1807-01-16: muore il figlio Antonio Morosini, giovinetto</li>
+<li>1810-03-01: si spegne; sepolta a Vezia</li>
+<li>1817-12-20: la figlia Giuseppa Bellisoni salda con gli zii Riva la dote materna</li>
+</ul>
+</div></details></div></details><details class="sez" open><summary><h2>Documenti</h2></summary><div class="corpo-sez">
+<details class="sez" open><summary><h5>Contratto nuziale (1794)</h5></summary><div class="corpo-sez">
+<p>Atto del 3 maggio 1794 di costituzione di dote e controdote per le nozze di Regina Lucrezia con Giuseppe Morosini, firmato dal padre conte Antonio Riva, da Regina e dallo sposo.
+Nel contratto del 3 maggio 1794 il padre costituisce la dote di 20.000 lire; lo sposo Giuseppe Morosini conferma di aver donato alla fidanzata, tra l'altro: «Un anello con 25 brillanti; un anello con pietra azzurra contornato da 29 brillanti; una tabacchiera d'oro; un filo di perle per il collo; un paio di polsetti d'oro con file di perle fini per mano; due paia di orecchini d'oro; due orologi d'oro con catena e finimento d'oro; un fiore grande di diamante per mettere in testa; un paio d'orecchini con perla legati in oro» e di porre una controdote di 10.000 lire (<em>Storia della famiglia Riva</em>, vol. II, pp. 267 e 273).</p>
+<figure class="scan"><a href="../../img/II-268.jpg" target="_blank"><img src="../../img/II-268.jpg" loading="lazy" alt=""></a></figure>
+
+<figure class="scan"><a href="../../img/II-271.jpg" target="_blank"><img src="../../img/II-271.jpg" loading="lazy" alt=""></a></figure>
+
+<p class="trascrizione">«1794, li 3 maggio in Lugano. — Essendosi per Divino favore concluso matrimonio tra il Nobile Sig. D. Giuseppe Morosini, figlio del fu Nob. Sig. D. Luigi, e la Nobile Sig.ra D. Regina Riva, figlia del Nob. Sig. Padre D. Antonio, tutti cittadini di Lugano, […] divengono alle seguenti convenzioni […]: Primo. Il sud.o Sig. D. Giuseppe promette e si obbliga di prendere in vera legittima consorte la sud.a Sig.ra D. Regina, ed essa pure promette e si obbliga di prendere in suo legittimo marito il d.o Sig. D. Giuseppe entro la prossima settimana, secondo la forma del Sacro Concilio di Trento. Secondo. Il sud.o Sig. Padre ha costituito e costituisce alla sud.a Sig.ra D. Regina di lui figlia la dote di lire ventimila moneta di Milano in fitto di Lugano […]. E per così attendere, e non contravvenire, hanno obbligato, ed obbligano, le loro persone e beni, e per fede si sottoscrivono di propria mano. — C.te Antonio Riva affermo. Regina Riva. Giuseppe Morosini»</p>
+</div></details><details class="sez" open><summary><h5>Ricevuta della figlia Giuseppa Bellisoni (1817)</h5></summary><div class="corpo-sez">
+<p>Giuseppa Morosini in Bellisoni, erede della madre, salda con gli zii Riva la dote materna e rinuncia ai diritti ereditari.</p>
+<figure class="scan"><a href="../../img/II-272.jpg" target="_blank"><img src="../../img/II-272.jpg" loading="lazy" alt=""></a></figure>
+
+<p class="trascrizione">«Pavia, li venti dicembre 1800diciassette. — Confesso io sottoscritta, quall'erede della defunta mia Madre Donna Regina Riva, d'aver ricevuto dalli miei Zii li Conti Riva di Lugano la somma di L. 5289:5:1 — dico lire cinquemiladuecentottantanove, soldi cinque e denari uno, puntuali di Lugano, pari a L. 4407 di Milano con i relativi interessi — a saldo della dote e scherpa dovuta dagli eredi del fu Conte Antonio Riva alla suddetta defunta mia Madre, ed in esecuzione della promessa fatta dalla medesima nelle carte di contratto nuziale in data 3 maggio 1794; dichiaro di rinunciare, come rinuncio, a tutti i diritti ereditari che potevan competere alla suddetta mia Signora Madre, facendo perciò a favore delli eredi e successori del fu Sig. Conte Antonio Riva una fine generale generalissima, materna, paterna, avita, proavita, fraterna e sororia […]. E per fede. — Giuseppa Bellisomi nata Morosini. — Carlo Bellisomi, approvo quanto sopra»</p></div></details></div></details>
+</article></div>
+<script>try{document.querySelectorAll('.lingue a').forEach(a=>a.addEventListener('click',()=>localStorage.setItem('lang',a.dataset.l)))}catch(e){}</script></body></html>

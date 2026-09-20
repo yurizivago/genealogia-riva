@@ -1,0 +1,110 @@
+<!doctype html>
+<html lang="de"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Regina Lucrezia Riva — Genealogisches Archiv der Familie Riva</title>
+<style>
+:root{--bg:#f4f1ea;--card:#fffdf8;--ink:#2a2620;--muted:#8a8272;--line:#c9c2b4;--gold:#b08d57}
+@media(prefers-color-scheme:dark){:root{--bg:#1a1815;--card:#242019;--ink:#ece7dc;--muted:#9a9284;--line:#4a4335;--gold:#c9a86a}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:-apple-system,Segoe UI,Roboto,sans-serif;
+  line-height:1.62;padding:30px 20px 60px}
+a{color:inherit;text-decoration-color:var(--line);text-underline-offset:2px}
+a:hover{text-decoration-color:var(--gold)}
+h1,h2,h3,h4,h5{font-family:"Iowan Old Style","Palatino Linotype",Palatino,Georgia,serif;line-height:1.25}
+.ord{text-transform:none}
+.kick{font-size:12px;letter-spacing:3px;text-transform:uppercase;color:var(--gold);font-weight:600}
+.wrap{max-width:900px;margin:0 auto}
+.sheet{background:var(--card);border:1px solid var(--line);border-radius:16px;
+  box-shadow:0 10px 40px rgba(0,0,0,.07)}
+.badge{display:inline-block;font-size:11.5px;letter-spacing:.4px;border:1px solid var(--gold);
+  color:var(--gold);border-radius:999px;padding:2px 10px}
+.badge.grezza{border-color:var(--line);color:var(--muted)}
+figure{margin:18px 0}
+figure img{width:100%;height:auto;border:1px solid var(--line);border-radius:8px;display:block;background:#fff}
+.ritratto{max-width:340px;margin:0 auto 22px}
+.trascrizione{background:rgba(176,141,87,.07);border-left:3px solid var(--gold);
+  padding:12px 16px;border-radius:0 8px 8px 0;font-size:14.5px}
+.lingue{display:flex;gap:4px;justify-content:center;font-size:12.5px}
+.topbar .lingue{justify-content:flex-end}
+.lingue a{padding:2px 10px;border:1px solid var(--line);border-radius:999px;text-decoration:none;color:var(--muted)}
+.lingue a:hover{border-color:var(--gold);color:var(--ink)}
+.lingue a.on{background:var(--gold);border-color:var(--gold);color:#fff}
+header .lingue{margin-bottom:14px}
+.avviso{font-size:12.5px;color:var(--muted);margin:0 0 14px;font-style:italic}
+blockquote{border-left:3px solid var(--line);margin:16px 0;padding:2px 16px;color:var(--muted)}
+
+.topbar{max-width:900px;margin:0 auto 18px;display:flex;justify-content:space-between;
+  align-items:center;font-size:13px;color:var(--muted);gap:14px;flex-wrap:wrap}
+article{padding:34px 40px 40px}
+article h1{font-size:34px;margin:0 0 4px}
+.sub{color:var(--muted);font-size:15px;margin:0 0 4px}
+.tit{color:var(--gold);font-size:13.5px;letter-spacing:.6px;text-transform:uppercase;margin:0 0 18px}
+.dati{display:grid;grid-template-columns:max-content 1fr;gap:6px 18px;margin:0 0 26px;
+  padding:18px 20px;background:rgba(176,141,87,.06);border-radius:12px;font-size:14px}
+.dati dt{color:var(--muted);font-size:11.5px;text-transform:uppercase;letter-spacing:.4px;padding-top:3px}
+.dati dd{margin:0}
+article h2{font-size:23px;margin:30px 0 10px;padding-bottom:6px;border-bottom:1px solid var(--line)}
+article h3{font-size:18px;margin:24px 0 8px}
+article h5{font-size:15px;margin:26px 0 6px;color:var(--gold)}
+.vuota{color:var(--muted);font-style:italic}
+.riassunto{margin:0 0 26px;padding:16px 22px;background:var(--card);border:1px solid var(--line);
+  border-left:4px solid var(--gold);border-radius:0 12px 12px 0;font-size:15.5px;line-height:1.7}
+.riassunto p{margin:0}
+.riassunto p:first-child{font-size:16.5px}
+.sez > summary{list-style:none;cursor:pointer;position:relative;outline:none}
+.sez > summary::-webkit-details-marker{display:none}
+.sez > summary::before{content:"▾";position:absolute;left:-20px;top:.55em;font-size:12px;
+  color:var(--muted);transition:transform .15s ease;display:inline-block}
+.sez:not([open]) > summary::before{transform:rotate(-90deg)}
+.sez > summary:hover::before{color:var(--gold)}
+.sez > summary h2,.sez > summary h3,.sez > summary h5{margin-top:26px}
+.sez:not([open]) > summary h2{border-bottom-style:dashed}
+.corpo-sez{margin-left:0}
+@media(max-width:640px){article{padding:24px 20px 30px}.dati{grid-template-columns:1fr;gap:2px 0}
+  .dati dd{margin-bottom:8px}}
+</style></head><body>
+<div class="topbar">
+  <a href="../index.html">‹ Stammbaum</a>
+  <nav class="lingue"><a class="" href="../../it/persone/R120.html" hreflang="it" data-l="it">Italiano</a><a class="" href="../../en/persone/R120.html" hreflang="en" data-l="en">English</a><a class="" href="../../es/persone/R120.html" hreflang="es" data-l="es">Español</a><a class="" href="../../fr/persone/R120.html" hreflang="fr" data-l="fr">Français</a><a class="on" href="../../de/persone/R120.html" hreflang="de" data-l="de">Deutsch</a></nav>
+  <span><span class="badge">am Buch überprüfter Eintrag</span></span>
+  <span><a href="R119.html">‹ vorherige</a> · <a href="R121.html">nächste ›</a></span>
+</div>
+<div class="wrap sheet"><article>
+  <h1>Regina Lucrezia Riva</h1>
+  <p class="sub">geb. 2 Juni 1775 · † 1 März 1810</p>
+  <p class="tit">120</p>
+  
+  <dl class='dati'><dt>Titel</dt><dd>Contessa</dd><dt>Geburt</dt><dd>2 Juni 1775</dd><dt>Tod</dt><dd>1 März 1810</dd><dt>Vater</dt><dd><a href="R110.html">Antonio Francesco Riva 110</a></dd><dt>Mutter</dt><dd><a href="S005.html">Marianna Riva 336</a></dd><dt>Ehemann</dt><dd>Giuseppe Morosini</dd><dt>Heirat</dt><dd>4 Mai 1794</dd><dt>Kinder</dt><dd>Antonio Morosini (morto giovane, 1807)<br>Giuseppa Morosini (in Bellisomi, di Pavia)</dd><dt>Geschwister</dt><dd><a href="R119.html">Giovanni Battista 119</a><br><a href="R121.html">Stefano Francesco 121</a><br><a href="R122.html">Carlotta 122</a><br><a href="R123.html">Rodolfo Giovanni 123</a><br><a href="R124.html">Margherita Francesca 124</a><br><a href="R125.html">Maria Maddalena 125</a><br><a href="R126.html">Giovanni Pietro 126</a></dd><dt>Wohnsitz</dt><dd>Lugano</dd><dt>Grabstätte</dt><dd>Vezia (esequie nella chiesa di Sant&#x27;Antonio, Lugano)</dd><dt>Quelle</dt><dd>Storia della famiglia Riva, vol. II, pp. 267–273</dd></dl>
+  <aside class="riassunto"><p><strong>Gräfin Riva, verheiratete Morosini</strong><br />
+geb. 2. Juni 1775 · † 1. März 1810, beigesetzt in Vezia<br />
+Tochter von <a href="R110.html">Antonio Francesco Riva 110</a> und <a href="S005.html">Marianna Riva 336</a><br />
+⚭ Giuseppe Morosini (4. Mai 1794)</p></aside>
+  
+  <details class="sez" open><summary><h2>Biografie</h2></summary><div class="corpo-sez">
+<p>Als zweite Tochter von <a href="R110.html">Antonio Francesco Riva 110</a> und <a href="S005.html">Marianna Riva 336</a> heiratet sie am 4. Mai 1794 den Adligen Giuseppe Morosini, Sohn des verstorbenen Luigi, 1785 <em>stellvertretender Kanzler</em> des magnifiquen Rates der Gemeinde Lugano und 1801 <em>Gemeinderat</em>. Am Vorabend der Hochzeit setzt ihr der Vater eine Mitgift von 20.000 Lire von Lugano aus; der Bräutigam fügt eine Gegenmitgift von 10.000 Lire und eine reiche Aussteuer an Schmuck hinzu. Regina verzichtet zugunsten ihrer Brüder auf ihre Erbrechte.</p>
+<p>Aus der Ehe gehen mindestens zwei Kinder hervor: <strong>Antonio Morosini</strong>, der noch als Knabe am 16. Januar 1807 starb (seit drei Jahren Zögling in Sant'Antonio, beigesetzt im Familiengrab der Riva), und <strong>Giuseppa Morosini</strong>, die Carlo Bellisomi aus Pavia heiraten wird.</p>
+<p>Sie verscheidet am 1. März 1810. Ihr Leichnam wird in die Kirche Sant'Antonio überführt und von der Ordensgemeinschaft der Somasker-Patres empfangen; nach den Exequien wird sie noch am selben Abend, ihrem Willen gemäss, nach Vezia zur Villa der Familie Morosini gebracht. Zur Begleichung der mütterlichen Mitgift erhält ihre Tochter Giuseppa, inzwischen Bellisoni, am 20. Dezember 1817 von den Onkeln Riva 5.289 Lire.</p>
+<details class="sez" open><summary><h3>Chronologie</h3></summary><div class="corpo-sez">
+<ul>
+<li>1775-06-02: geboren</li>
+<li>1794-05-04: heiratet Giuseppe Morosini, Sohn des verstorbenen Luigi (Ehevertrag vom 3. Mai)</li>
+<li>1807-01-16: ihr Sohn Antonio Morosini stirbt als Knabe</li>
+<li>1810-03-01: verscheidet; beigesetzt in Vezia</li>
+<li>1817-12-20: ihre Tochter Giuseppa Bellisoni begleicht mit den Onkeln Riva die mütterliche Mitgift</li>
+</ul>
+</div></details></div></details><details class="sez" open><summary><h2>Dokumente</h2></summary><div class="corpo-sez">
+<details class="sez" open><summary><h5>Ehevertrag (1794)</h5></summary><div class="corpo-sez">
+<p>Urkunde vom 3. Mai 1794 über die Bestellung von Mitgift und Gegenmitgift für die Hochzeit von Regina Lucrezia mit Giuseppe Morosini, unterzeichnet vom Vater Graf Antonio Riva, von Regina und vom Bräutigam.
+Im Vertrag vom 3. Mai 1794 bestellt der Vater die Mitgift von 20.000 Lire; der Bräutigam Giuseppe Morosini bestätigt, der Verlobten unter anderem geschenkt zu haben: «Einen Ring mit 25 Brillanten; einen Ring mit blauem Stein, umgeben von 29 Brillanten; eine goldene Tabakdose; eine Perlenkette für den Hals; ein Paar goldene Manschettenbänder mit Reihen feiner Perlen für jede Hand; zwei Paar goldene Ohrringe; zwei goldene Uhren mit goldener Kette und goldenem Zubehör; eine grosse Diamantblume für den Kopfschmuck; ein Paar Ohrringe mit in Gold gefasster Perle» und eine Gegenmitgift von 10.000 Lire auszusetzen (<em>Storia della famiglia Riva</em>, Bd. II, S. 267 und 273).</p>
+<figure class="scan"><a href="../../img/II-268.jpg" target="_blank"><img src="../../img/II-268.jpg" loading="lazy" alt=""></a></figure>
+
+<figure class="scan"><a href="../../img/II-271.jpg" target="_blank"><img src="../../img/II-271.jpg" loading="lazy" alt=""></a></figure>
+
+<p class="trascrizione">«1794, den 3. Mai in Lugano. — Da durch göttliche Gunst eine Ehe geschlossen wurde zwischen dem Edlen Herrn D. Giuseppe Morosini, Sohn des verstorbenen Edlen Herrn D. Luigi, und der Edlen Frau D. Regina Riva, Tochter des Edlen Herrn Vaters D. Antonio, alle Bürger von Lugano, […] kommen sie zu folgenden Vereinbarungen […]: Erstens. Der genannte Herr D. Giuseppe verspricht und verpflichtet sich, die genannte Frau D. Regina zur wahren rechtmässigen Gattin zu nehmen, und sie verspricht und verpflichtet sich ebenfalls, den besagten Herrn D. Giuseppe innerhalb der kommenden Woche zu ihrem rechtmässigen Ehemann zu nehmen, nach der Form des Heiligen Konzils von Trient. Zweitens. Der genannte Herr Vater hat der genannten Frau D. Regina, seiner Tochter, die Mitgift von zwanzigtausend Lire Mailänder Währung zum Lugano-Zins bestellt und bestellt sie […]. Und um dies so zu halten und nicht zuwiderzuhandeln, haben sie ihre Personen und Güter verpflichtet und verpflichten sie, und zu Urkund unterzeichnen sie mit eigener Hand. — C.te Antonio Riva ich bestätige. Regina Riva. Giuseppe Morosini»</p>
+</div></details><details class="sez" open><summary><h5>Quittung der Tochter Giuseppa Bellisoni (1817)</h5></summary><div class="corpo-sez">
+<p>Giuseppa Morosini verh. Bellisoni, Erbin ihrer Mutter, begleicht mit den Onkeln Riva die mütterliche Mitgift und verzichtet auf die Erbrechte.</p>
+<figure class="scan"><a href="../../img/II-272.jpg" target="_blank"><img src="../../img/II-272.jpg" loading="lazy" alt=""></a></figure>
+
+<p class="trascrizione">«Pavia, den zwanzigsten Dezember achtzehnhundertsiebzehn. — Ich Unterzeichnete bekenne, als Erbin meiner verstorbenen Mutter Donna Regina Riva, von meinen Onkeln, den Grafen Riva von Lugano, die Summe von L. 5289:5:1 erhalten zu haben — ich sage fünftausendzweihundertneunundachtzig Lire, fünf Soldi und einen Denaro, pünktlich von Lugano, entsprechend L. 4407 von Mailand samt den zugehörigen Zinsen — zur Begleichung der Mitgift und <em>scherpa</em>, die von den Erben des verstorbenen Grafen Antonio Riva meiner genannten verstorbenen Mutter geschuldet wird, und in Ausführung des von ihr in den Papieren des Ehevertrags vom 3. Mai 1794 gegebenen Versprechens; ich erkläre, auf alle Erbrechte zu verzichten, die meiner genannten Frau Mutter zustehen konnten, wobei ich daher zugunsten der Erben und Nachfolger des verstorbenen Herrn Grafen Antonio Riva eine allgemeine, allgemeinste Abfindung erteile, mütterlicherseits, väterlicherseits, grosselterlicherseits, urgrosselterlicherseits, brüderlicherseits und schwesterlicherseits […]. Und zu Urkund. — Giuseppa Bellisomi geborene Morosini. — Carlo Bellisomi, ich billige obiges»</p></div></details></div></details>
+</article></div>
+<script>try{document.querySelectorAll('.lingue a').forEach(a=>a.addEventListener('click',()=>localStorage.setItem('lang',a.dataset.l)))}catch(e){}</script></body></html>

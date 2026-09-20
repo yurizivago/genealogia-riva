@@ -1,0 +1,132 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Stefano Francesco Riva — Riva Family Genealogical Archive</title>
+<style>
+:root{--bg:#f4f1ea;--card:#fffdf8;--ink:#2a2620;--muted:#8a8272;--line:#c9c2b4;--gold:#b08d57}
+@media(prefers-color-scheme:dark){:root{--bg:#1a1815;--card:#242019;--ink:#ece7dc;--muted:#9a9284;--line:#4a4335;--gold:#c9a86a}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:-apple-system,Segoe UI,Roboto,sans-serif;
+  line-height:1.62;padding:30px 20px 60px}
+a{color:inherit;text-decoration-color:var(--line);text-underline-offset:2px}
+a:hover{text-decoration-color:var(--gold)}
+h1,h2,h3,h4,h5{font-family:"Iowan Old Style","Palatino Linotype",Palatino,Georgia,serif;line-height:1.25}
+.ord{text-transform:none}
+.kick{font-size:12px;letter-spacing:3px;text-transform:uppercase;color:var(--gold);font-weight:600}
+.wrap{max-width:900px;margin:0 auto}
+.sheet{background:var(--card);border:1px solid var(--line);border-radius:16px;
+  box-shadow:0 10px 40px rgba(0,0,0,.07)}
+.badge{display:inline-block;font-size:11.5px;letter-spacing:.4px;border:1px solid var(--gold);
+  color:var(--gold);border-radius:999px;padding:2px 10px}
+.badge.grezza{border-color:var(--line);color:var(--muted)}
+figure{margin:18px 0}
+figure img{width:100%;height:auto;border:1px solid var(--line);border-radius:8px;display:block;background:#fff}
+.ritratto{max-width:340px;margin:0 auto 22px}
+.trascrizione{background:rgba(176,141,87,.07);border-left:3px solid var(--gold);
+  padding:12px 16px;border-radius:0 8px 8px 0;font-size:14.5px}
+.lingue{display:flex;gap:4px;justify-content:center;font-size:12.5px}
+.topbar .lingue{justify-content:flex-end}
+.lingue a{padding:2px 10px;border:1px solid var(--line);border-radius:999px;text-decoration:none;color:var(--muted)}
+.lingue a:hover{border-color:var(--gold);color:var(--ink)}
+.lingue a.on{background:var(--gold);border-color:var(--gold);color:#fff}
+header .lingue{margin-bottom:14px}
+.avviso{font-size:12.5px;color:var(--muted);margin:0 0 14px;font-style:italic}
+blockquote{border-left:3px solid var(--line);margin:16px 0;padding:2px 16px;color:var(--muted)}
+
+.topbar{max-width:900px;margin:0 auto 18px;display:flex;justify-content:space-between;
+  align-items:center;font-size:13px;color:var(--muted);gap:14px;flex-wrap:wrap}
+article{padding:34px 40px 40px}
+article h1{font-size:34px;margin:0 0 4px}
+.sub{color:var(--muted);font-size:15px;margin:0 0 4px}
+.tit{color:var(--gold);font-size:13.5px;letter-spacing:.6px;text-transform:uppercase;margin:0 0 18px}
+.dati{display:grid;grid-template-columns:max-content 1fr;gap:6px 18px;margin:0 0 26px;
+  padding:18px 20px;background:rgba(176,141,87,.06);border-radius:12px;font-size:14px}
+.dati dt{color:var(--muted);font-size:11.5px;text-transform:uppercase;letter-spacing:.4px;padding-top:3px}
+.dati dd{margin:0}
+article h2{font-size:23px;margin:30px 0 10px;padding-bottom:6px;border-bottom:1px solid var(--line)}
+article h3{font-size:18px;margin:24px 0 8px}
+article h5{font-size:15px;margin:26px 0 6px;color:var(--gold)}
+.vuota{color:var(--muted);font-style:italic}
+.riassunto{margin:0 0 26px;padding:16px 22px;background:var(--card);border:1px solid var(--line);
+  border-left:4px solid var(--gold);border-radius:0 12px 12px 0;font-size:15.5px;line-height:1.7}
+.riassunto p{margin:0}
+.riassunto p:first-child{font-size:16.5px}
+.sez > summary{list-style:none;cursor:pointer;position:relative;outline:none}
+.sez > summary::-webkit-details-marker{display:none}
+.sez > summary::before{content:"▾";position:absolute;left:-20px;top:.55em;font-size:12px;
+  color:var(--muted);transition:transform .15s ease;display:inline-block}
+.sez:not([open]) > summary::before{transform:rotate(-90deg)}
+.sez > summary:hover::before{color:var(--gold)}
+.sez > summary h2,.sez > summary h3,.sez > summary h5{margin-top:26px}
+.sez:not([open]) > summary h2{border-bottom-style:dashed}
+.corpo-sez{margin-left:0}
+@media(max-width:640px){article{padding:24px 20px 30px}.dati{grid-template-columns:1fr;gap:2px 0}
+  .dati dd{margin-bottom:8px}}
+</style></head><body>
+<div class="topbar">
+  <a href="../index.html">‹ Family tree</a>
+  <nav class="lingue"><a class="" href="../../it/persone/R121.html" hreflang="it" data-l="it">Italiano</a><a class="on" href="../../en/persone/R121.html" hreflang="en" data-l="en">English</a><a class="" href="../../es/persone/R121.html" hreflang="es" data-l="es">Español</a><a class="" href="../../fr/persone/R121.html" hreflang="fr" data-l="fr">Français</a><a class="" href="../../de/persone/R121.html" hreflang="de" data-l="de">Deutsch</a></nav>
+  <span><span class="badge">record verified against the book</span></span>
+  <span><a href="R120.html">‹ previous</a> · <a href="R122.html">next ›</a></span>
+</div>
+<div class="wrap sheet"><article>
+  <h1>Stefano Francesco Riva</h1>
+  <p class="sub">b. 15 June 1777 · † 1842</p>
+  <p class="tit">121</p>
+  
+  <dl class='dati'><dt>Title</dt><dd>Conte</dd><dt>Occupation</dt><dd>Rivoluzionario cisalpino; funzionario a Milano (Ministero della Guerra; I.R. Direzione delle poste)</dd><dt>Offices</dt><dd>Capo battaglione della Rivoluzione di Lugano (1798)<br>Viceprefetto di Lugano (1798)<br>Capo sezione al Ministero della Guerra del Regno d&#x27;Italia (1801–1810)<br>Segretario della I.R. Direzione delle poste, Milano (1819)</dd><dt>Born</dt><dd>15 June 1777</dd><dt>Died</dt><dd>1842</dd><dt>Father</dt><dd><a href="R110.html">Antonio Francesco Riva 110</a></dd><dt>Mother</dt><dd><a href="S005.html">Marianna Riva 336</a></dd><dt>Siblings</dt><dd><a href="R119.html">Giovanni Battista 119</a><br><a href="R120.html">Regina Lucrezia 120</a><br><a href="R122.html">Carlotta 122</a><br><a href="R123.html">Rodolfo Giovanni 123</a><br><a href="R124.html">Margherita Francesca 124</a><br><a href="R125.html">Maria Maddalena 125</a><br><a href="R126.html">Giovanni Pietro 126</a></dd><dt>Residence</dt><dd>Milano (Contrada del Monte di Pietà, poi Contrada del Giardino)</dd><dt>Citizenship</dt><dd>Cisalpina (1798); milanese</dd><dt>Source</dt><dd>Storia della famiglia Riva, vol. II, pp. 273–281</dd></dl>
+  <aside class="riassunto"><p><strong>Count · leader of the «Revolution of Lugano» (1798) · official in Milan</strong><br />
+b. 15 June 1777, Lugano · d. 1842, Milan<br />
+son of <a href="R110.html">Antonio Francesco Riva 110</a> and <a href="S005.html">Marianna Riva 336</a> · unmarried</p></aside>
+  
+  <figure class="scan"><a href="../../img/II-275.jpg" target="_blank"><img src="../../img/II-275.jpg" loading="lazy" alt=""></a></figure>
+
+<p><em>Portrait of Stefano Riva (1777–1842). Painter: Pietro Lucchini. Owner: Dr Waldo Riva.</em></p>
+<details class="sez" open><summary><h2>Biography</h2></summary><div class="corpo-sez">
+<p>Third son of <a href="R110.html">Antonio Francesco Riva 110</a>, he is the most famous — and most controversial — figure of the family: the leader of the <strong>«Revolution of Lugano»</strong> of 1798, later an exile and an official in Milan.</p>
+<p>He studied philosophy in Lugano (1786–1793) and law at Pavia (1794–1796); he knew Latin, French and a little German. In November 1797 he took his first post as registry clerk at the <strong>Ministry of War in Milan</strong>, where he became fired with enthusiasm for the ideas of the French Revolution.</p>
+<p>With the Cisalpine Republic proclaimed in Lombardy, he prepared, together with his younger brother <strong>Rodolfo</strong> <a href="R123.html">(123)</a> and other Ticinese émigrés, the conspiracy known as the <strong>Revolution of Lugano</strong>: on the night of <strong>15 February 1798</strong> he landed with a flotilla of patriots at the mouth of the Cassarate to detach Lugano from the Swiss Cantons and annex it to the Cisalpine Republic. The uprising failed in the face of popular resistance («Free and Swiss!»); the patriots fell back on Campione, then on Bissone and Mendrisio.</p>
+<p>Appointed <strong>vice-prefect</strong> of Lugano by the prefect Francesco Capra (1798), he received <strong>Cisalpine citizenship</strong> from the Cisalpine Grand Council. In the counter-revolutionary uprisings of <strong>29 April 1799</strong> his house (later the S. Anna college) was pillaged and his rich <strong>collection of antiquities and arms</strong> ruined and dispersed; on 12 June 1799 his property was sequestrated. From then on he <strong>never returned to Lugano</strong> and settled permanently in <strong>Milan</strong>.</p>
+<p>There he made a career in the military administration of the Kingdom of Italy: section head at the Ministry of War (salary of up to 4,000 lire, 1801–1810), secretary at the Central Accounting Office of the Engineers, then — under the Austrian government — secretary of the Pensions Commission (1818) and of the <strong>I.R. Directorate of Posts</strong> (1819), an occupation he soon abandoned. He retired in 1823 after 23 years of service.</p>
+<p>A man of culture, he took part in Milanese intellectual life and was a <strong>friend of Count Federico Confalonieri</strong>, who recalls him several times in his correspondence and mourns his death «in grief-stricken words». His planned marriage came to nothing in 1813; he did not marry and had no children. On the death of his brother Giovanni Battista <a href="R119.html">(119)</a> in 1834, he was his <strong>sole heir</strong>. He died in Milan in 1842.</p>
+<details class="sez" open><summary><h3>Chronology</h3></summary><div class="corpo-sez">
+<ul>
+<li>1777-06-05: born in Lugano <em>(the biography in the book gives 15 June; the list of births gives 5 June)</em></li>
+<li>1786–1793: studies philosophy in Lugano</li>
+<li>1794–1796: studies law at Pavia</li>
+<li>1797-11: registry clerk at the Ministry of War in Milan</li>
+<li>1798-02-15: battalion commander of the Revolution of Lugano (landing at the Cassarate)</li>
+<li>1798: vice-prefect of Lugano; obtains Cisalpine citizenship</li>
+<li>1799-04-29: his house and collections are pillaged</li>
+<li>1799-06-12: his property in Lugano is sequestrated; he moves to Milan</li>
+<li>1801: section head of the 3rd division of the Ministry of War</li>
+<li>1805: secretary at the Central Accounting Office of the Engineers</li>
+<li>1813-01-26: writes to his brother Rodolfo that his marriage has «definitively come to nothing»</li>
+<li>1818: secretary of the Pensions Commission</li>
+<li>1819-05-19: provisional secretary of the I.R. Directorate of Posts</li>
+<li>1823-05-29: pension of L. 860 for 23 years of service</li>
+<li>1834: sole heir of his brother <a href="R119.html">Giovanni Battista 119</a></li>
+<li>1842: dies in Milan <em>(the genealogical cartouche gives 1841)</em></li>
+</ul>
+<details class="sez" open><summary><h4>The Revolution of Lugano (15 February 1798)</h4></summary><div class="corpo-sez">
+<p class="trascrizione">«History records the main revolutionary leaders who, together with Stefano Riva, battalion commander, and his brother Rodolfo, captain, were the architect Zaccaria Rè of Sonvico, Giovanni Reali son of the late Sebastiano of Cadro, Bartolomeo Barca of Bioggio and the Galeazzi. By way of Como – Argegno – Valle d'Intelvi he reaches the Valsolda and, having crossed the lake, lands on the night of 15 February 1798, with a flotilla of patriots, at the mouth of the Cassarate» (<em>Storia della famiglia Riva</em>, vol. II, p. 274). From Campione he addresses to the Helvetic representatives a proclamation ordering the volunteers to disarm, «otherwise the republican bayonets will know how to glut themselves on the blood of their enemies» (p. 276)</p>
+</div></details><details class="sez" open><summary><h4>The Milanese exile and the friendship with Confalonieri</h4></summary><div class="corpo-sez">
+<p class="trascrizione">«He is a friend of Count Federico Confalonieri; the latter recalls him several times in his correspondence and mourns his death in grief-stricken words» (<em>Storia della famiglia Riva</em>, vol. II, p. 279)</p>
+</div></details></div></details></div></details><details class="sez" open><summary><h2>Documents</h2></summary><div class="corpo-sez">
+<details class="sez" open><summary><h5>Letter from the Minister of War (1805)</h5></summary><div class="corpo-sez">
+<p>The Minister of War of the Kingdom of Italy instructs Stefano Riva, secretary at the Central Accounting Office of the Engineers, to assist provisionally the 2nd Division of the Ministry.</p>
+<figure class="scan"><a href="../../img/II-277.jpg" target="_blank"><img src="../../img/II-277.jpg" loading="lazy" alt=""></a></figure>
+
+<p>«Division II — Engineers. Milan, 3 April 1805. — The Minister of War. — To Mr Stefano Riva, Secretary at the Central Accounting Office of the Engineers. — In view of the multiplicity of affairs with which the 2nd Division of this Ministry is at this moment burdened, and in view of the simultaneous illness of the deputy head of office Bianchi d'Adda, it is necessary, Mr Secretary, that you be so kind as to assist provisionally in its operations. It will therefore be for your activity and your known zeal to arrange matters so that, without as far as possible harming the course of the business relating to the Central Accounting Office of the Engineers to which you belong, you find yourself able to attend also to the discharge of the most pressing among those that daily crowd upon the aforementioned Division. I have the pleasure of greeting you with esteem. Domenico Pino»</p>
+</div></details><details class="sez" open><summary><h5>Appointment as secretary of the I.R. Directorate of Posts (1819)</h5></summary><div class="corpo-sez">
+<p>Under the Austrian government, Stefano Riva is appointed provisional secretary of the I.R. Directorate of Posts in Milan, in place of the lawyer Beccaria.</p>
+<figure class="scan"><a href="../../img/II-280.jpg" target="_blank"><img src="../../img/II-280.jpg" loading="lazy" alt=""></a></figure>
+
+<p class="trascrizione">«Milan, 19 May 1819. — The Government, having been informed of your praiseworthy conduct and of the good services you have hitherto rendered, has appointed you, in place of Mr Beccaria — promoted to the post of I.R. Secretary of Government — provisional Secretary of the I.R. Directorate of Posts, with a salary of three thousand five hundred lire a year […]. In communicating this appointment to you, you are advised that the Government is at the same time informing both the aforesaid Directorate of Posts and the Pensions Commission, urging you to present yourself promptly to the Directorate itself in order to take the oath of office into the hands of the Director […]. Signed: Strassoldo. Sub-signed Mugiasca. — To Count Stefano Riva, provisional Secretary of the I.R. Directorate of Posts. [True copy, notary Dr Giorgio Sauli, Milan, 31 March 1821.]»</p>
+</div></details><details class="sez" open><summary><h5>Donation for the monument to Giuseppe Longhi (1831)</h5></summary><div class="corpo-sez">
+<p>Receipt for Stefano Riva's subscription to the monument to the engraver Giuseppe Longhi.</p>
+<figure class="scan"><a href="../../img/II-281.jpg" target="_blank"><img src="../../img/II-281.jpg" loading="lazy" alt=""></a></figure>
+
+<p class="trascrizione">«No. 5. Milan, 20 August 1831. — Among the contributors to the monument of Cavalier Giuseppe Longhi is Mr Stefano Riva, for the sum of 12 Austrian lire. Donations No. one»</p></div></details></div></details>
+</article></div>
+<script>try{document.querySelectorAll('.lingue a').forEach(a=>a.addEventListener('click',()=>localStorage.setItem('lang',a.dataset.l)))}catch(e){}</script></body></html>

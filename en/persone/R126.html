@@ -1,0 +1,167 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Giovanni Pietro Riva — Riva Family Genealogical Archive</title>
+<style>
+:root{--bg:#f4f1ea;--card:#fffdf8;--ink:#2a2620;--muted:#8a8272;--line:#c9c2b4;--gold:#b08d57}
+@media(prefers-color-scheme:dark){:root{--bg:#1a1815;--card:#242019;--ink:#ece7dc;--muted:#9a9284;--line:#4a4335;--gold:#c9a86a}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:-apple-system,Segoe UI,Roboto,sans-serif;
+  line-height:1.62;padding:30px 20px 60px}
+a{color:inherit;text-decoration-color:var(--line);text-underline-offset:2px}
+a:hover{text-decoration-color:var(--gold)}
+h1,h2,h3,h4,h5{font-family:"Iowan Old Style","Palatino Linotype",Palatino,Georgia,serif;line-height:1.25}
+.ord{text-transform:none}
+.kick{font-size:12px;letter-spacing:3px;text-transform:uppercase;color:var(--gold);font-weight:600}
+.wrap{max-width:900px;margin:0 auto}
+.sheet{background:var(--card);border:1px solid var(--line);border-radius:16px;
+  box-shadow:0 10px 40px rgba(0,0,0,.07)}
+.badge{display:inline-block;font-size:11.5px;letter-spacing:.4px;border:1px solid var(--gold);
+  color:var(--gold);border-radius:999px;padding:2px 10px}
+.badge.grezza{border-color:var(--line);color:var(--muted)}
+figure{margin:18px 0}
+figure img{width:100%;height:auto;border:1px solid var(--line);border-radius:8px;display:block;background:#fff}
+.ritratto{max-width:340px;margin:0 auto 22px}
+.trascrizione{background:rgba(176,141,87,.07);border-left:3px solid var(--gold);
+  padding:12px 16px;border-radius:0 8px 8px 0;font-size:14.5px}
+.lingue{display:flex;gap:4px;justify-content:center;font-size:12.5px}
+.topbar .lingue{justify-content:flex-end}
+.lingue a{padding:2px 10px;border:1px solid var(--line);border-radius:999px;text-decoration:none;color:var(--muted)}
+.lingue a:hover{border-color:var(--gold);color:var(--ink)}
+.lingue a.on{background:var(--gold);border-color:var(--gold);color:#fff}
+header .lingue{margin-bottom:14px}
+.avviso{font-size:12.5px;color:var(--muted);margin:0 0 14px;font-style:italic}
+blockquote{border-left:3px solid var(--line);margin:16px 0;padding:2px 16px;color:var(--muted)}
+
+.topbar{max-width:900px;margin:0 auto 18px;display:flex;justify-content:space-between;
+  align-items:center;font-size:13px;color:var(--muted);gap:14px;flex-wrap:wrap}
+article{padding:34px 40px 40px}
+article h1{font-size:34px;margin:0 0 4px}
+.sub{color:var(--muted);font-size:15px;margin:0 0 4px}
+.tit{color:var(--gold);font-size:13.5px;letter-spacing:.6px;text-transform:uppercase;margin:0 0 18px}
+.dati{display:grid;grid-template-columns:max-content 1fr;gap:6px 18px;margin:0 0 26px;
+  padding:18px 20px;background:rgba(176,141,87,.06);border-radius:12px;font-size:14px}
+.dati dt{color:var(--muted);font-size:11.5px;text-transform:uppercase;letter-spacing:.4px;padding-top:3px}
+.dati dd{margin:0}
+article h2{font-size:23px;margin:30px 0 10px;padding-bottom:6px;border-bottom:1px solid var(--line)}
+article h3{font-size:18px;margin:24px 0 8px}
+article h5{font-size:15px;margin:26px 0 6px;color:var(--gold)}
+.vuota{color:var(--muted);font-style:italic}
+.riassunto{margin:0 0 26px;padding:16px 22px;background:var(--card);border:1px solid var(--line);
+  border-left:4px solid var(--gold);border-radius:0 12px 12px 0;font-size:15.5px;line-height:1.7}
+.riassunto p{margin:0}
+.riassunto p:first-child{font-size:16.5px}
+.sez > summary{list-style:none;cursor:pointer;position:relative;outline:none}
+.sez > summary::-webkit-details-marker{display:none}
+.sez > summary::before{content:"▾";position:absolute;left:-20px;top:.55em;font-size:12px;
+  color:var(--muted);transition:transform .15s ease;display:inline-block}
+.sez:not([open]) > summary::before{transform:rotate(-90deg)}
+.sez > summary:hover::before{color:var(--gold)}
+.sez > summary h2,.sez > summary h3,.sez > summary h5{margin-top:26px}
+.sez:not([open]) > summary h2{border-bottom-style:dashed}
+.corpo-sez{margin-left:0}
+@media(max-width:640px){article{padding:24px 20px 30px}.dati{grid-template-columns:1fr;gap:2px 0}
+  .dati dd{margin-bottom:8px}}
+</style></head><body>
+<div class="topbar">
+  <a href="../index.html">‹ Family tree</a>
+  <nav class="lingue"><a class="" href="../../it/persone/R126.html" hreflang="it" data-l="it">Italiano</a><a class="on" href="../../en/persone/R126.html" hreflang="en" data-l="en">English</a><a class="" href="../../es/persone/R126.html" hreflang="es" data-l="es">Español</a><a class="" href="../../fr/persone/R126.html" hreflang="fr" data-l="fr">Français</a><a class="" href="../../de/persone/R126.html" hreflang="de" data-l="de">Deutsch</a></nav>
+  <span><span class="badge">record verified against the book</span></span>
+  <span><a href="R125.html">‹ previous</a></span>
+</div>
+<div class="wrap sheet"><article>
+  <h1>Giovanni Pietro Riva</h1>
+  <p class="sub">b. 23 December 1784 · † 18 June 1849</p>
+  <p class="tit">126</p>
+  
+  <dl class='dati'><dt>Title</dt><dd>Conte</dd><dt>Occupation</dt><dd>Dottore in legge (Pavia); amministratore del fidecommesso Riva</dd><dt>Offices</dt><dd>Supplementario d&#x27;appello per Lugano (1842, riconfermato 1843)<br>Amministratore del fidecommesso perpetuo Riva</dd><dt>Born</dt><dd>23 December 1784</dd><dt>Died</dt><dd>18 June 1849</dd><dt>Father</dt><dd><a href="R110.html">Antonio Francesco Riva 110</a></dd><dt>Mother</dt><dd><a href="S005.html">Marianna Riva 336</a></dd><dt>Wife</dt><dd>Eurosia Cantù</dd><dt>Marriage</dt><dd>26 June 1833</dd><dt>Children</dt><dd>Antonio Francesco 138<br>Regina Luigia Fortunata 139</dd><dt>Siblings</dt><dd><a href="R119.html">Giovanni Battista 119</a><br><a href="R120.html">Regina Lucrezia 120</a><br><a href="R121.html">Stefano Francesco 121</a><br><a href="R122.html">Carlotta 122</a><br><a href="R123.html">Rodolfo Giovanni 123</a><br><a href="R124.html">Margherita Francesca 124</a><br><a href="R125.html">Maria Maddalena 125</a></dd><dt>Residence</dt><dd>Lugano, contrada di Verla (Palazzo in Verla, civico n. 204)</dd><dt>Burial</dt><dd>Lugano, cimitero — sarcofago da lui fatto erigere, opera del giovane scultore Lucchini</dd><dt>Source</dt><dd>Storia della famiglia Riva, vol. II, pp. 300–305</dd></dl>
+  <aside class="riassunto"><p><strong>Count · doctor of law · administrator of the Riva fideicommissum · the last of the eight children of Antonio Francesco</strong><br />
+b. 23 December 1784 · d. 18 June 1849<br />
+son of <a href="R110.html">Antonio Francesco Riva 110</a> and <a href="S005.html">Marianna Riva 336</a><br />
+⚭ Eurosia Cantù (26 June 1833)</p></aside>
+  
+  <figure class="scan"><a href="../../img/II-301.jpg" target="_blank"><img src="../../img/II-301.jpg" loading="lazy" alt=""></a></figure>
+
+<p><em>«126. PIETRO, 1784-1849. Owner: Dr Waldo Riva.»</em></p>
+<details class="sez" open><summary><h2>Biography</h2></summary><div class="corpo-sez">
+<p>Last of the eight children of <a href="R110.html">Antonio Francesco Riva 110</a> and <a href="S005.html">Marianna Riva 336</a>, he came into the world on 23 December 1784 <strong>under the name of Giovanni Pietro, later always and only called Pietro</strong>.</p>
+<p>In 1804 he attended the philosophy course at the Collegio di S. Antonio; he then studied law at Pavia, where he passed his first examination with full marks in May 1805 and took his degree. He never practised as a lawyer — but he would write with his own hand the briefs of his own lawsuits, which were many.</p>
+<p>By the Lugano woman of Valsolda origin <strong>Rosa (or Eurosia) Cantù</strong>, daughter of Antonio and Domenica Trivella, born on 6 January 1797 and died on 17 November 1887, he had from 1820 a natural son. In June 1829 he lodged an appeal with the Grand Council asking for the sovereign grace of being able to legitimise him: his sister-in-law Chiara Riva 306, widow of his brother <a href="R123.html">Rodolfo 123</a>, appealed in turn to protect her own offspring, so that the decision should not affect the property bound by fideicommissum. After two commissions and two debates the Grand Council «resolves to leave the matter on the table, thus… resolves nothing!». The son would be legitimised by Pietro's subsequent marriage to Rosa Cantù on <strong>26 June 1833</strong>. <em>(The book does not name him in that passage, but it is evidently Antonio 138, born on 22 December 1820 to Eurosia Cantù.)</em></p>
+<p>A month after the wedding, on 27 July 1833, he bought from his nephew Antonio 128, by deed of Antonio Vegezzi, the part of the town house already assigned to the latter's father in the divisions among the brothers — in Lugano, contrada di Verla, house no. 204, with garden, shared courtyard, two warehouses and rooms — for 6,600 cantonal lire. In 1835 he was also owner of the part of the Palazzo in Verla bought from the heirs of his brother Rodolfo, of the <strong>Ronco di Giroggio</strong> (22 <em>pertiche</em> and 3 <em>tavole</em>, bought from his uncle Raffaele 115) and of the <strong>Ciosetto in Caragna</strong>, bought from Giacomo Bernasconi.</p>
+<p>In the 1830s and 1840s his activity was above all that of landowner and lender: he assisted the engineer Pasquale Lucchini at the public auction of Bioggio on 7 January 1836; he lent 6,000 cantonal lire to the councillor Stefano Riva 341 (1837), 5,000 to Giov. Battista Maderni of Capolago (1839), 2,000 to Antonio Porta of Manno (1840); he sold to the Ferrari of Rancate a plot in which, around 1820, «vases of Etruscan origin had been discovered». As <strong>administrator of the perpetual Riva fideicommissum</strong> he settled in 1840 the obligations relating to the studies of his brother <a href="R121.html">Stefano 121</a> that remained from the administration of his brother <a href="R119.html">Giovanni Battista 119</a>, and in that capacity he pursued several lawsuits — against Gaetano Riva 173 in 1841-1842 and against Giosuè Rainoni in 1842.</p>
+<p>On 11 January 1842 the Grand Council elected him <strong>substitute judge of appeal</strong> in place of Pietro Grassi of Bioggio, who had resigned; he was re-confirmed on 5 May 1843. He assembled a remarkable collection of arms, now dispersed, and had the family sarcophagus erected in the cemetery of Lugano, an early work of the sculptor Lucchini.</p>
+<p>He died on 18 June 1849, aged 64. The same day his son Antonio 138 handed to the notary Crispino Lurati the holograph will of 2 January 1846, with a codicil and some declarations: universal heirs are the two children, Antonio and Regina 139, with a fideicommissum of over 172,000 lire to be handed down to Antonio.</p>
+<details class="sez" open><summary><h3>Chronology</h3></summary><div class="corpo-sez">
+<ul>
+<li>1784-12-23: born, under the name of Giovanni Pietro</li>
+<li>1804: attends the philosophy course at the Collegio di S. Antonio</li>
+<li>1805-05: first examination with full marks at Pavia; takes his degree in law there</li>
+<li>1820: birth of the natural son he had by Rosa (Eurosia) Cantù</li>
+<li>1829-06: appeals to the Grand Council for the sovereign grace of legitimising him; Chiara 306 appeals to protect her own offspring</li>
+<li>1829-06-27: the Grand Council debates the appeal</li>
+<li>1830-03-09: the landamman G. B. Quadri appoints a new commission (the lawyer Antonio Quadri, Caglioni, Polloni, Pietro Rossi, Poglia), which reports on 13 March</li>
+<li>1830-07-26: the Grand Council resolves not to grant the petition and leaves «the matter on the table» <em>(the book sets out these steps out of chronological order: the resolution of 26 July 1830 is stated before the new appeal of 9 March 1830)</em></li>
+<li>1833-06-26: marries Rosa (Eurosia) Cantù; the son is legitimised by subsequent marriage</li>
+<li>1833-07-27: deed of Antonio Vegezzi — buys from his nephew Antonio 128 part of the house in contrada di Verla (no. 204) for L. 6,600 cantonal</li>
+<li>1835: is owner of the part of the Palazzo in Verla of the heirs of <a href="R123.html">Rodolfo 123</a>, of the Ronco di Giroggio and of the Ciosetto in Caragna</li>
+<li>1836-01-07: assists the engineer Pasquale Lucchini at the public auction in the square of Bioggio</li>
+<li>1837-02-14: the Patrician Administration of Bioggio invites him to adapt his pew in the parish church</li>
+<li>1837-10-05: lends L. cant. 6,000 to the councillor Stefano Riva 341 for the farm at Molinazzo di Castagnola</li>
+<li>1839-03-09: lends L. 5,000 to Giov. Battista Maderni of Capolago</li>
+<li>1839-04-30: sells to the Ferrari of Rancate a plot where around 1820 «vases of Etruscan origin» had come to light</li>
+<li>1840-01-17: lends L. cant. 2,000 to Antonio Porta of Manno</li>
+<li>1840-08-20 / 1840-09-07: as administrator of the perpetual fideicommissum settles the obligations for the studies of his brother <a href="R121.html">Stefano 121</a></li>
+<li>1841–1842: in litigation against Gaetano Riva 173; appeals from the judgment of 12 November 1841 of the Civil Tribunal of First Instance</li>
+<li>1842-01-11: the Grand Council elects him substitute judge of appeal</li>
+<li>1842: in litigation with Giosuè Rainoni of Lugano; appeals from the judgment of 2 August 1842</li>
+<li>1843-05-05: re-confirmed as substitute judge of appeal for Lugano</li>
+<li>1845-07-18: deed of Giuseppe Caldelari — gives his son Antonio 138, for his marriage to Agnese Grasselli, L. Milanese 50,000 as part of his legitim</li>
+<li>1846-01-02: makes his holograph will (codicil of 3 March 1847; declarations of 16 May and 29 December 1845)</li>
+<li>1849-06-18: dies; the same day his son hands the will to the notary Crispino Lurati</li>
+<li>1850-07-29: inventory of the estate, drawn up by the canon Giovanni Solari and by his son Antonio, appraiser Pasquale Lurati</li>
+<li>1850-09: Odoardo 323, who handles the probate business, receives from the heirs L. 1,032.18 as fee</li>
+</ul>
+</div></details><details class="sez" open><summary><h3>Estate</h3></summary><div class="corpo-sez">
+<p>In 1835 he owns his part of the <strong>Palazzo in Verla</strong> (partly bought from the heirs of his brother <a href="R123.html">Rodolfo 123</a>, partly from his nephew Antonio 128 in 1833), the <strong>Ronco di Giroggio</strong> of 22 <em>pertiche</em> and 3 <em>tavole</em> bought from his uncle Raffaele 115 and the <strong>Ciosetto in Caragna</strong> bought from Giacomo Bernasconi; later the <strong>farm of the Chioso di Bioggio</strong>, the <strong>farm of Rancate</strong>, the meadows of the <strong>Molinazzo di Bioggio</strong>, the <strong>wood of Pian Scairolo</strong> and the <strong>cellar of Caprino</strong>.</p>
+<p>The will of 2 January 1846 names the two children as universal heirs:</p>
+<ul>
+<li>to <strong>Regina 139</strong> may be assigned the farm of Rancate (L. 50,000 cantonal), the meadow (L. 4,000) and part of the dwelling house in Lugano with its furniture (L. 24,000), to be inhabited by her and her mother; should Regina marry, the house returns to Antonio against a payment of L. 20,000, the mother keeping the right of habitation of the noble apartment and the mezzanines beneath it;</li>
+<li>to <strong>Antonio 138</strong> the farm of the Chioso di Bioggio (L. 60,000 cantonal) and, as fideicommissary property, the farm of the Ronco di Giroggio with the wood of Pian Scairolo (L. 36,000, of which 20,000 fideicommissary and 16,000 for purchase and expenses), besides the meadows of Molinazzo and the cellar of Caprino, to be enjoyed in half with his sister. Should Regina die without legitimate succession, her share returns to Antonio.</li>
+</ul>
+<p>The fideicommissary property to be handed down to Antonio is fixed at <strong>L. 172,941.12</strong>; that left to him by his uncle <a href="R121.html">Stefano 121</a> at <strong>L. cantonal 154,096.4</strong>. Executor is the canon Giovanni Solari, to whom he leaves L. 2,000 Milanese and L. 30,000 cantonal «so that he may dispose of it as by the instructions contained in a separate letter». He also provides for 50 masses at each of the convents of the religious of Lugano and 200 large <em>micche</em> of wheat for the poor of the city; he bequeaths L. 200 each to his great-nephews and great-nieces Pietro son of the late Domenico Lucchini of Arasio and Marianna Rusca of Locarno and to Antonio son of Bartolomeo Bettelini of Ascona and of Carlotta Rusca of Locarno, and L. 100 each to Elisabetta Ghirlanda, «sister-in-law (?)», and to Filippo Doninelli son of the late Giuseppe.</p>
+<details class="sez" open><summary><h4>The legitimation of the natural son (1829-1833)</h4></summary><div class="corpo-sez">
+<p class="trascrizione">«In June 1829 he lodges an appeal with the Grand Council, in which he asks for the sovereign grace of being able to legitimise a natural son he had from 1820 by Rosa or Eurosia Cantù, daughter of Antonio and Domenica Trivella, of Valsolda origin, born on 6 January 1797 and died on 17 November 1887, who became his wife on 26 June 1833. Chiara widow of the late count Rodolfo (122 [<em>recte</em> 123]) appeals for her offspring, so that the decision on the appeal of her brother-in-law Pietro should not affect the property bound by fideicommissum. […] The Grand Council resolves to leave the matter on the table, thus… resolves nothing! The said son is later legitimised by the subsequent marriage of Pietro to Rosa Cantù» (<em>Storia della famiglia Riva</em>, vol. II, p. 300)</p>
+</div></details><details class="sez" open><summary><h4>The Etruscan vases of Rancate (1839)</h4></summary><div class="corpo-sez">
+<p>«By deed of Antonio Vegezzi of 30 April 1839 he sells to Felice, Domenico and Giovanni Ferrari sons of the late Francesco of Rancate a meadow and garden plot at Rancate for Milanese lire 327, in which land, around 1820, vases of Etruscan origin had been discovered» (<em>Storia della famiglia Riva</em>, vol. II, p. 302)</p>
+</div></details><details class="sez" open><summary><h4>The sarcophagus in the cemetery of Lugano</h4></summary><div class="corpo-sez">
+<p>Pasqualigo, describing the cemetery of Lugano, recalls the tomb that Pietro had erected there: «majestic too is the sarcophagus erected by Count don Pietro Riva, at whose sides two statues were placed, one representing faith, with the chalice and the host of love, the other, on the left, representing religion, which grasps the banner of Christ, I mean the cross. The second figure is a little stiff, the folds of the veils hard, these are the only flaws, though quite forgivable in a young man who was beginning the arduous career of sculptor, that are found in this work by Lucchini» (<em>Storia della famiglia Riva</em>, vol. II, p. 305)</p>
+</div></details><details class="sez" open><summary><h4>The inscription dictated by Odoardo (323)</h4></summary><div class="corpo-sez">
+<p>Odoardo 323 — whom the book calls Edoardo — dictates the inscription «for the portal of the Church»:</p>
+<blockquote>
+<p>HE LIVED HAPPY
+IN THE ESTEEM OF THE GOOD AND OF HIMSELF
+IN THE HOLY JOYS OF THE FAMILY
+COUNT PIETRO RIVA
+WHAT LASTS DOWN HERE?…
+A FEW HOURS OF SPASM AND HE WAS NO MORE
+DYING HE SAID, TURNING TO HIS KIN:
+MY BELOVED
+DYING WEIGHS NOT ON ME, BUT LEAVING YOU
+OH INEFFABLE SORROW!…
+RELIGION, HIS GUIDE IN LIFE,
+TRAMPLED DOWN HIS PASSING
+HE LIVED 64 YEARS.</p>
+</blockquote>
+<p>(<em>Storia della famiglia Riva</em>, vol. II, p. 305)</p>
+</div></details><details class="sez" open><summary><h4>Misprints in the book</h4></summary><div class="corpo-sez">
+<p>On p. 300 his brother Rodolfo is designated twice with the number <strong>122</strong> — «Chiara widow of the late count Rodolfo (122)» and «of the part of the Palazzo in Verla acquired by the heirs of the late Rodolfo (122)» —, but 122 is his sister <a href="R122.html">Carlotta 122</a>: Rodolfo's number is <strong>123</strong>, as by the chapter title «123. RODOLFO» (p. 285). In the quotations the correction is marked in square brackets; in the text of the record the reference is already to <a href="R123.html">Rodolfo 123</a>. The same misprint recurs on pp. 285 and 292 (see <a href="R123.html">Rodolfo 123</a>).</p>
+<p>By contrast the following are not certain misprints, and remain reported as printed: the appraiser of the inventory of 1850, called on p. 304 <strong>Pasquale Lurati</strong> while on p. 302 the engineer <strong>Pasquale Lucchini</strong> appears (and the notary is Crispino Lurati); and the form <strong>Edoardo</strong> for Odoardo 323.</p>
+</div></details></div></details></div></details><details class="sez" open><summary><h2>Documents</h2></summary><div class="corpo-sez">
+<details class="sez" open><summary><h5>Letter from the Patrician Administration of Bioggio (1837)</h5></summary><div class="corpo-sez">
+<p>The patriciate of Bioggio asks Count Pietro to have his pew in the parish church adapted, because it is not uniform with the others.</p>
+<figure class="scan"><a href="../../img/II-303.jpg" target="_blank"><img src="../../img/II-303.jpg" loading="lazy" alt=""></a></figure>
+
+<p>Caption in the book: <em>«Letter of 14 February 1837 from the Patrician Administration of Bioggio to Pietro (126), concerning the pew in the Church»</em> (p. 303)</p>
+<p>Transcription: «Bioggio, 14 February 1837. — The Patrician Administration of the Commune of Bioggio. — To Lord Count D.n Pietro Riva. — This Administration having observed that the pew placed by you in our Parish Church is not uniform with the others, and wishing to preserve uniformity as far as possible, begs you to have your pew adapted as soon as possible, so as to make it resemble the others. In the hope of being obliged, it thanks you in advance. Greetings and respect. — For the Patrician Administration, The President G. B. Rossi. — The Secretary G. B. B[…]»</p></div></details></div></details>
+</article></div>
+<script>try{document.querySelectorAll('.lingue a').forEach(a=>a.addEventListener('click',()=>localStorage.setItem('lang',a.dataset.l)))}catch(e){}</script></body></html>

@@ -1,0 +1,106 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Riva Family Genealogical Archive</title>
+<style>
+:root{--bg:#f4f1ea;--card:#fffdf8;--ink:#2a2620;--muted:#8a8272;--line:#c9c2b4;--gold:#b08d57}
+@media(prefers-color-scheme:dark){:root{--bg:#1a1815;--card:#242019;--ink:#ece7dc;--muted:#9a9284;--line:#4a4335;--gold:#c9a86a}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:-apple-system,Segoe UI,Roboto,sans-serif;
+  line-height:1.62;padding:30px 20px 60px}
+a{color:inherit;text-decoration-color:var(--line);text-underline-offset:2px}
+a:hover{text-decoration-color:var(--gold)}
+h1,h2,h3,h4,h5{font-family:"Iowan Old Style","Palatino Linotype",Palatino,Georgia,serif;line-height:1.25}
+.ord{text-transform:none}
+.kick{font-size:12px;letter-spacing:3px;text-transform:uppercase;color:var(--gold);font-weight:600}
+.wrap{max-width:900px;margin:0 auto}
+.sheet{background:var(--card);border:1px solid var(--line);border-radius:16px;
+  box-shadow:0 10px 40px rgba(0,0,0,.07)}
+.badge{display:inline-block;font-size:11.5px;letter-spacing:.4px;border:1px solid var(--gold);
+  color:var(--gold);border-radius:999px;padding:2px 10px}
+.badge.grezza{border-color:var(--line);color:var(--muted)}
+figure{margin:18px 0}
+figure img{width:100%;height:auto;border:1px solid var(--line);border-radius:8px;display:block;background:#fff}
+.ritratto{max-width:340px;margin:0 auto 22px}
+.trascrizione{background:rgba(176,141,87,.07);border-left:3px solid var(--gold);
+  padding:12px 16px;border-radius:0 8px 8px 0;font-size:14.5px}
+.lingue{display:flex;gap:4px;justify-content:center;font-size:12.5px}
+.topbar .lingue{justify-content:flex-end}
+.lingue a{padding:2px 10px;border:1px solid var(--line);border-radius:999px;text-decoration:none;color:var(--muted)}
+.lingue a:hover{border-color:var(--gold);color:var(--ink)}
+.lingue a.on{background:var(--gold);border-color:var(--gold);color:#fff}
+header .lingue{margin-bottom:14px}
+.avviso{font-size:12.5px;color:var(--muted);margin:0 0 14px;font-style:italic}
+blockquote{border-left:3px solid var(--line);margin:16px 0;padding:2px 16px;color:var(--muted)}
+
+header{max-width:1180px;margin:0 auto 6px;text-align:center}
+header h1{font-weight:600;font-size:36px;margin:10px 0 6px}
+header p{margin:0;color:var(--muted);font-size:15px}
+.stats{max-width:900px;margin:22px auto 26px;display:flex;gap:14px;justify-content:center;flex-wrap:wrap}
+.stat{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:12px 20px;text-align:center;min-width:130px}
+.stat b{display:block;font-size:24px;font-family:"Iowan Old Style",Palatino,Georgia,serif}
+.stat span{font-size:12px;color:var(--muted)}
+.tree{max-width:1120px;margin:0 auto;padding:18px 22px 26px;overflow-x:auto}
+svg{width:100%;min-width:820px;height:auto;display:block}
+.card .nm{font-family:"Iowan Old Style",Palatino,Georgia,serif;font-size:19px;font-weight:600;fill:var(--ink)}
+.card .sur{font-family:"Iowan Old Style","Palatino Linotype",Palatino,Georgia,serif;font-size:16px;font-weight:600;fill:var(--gold)}
+.card .num{font-size:13px;font-weight:600;fill:var(--muted);letter-spacing:.5px}
+.card .life{font-size:13px;fill:var(--ink)}
+.card .occ{font-size:12.5px;font-style:italic;fill:var(--muted)}
+.card .sp{font-size:12.5px;fill:var(--muted)}
+.ring{font-size:19px;fill:var(--gold)}
+.link{fill:none;stroke:var(--line);stroke-width:1.8}
+.cardlink{cursor:pointer}
+.cardlink .box{transition:stroke-width .1s}
+.cardlink:hover .box{stroke-width:3}
+.cardlink:hover .nm{fill:var(--gold)}
+footer{max-width:1000px;margin:26px auto 0;display:flex;gap:22px;justify-content:center;
+  align-items:center;color:var(--muted);font-size:12.5px;flex-wrap:wrap}
+.dot{display:inline-block;width:11px;height:11px;border-radius:3px;vertical-align:-1px;margin-right:5px}
+.mtree{display:none}
+@media(max-width:700px){
+  body{padding:20px 12px 40px}
+  header h1{font-size:26px}
+  .stats{gap:8px;margin:16px auto 18px}
+  .stat{min-width:0;flex:1 1 calc(50% - 8px);padding:10px 8px}
+  .stat b{font-size:20px}
+  .lingue{flex-wrap:wrap}
+  .tree{padding:14px 12px 18px;overflow-x:visible}
+  .tree>svg{display:none}
+  .mtree{display:block}
+  .mcouple{display:flex;flex-direction:column;align-items:stretch;gap:2px}
+  .mring{text-align:center;color:var(--gold);font-size:20px;line-height:1}
+  .mkids{margin:14px 0 0 12px;padding-left:14px;border-left:2px solid var(--line);display:flex;flex-direction:column;gap:10px}
+  .mlink{text-decoration:none;color:inherit;display:block;position:relative}
+  .mkids .mlink::before{content:"";position:absolute;left:-14px;top:24px;width:14px;border-top:2px solid var(--line)}
+  .mcard{background:var(--card);border:1.6px solid;border-radius:11px;padding:10px 14px}
+  .mhead{display:flex;justify-content:space-between;align-items:baseline;gap:8px}
+  .mnm{font-family:"Iowan Old Style",Palatino,Georgia,serif;font-size:18px;font-weight:600}
+  .mnm b{color:var(--gold);font-weight:600}
+  .mnum{font-size:13px;font-weight:600;color:var(--muted)}
+  .mlife{font-size:13.5px;margin-top:2px}
+  .msp{font-size:13px;color:var(--muted)}
+  a.mlink:active .mcard{background:rgba(176,141,87,.12)}
+  footer{gap:10px 16px}
+}
+</style></head><body>
+<header>
+  <nav class="lingue"><a class="" href="../it/index.html" hreflang="it" data-l="it">Italiano</a><a class="on" href="../en/index.html" hreflang="en" data-l="en">English</a><a class="" href="../es/index.html" hreflang="es" data-l="es">Español</a><a class="" href="../fr/index.html" hreflang="fr" data-l="fr">Français</a><a class="" href="../de/index.html" hreflang="de" data-l="de">Deutsch</a></nav>
+  <div class="kick">Lugano · 14th–20th century</div>
+  <h1>Riva Family Genealogical Archive</h1>
+  <p style="color:var(--gold);font-size:13px;margin-top:8px">↦ Click a card to open the biography</p>
+</header>
+<div class="stats">
+  <div class="stat"><b>621</b><span>people in the database</span></div>
+  <div class="stat"><b>9</b><span>records verified against the book</span></div>
+  <div class="stat"><b>27</b><span>archival documents reproduced</span></div>
+  <div class="stat"><b>6</b><span>centuries documented</span></div>
+</div>
+<div class="sheet tree"><svg viewBox="0 0 1054 620" xmlns="http://www.w3.org/2000/svg"><a class="cardlink" href="persone/R110.html"><g class="card" transform="translate(265.0,26)"><rect class="box" width="220" height="142" rx="11" fill="var(--card)" stroke="#3d6fb4" stroke-width="1.6"/><rect width="220" height="7" rx="3.5" fill="#3d6fb4"/><rect y="4" width="220" height="4" fill="#3d6fb4"/><text class="nm" x="16" y="38">Antonio Francesco</text><text class="sur" x="16" y="59">Riva</text><text class="num" x="204" y="59" text-anchor="end">110</text><line x1="16" y1="68" x2="204" y2="68" stroke="#3d6fb4" stroke-opacity=".28"/><text class="life" x="16" y="88">b. 1735  ·  † 1806</text><text class="sp" x="16" y="112">⚭ Marianna Riva</text></g></a><a class="cardlink" href="persone/S005.html"><g class="card" transform="translate(569.0,26)"><rect class="box" width="220" height="142" rx="11" fill="var(--card)" stroke="#b4506e" stroke-width="1.6"/><rect width="220" height="7" rx="3.5" fill="#b4506e"/><rect y="4" width="220" height="4" fill="#b4506e"/><text class="nm" x="16" y="38">Marianna</text><text class="sur" x="16" y="59">Riva</text><text class="num" x="204" y="59" text-anchor="end">336</text><line x1="16" y1="68" x2="204" y2="68" stroke="#b4506e" stroke-opacity=".28"/><text class="life" x="16" y="88">b. 1743  ·  † 1795</text></g></a><line x1="485.0" y1="97.0" x2="569.0" y2="97.0" stroke="var(--gold)" stroke-width="2"/><text class="ring" x="527.0" y="103.0" text-anchor="middle">⚭</text><path d="M527.0,97.0 V214" class="link"/><path d="M27.0,214 H890.0" class="link"/><path d="M164.0,214 V254" class="link"/><a class="cardlink" href="persone/R119.html"><g class="card" transform="translate(54,254)"><rect class="box" width="220" height="142" rx="11" fill="var(--card)" stroke="#3d6fb4" stroke-width="1.6"/><rect width="220" height="7" rx="3.5" fill="#3d6fb4"/><rect y="4" width="220" height="4" fill="#3d6fb4"/><text class="nm" x="16" y="38">Giovanni Battista</text><text class="sur" x="16" y="59">Riva</text><text class="num" x="204" y="59" text-anchor="end">119</text><line x1="16" y1="68" x2="204" y2="68" stroke="#3d6fb4" stroke-opacity=".28"/><text class="life" x="16" y="88">b. 1773  ·  † 1834</text></g></a><path d="M406.0,214 V254" class="link"/><a class="cardlink" href="persone/R120.html"><g class="card" transform="translate(296,254)"><rect class="box" width="220" height="142" rx="11" fill="var(--card)" stroke="#b4506e" stroke-width="1.6"/><rect width="220" height="7" rx="3.5" fill="#b4506e"/><rect y="4" width="220" height="4" fill="#b4506e"/><text class="nm" x="16" y="38">Regina Lucrezia</text><text class="sur" x="16" y="59">Riva</text><text class="num" x="204" y="59" text-anchor="end">120</text><line x1="16" y1="68" x2="204" y2="68" stroke="#b4506e" stroke-opacity=".28"/><text class="life" x="16" y="88">b. 1775  ·  † 1810</text><text class="sp" x="16" y="112">⚭ Giuseppe Morosini</text></g></a><path d="M648.0,214 V254" class="link"/><a class="cardlink" href="persone/R121.html"><g class="card" transform="translate(538,254)"><rect class="box" width="220" height="142" rx="11" fill="var(--card)" stroke="#3d6fb4" stroke-width="1.6"/><rect width="220" height="7" rx="3.5" fill="#3d6fb4"/><rect y="4" width="220" height="4" fill="#3d6fb4"/><text class="nm" x="16" y="38">Stefano Francesco</text><text class="sur" x="16" y="59">Riva</text><text class="num" x="204" y="59" text-anchor="end">121</text><line x1="16" y1="68" x2="204" y2="68" stroke="#3d6fb4" stroke-opacity=".28"/><text class="life" x="16" y="88">b. 1777  ·  † 1842</text></g></a><path d="M890.0,214 V254" class="link"/><a class="cardlink" href="persone/R122.html"><g class="card" transform="translate(780,254)"><rect class="box" width="220" height="142" rx="11" fill="var(--card)" stroke="#b4506e" stroke-width="1.6"/><rect width="220" height="7" rx="3.5" fill="#b4506e"/><rect y="4" width="220" height="4" fill="#b4506e"/><text class="nm" x="16" y="38">Carlotta</text><text class="sur" x="16" y="59">Riva</text><text class="num" x="204" y="59" text-anchor="end">122</text><line x1="16" y1="68" x2="204" y2="68" stroke="#b4506e" stroke-opacity=".28"/><text class="life" x="16" y="88">b. 1779</text><text class="sp" x="16" y="112">⚭ Francesco Saverio Riva ·</text><text class="sp" x="16" y="129">Carlo Riva</text></g></a><path d="M27.0,412 H890.0" class="link"/><path d="M164.0,412 V452" class="link"/><a class="cardlink" href="persone/R123.html"><g class="card" transform="translate(54,452)"><rect class="box" width="220" height="142" rx="11" fill="var(--card)" stroke="#3d6fb4" stroke-width="1.6"/><rect width="220" height="7" rx="3.5" fill="#3d6fb4"/><rect y="4" width="220" height="4" fill="#3d6fb4"/><text class="nm" x="16" y="38">Rodolfo Giovanni</text><text class="sur" x="16" y="59">Riva</text><text class="num" x="204" y="59" text-anchor="end">123</text><line x1="16" y1="68" x2="204" y2="68" stroke="#3d6fb4" stroke-opacity=".28"/><text class="life" x="16" y="88">b. 1780  ·  † 1827</text><text class="sp" x="16" y="112">⚭ Chiara Riva</text></g></a><path d="M406.0,412 V452" class="link"/><a class="cardlink" href="persone/R124.html"><g class="card" transform="translate(296,452)"><rect class="box" width="220" height="142" rx="11" fill="var(--card)" stroke="#b4506e" stroke-width="1.6"/><rect width="220" height="7" rx="3.5" fill="#b4506e"/><rect y="4" width="220" height="4" fill="#b4506e"/><text class="nm" x="16" y="38">Margherita Francesca</text><text class="sur" x="16" y="59">Riva</text><text class="num" x="204" y="59" text-anchor="end">124</text><line x1="16" y1="68" x2="204" y2="68" stroke="#b4506e" stroke-opacity=".28"/><text class="life" x="16" y="88">b. 1781</text><text class="sp" x="16" y="112">⚭ Felice Andrea Maria Rusca</text></g></a><path d="M648.0,412 V452" class="link"/><a class="cardlink" href="persone/R125.html"><g class="card" transform="translate(538,452)"><rect class="box" width="220" height="142" rx="11" fill="var(--card)" stroke="#b4506e" stroke-width="1.6"/><rect width="220" height="7" rx="3.5" fill="#b4506e"/><rect y="4" width="220" height="4" fill="#b4506e"/><text class="nm" x="16" y="38">Maria Maddalena</text><text class="sur" x="16" y="59">Riva</text><text class="num" x="204" y="59" text-anchor="end">125</text><line x1="16" y1="68" x2="204" y2="68" stroke="#b4506e" stroke-opacity=".28"/><text class="life" x="16" y="88">b. 1783  ·  † 1783</text></g></a><path d="M890.0,412 V452" class="link"/><a class="cardlink" href="persone/R126.html"><g class="card" transform="translate(780,452)"><rect class="box" width="220" height="142" rx="11" fill="var(--card)" stroke="#3d6fb4" stroke-width="1.6"/><rect width="220" height="7" rx="3.5" fill="#3d6fb4"/><rect y="4" width="220" height="4" fill="#3d6fb4"/><text class="nm" x="16" y="38">Giovanni Pietro</text><text class="sur" x="16" y="59">Riva</text><text class="num" x="204" y="59" text-anchor="end">126</text><line x1="16" y1="68" x2="204" y2="68" stroke="#3d6fb4" stroke-opacity=".28"/><text class="life" x="16" y="88">b. 1784  ·  † 1849</text><text class="sp" x="16" y="112">⚭ Eurosia Cantù</text></g></a><path d="M27.0,214 V412" class="link"/></svg><div class="mtree"><div class="mcouple"><a class="mlink" href="persone/R110.html"><div class="mcard" style="border-color:#3d6fb4;border-top:5px solid #3d6fb4"><div class="mhead"><span class="mnm">Antonio Francesco <b>Riva</b></span><span class="mnum">110</span></div><div class="mlife">b. 1735  ·  † 1806</div><div class="msp">⚭ Marianna Riva</div></div></a><div class="mring">⚭</div><a class="mlink" href="persone/S005.html"><div class="mcard" style="border-color:#b4506e;border-top:5px solid #b4506e"><div class="mhead"><span class="mnm">Marianna <b>Riva</b></span><span class="mnum">336</span></div><div class="mlife">b. 1743  ·  † 1795</div></div></a></div><div class="mkids"><a class="mlink" href="persone/R119.html"><div class="mcard" style="border-color:#3d6fb4;border-top:5px solid #3d6fb4"><div class="mhead"><span class="mnm">Giovanni Battista <b>Riva</b></span><span class="mnum">119</span></div><div class="mlife">b. 1773  ·  † 1834</div></div></a><a class="mlink" href="persone/R120.html"><div class="mcard" style="border-color:#b4506e;border-top:5px solid #b4506e"><div class="mhead"><span class="mnm">Regina Lucrezia <b>Riva</b></span><span class="mnum">120</span></div><div class="mlife">b. 1775  ·  † 1810</div><div class="msp">⚭ Giuseppe Morosini</div></div></a><a class="mlink" href="persone/R121.html"><div class="mcard" style="border-color:#3d6fb4;border-top:5px solid #3d6fb4"><div class="mhead"><span class="mnm">Stefano Francesco <b>Riva</b></span><span class="mnum">121</span></div><div class="mlife">b. 1777  ·  † 1842</div></div></a><a class="mlink" href="persone/R122.html"><div class="mcard" style="border-color:#b4506e;border-top:5px solid #b4506e"><div class="mhead"><span class="mnm">Carlotta <b>Riva</b></span><span class="mnum">122</span></div><div class="mlife">b. 1779</div><div class="msp">⚭ Francesco Saverio Riva · Carlo Riva</div></div></a><a class="mlink" href="persone/R123.html"><div class="mcard" style="border-color:#3d6fb4;border-top:5px solid #3d6fb4"><div class="mhead"><span class="mnm">Rodolfo Giovanni <b>Riva</b></span><span class="mnum">123</span></div><div class="mlife">b. 1780  ·  † 1827</div><div class="msp">⚭ Chiara Riva</div></div></a><a class="mlink" href="persone/R124.html"><div class="mcard" style="border-color:#b4506e;border-top:5px solid #b4506e"><div class="mhead"><span class="mnm">Margherita Francesca <b>Riva</b></span><span class="mnum">124</span></div><div class="mlife">b. 1781</div><div class="msp">⚭ Felice Andrea Maria Rusca</div></div></a><a class="mlink" href="persone/R125.html"><div class="mcard" style="border-color:#b4506e;border-top:5px solid #b4506e"><div class="mhead"><span class="mnm">Maria Maddalena <b>Riva</b></span><span class="mnum">125</span></div><div class="mlife">b. 1783  ·  † 1783</div></div></a><a class="mlink" href="persone/R126.html"><div class="mcard" style="border-color:#3d6fb4;border-top:5px solid #3d6fb4"><div class="mhead"><span class="mnm">Giovanni Pietro <b>Riva</b></span><span class="mnum">126</span></div><div class="mlife">b. 1784  ·  † 1849</div><div class="msp">⚭ Eurosia Cantù</div></div></a></div></div></div>
+<footer>
+  <span><span class="dot" style="background:#3d6fb4"></span>man</span>
+  <span><span class="dot" style="background:#b4506e"></span>woman</span>
+  <span>⚭ marriage</span>
+  <span style="color:var(--gold)">Source: <i>Storia della famiglia Riva</i>, vol. II · database Obsidian</span>
+</footer>
+<script>try{document.querySelectorAll('.lingue a').forEach(a=>a.addEventListener('click',()=>localStorage.setItem('lang',a.dataset.l)))}catch(e){}</script></body></html>

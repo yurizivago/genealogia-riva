@@ -1,0 +1,167 @@
+<!doctype html>
+<html lang="it"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Giovanni Pietro Riva — Archivio genealogico della famiglia Riva</title>
+<style>
+:root{--bg:#f4f1ea;--card:#fffdf8;--ink:#2a2620;--muted:#8a8272;--line:#c9c2b4;--gold:#b08d57}
+@media(prefers-color-scheme:dark){:root{--bg:#1a1815;--card:#242019;--ink:#ece7dc;--muted:#9a9284;--line:#4a4335;--gold:#c9a86a}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:-apple-system,Segoe UI,Roboto,sans-serif;
+  line-height:1.62;padding:30px 20px 60px}
+a{color:inherit;text-decoration-color:var(--line);text-underline-offset:2px}
+a:hover{text-decoration-color:var(--gold)}
+h1,h2,h3,h4,h5{font-family:"Iowan Old Style","Palatino Linotype",Palatino,Georgia,serif;line-height:1.25}
+.ord{text-transform:none}
+.kick{font-size:12px;letter-spacing:3px;text-transform:uppercase;color:var(--gold);font-weight:600}
+.wrap{max-width:900px;margin:0 auto}
+.sheet{background:var(--card);border:1px solid var(--line);border-radius:16px;
+  box-shadow:0 10px 40px rgba(0,0,0,.07)}
+.badge{display:inline-block;font-size:11.5px;letter-spacing:.4px;border:1px solid var(--gold);
+  color:var(--gold);border-radius:999px;padding:2px 10px}
+.badge.grezza{border-color:var(--line);color:var(--muted)}
+figure{margin:18px 0}
+figure img{width:100%;height:auto;border:1px solid var(--line);border-radius:8px;display:block;background:#fff}
+.ritratto{max-width:340px;margin:0 auto 22px}
+.trascrizione{background:rgba(176,141,87,.07);border-left:3px solid var(--gold);
+  padding:12px 16px;border-radius:0 8px 8px 0;font-size:14.5px}
+.lingue{display:flex;gap:4px;justify-content:center;font-size:12.5px}
+.topbar .lingue{justify-content:flex-end}
+.lingue a{padding:2px 10px;border:1px solid var(--line);border-radius:999px;text-decoration:none;color:var(--muted)}
+.lingue a:hover{border-color:var(--gold);color:var(--ink)}
+.lingue a.on{background:var(--gold);border-color:var(--gold);color:#fff}
+header .lingue{margin-bottom:14px}
+.avviso{font-size:12.5px;color:var(--muted);margin:0 0 14px;font-style:italic}
+blockquote{border-left:3px solid var(--line);margin:16px 0;padding:2px 16px;color:var(--muted)}
+
+.topbar{max-width:900px;margin:0 auto 18px;display:flex;justify-content:space-between;
+  align-items:center;font-size:13px;color:var(--muted);gap:14px;flex-wrap:wrap}
+article{padding:34px 40px 40px}
+article h1{font-size:34px;margin:0 0 4px}
+.sub{color:var(--muted);font-size:15px;margin:0 0 4px}
+.tit{color:var(--gold);font-size:13.5px;letter-spacing:.6px;text-transform:uppercase;margin:0 0 18px}
+.dati{display:grid;grid-template-columns:max-content 1fr;gap:6px 18px;margin:0 0 26px;
+  padding:18px 20px;background:rgba(176,141,87,.06);border-radius:12px;font-size:14px}
+.dati dt{color:var(--muted);font-size:11.5px;text-transform:uppercase;letter-spacing:.4px;padding-top:3px}
+.dati dd{margin:0}
+article h2{font-size:23px;margin:30px 0 10px;padding-bottom:6px;border-bottom:1px solid var(--line)}
+article h3{font-size:18px;margin:24px 0 8px}
+article h5{font-size:15px;margin:26px 0 6px;color:var(--gold)}
+.vuota{color:var(--muted);font-style:italic}
+.riassunto{margin:0 0 26px;padding:16px 22px;background:var(--card);border:1px solid var(--line);
+  border-left:4px solid var(--gold);border-radius:0 12px 12px 0;font-size:15.5px;line-height:1.7}
+.riassunto p{margin:0}
+.riassunto p:first-child{font-size:16.5px}
+.sez > summary{list-style:none;cursor:pointer;position:relative;outline:none}
+.sez > summary::-webkit-details-marker{display:none}
+.sez > summary::before{content:"▾";position:absolute;left:-20px;top:.55em;font-size:12px;
+  color:var(--muted);transition:transform .15s ease;display:inline-block}
+.sez:not([open]) > summary::before{transform:rotate(-90deg)}
+.sez > summary:hover::before{color:var(--gold)}
+.sez > summary h2,.sez > summary h3,.sez > summary h5{margin-top:26px}
+.sez:not([open]) > summary h2{border-bottom-style:dashed}
+.corpo-sez{margin-left:0}
+@media(max-width:640px){article{padding:24px 20px 30px}.dati{grid-template-columns:1fr;gap:2px 0}
+  .dati dd{margin-bottom:8px}}
+</style></head><body>
+<div class="topbar">
+  <a href="../index.html">‹ Albero genealogico</a>
+  <nav class="lingue"><a class="on" href="../../it/persone/R126.html" hreflang="it" data-l="it">Italiano</a><a class="" href="../../en/persone/R126.html" hreflang="en" data-l="en">English</a><a class="" href="../../es/persone/R126.html" hreflang="es" data-l="es">Español</a><a class="" href="../../fr/persone/R126.html" hreflang="fr" data-l="fr">Français</a><a class="" href="../../de/persone/R126.html" hreflang="de" data-l="de">Deutsch</a></nav>
+  <span><span class="badge">scheda verificata sul libro</span></span>
+  <span><a href="R125.html">‹ precedente</a></span>
+</div>
+<div class="wrap sheet"><article>
+  <h1>Giovanni Pietro Riva</h1>
+  <p class="sub">n. 23 dicembre 1784 · † 18 giugno 1849</p>
+  <p class="tit">126</p>
+  
+  <dl class='dati'><dt>Titolo</dt><dd>Conte</dd><dt>Professione</dt><dd>Dottore in legge (Pavia); amministratore del fidecommesso Riva</dd><dt>Cariche</dt><dd>Supplementario d&#x27;appello per Lugano (1842, riconfermato 1843)<br>Amministratore del fidecommesso perpetuo Riva</dd><dt>Nascita</dt><dd>23 dicembre 1784</dd><dt>Morte</dt><dd>18 giugno 1849</dd><dt>Padre</dt><dd><a href="R110.html">Antonio Francesco Riva 110</a></dd><dt>Madre</dt><dd><a href="S005.html">Marianna Riva 336</a></dd><dt>Moglie</dt><dd>Eurosia Cantù</dd><dt>Matrimonio</dt><dd>26 giugno 1833</dd><dt>Figli</dt><dd>Antonio Francesco 138<br>Regina Luigia Fortunata 139</dd><dt>Fratelli</dt><dd><a href="R119.html">Giovanni Battista 119</a><br><a href="R120.html">Regina Lucrezia 120</a><br><a href="R121.html">Stefano Francesco 121</a><br><a href="R122.html">Carlotta 122</a><br><a href="R123.html">Rodolfo Giovanni 123</a><br><a href="R124.html">Margherita Francesca 124</a><br><a href="R125.html">Maria Maddalena 125</a></dd><dt>Residenza</dt><dd>Lugano, contrada di Verla (Palazzo in Verla, civico n. 204)</dd><dt>Sepoltura</dt><dd>Lugano, cimitero — sarcofago da lui fatto erigere, opera del giovane scultore Lucchini</dd><dt>Fonte</dt><dd>Storia della famiglia Riva, vol. II, pp. 300–305</dd></dl>
+  <aside class="riassunto"><p><strong>Conte · dottore in legge · amministratore del fidecommesso Riva · l'ultimo degli otto figli di Antonio Francesco</strong><br />
+n. 23 dicembre 1784 · † 18 giugno 1849<br />
+figlio di <a href="R110.html">Antonio Francesco Riva 110</a> e <a href="S005.html">Marianna Riva 336</a><br />
+⚭ Eurosia Cantù (26 giugno 1833)</p></aside>
+  
+  <figure class="scan"><a href="../../img/II-301.jpg" target="_blank"><img src="../../img/II-301.jpg" loading="lazy" alt=""></a></figure>
+
+<p><em>«126. PIETRO, 1784-1849. Proprietà: dott. Waldo Riva.»</em></p>
+<details class="sez" open><summary><h2>Biografia</h2></summary><div class="corpo-sez">
+<p>Ultimo degli otto figli di <a href="R110.html">Antonio Francesco Riva 110</a> e di <a href="S005.html">Marianna Riva 336</a>, vede la luce il 23 dicembre 1784 <strong>col nome di Giovanni Pietro, chiamato poi sempre e solo Pietro</strong>.</p>
+<p>Nel 1804 frequenta il corso di filosofia al Collegio di S. Antonio; studia poi legge a Pavia, dove dà il primo esame a pieni voti nel maggio 1805 e consegue la laurea. Non eserciterà mai l'avvocatura — ma stenderà di suo pugno gli allegati delle proprie cause, che sono molte.</p>
+<p>Dalla luganese di origini valsoldesi <strong>Rosa (o Eurosia) Cantù</strong>, figlia di Antonio e di Domenica Trivella, nata il 6 gennaio 1797 e morta il 17 novembre 1887, ha sin dal 1820 un figlio naturale. Nel giugno 1829 presenta un ricorso al Gran Consiglio chiedendo la grazia sovrana di poterlo legittimare: la cognata Chiara Riva 306, vedova del fratello <a href="R123.html">Rodolfo 123</a>, ricorre a sua volta a tutela della propria prole, perché la decisione non abbia a influire sulla sostanza legata a vincolo fidecommissario. Dopo due commissioni e due discussioni il Gran Consiglio «risolve di lasciare l'oggetto sul tappeto, quindi… non risolve nulla!». Il figlio sarà legittimato per il successivo matrimonio di Pietro con Rosa Cantù, il <strong>26 giugno 1833</strong>. <em>(Il libro non lo nomina in quel passo, ma si tratta con ogni evidenza di Antonio 138, nato il 22 dicembre 1820 da Eurosia Cantù.)</em></p>
+<p>Un mese dopo le nozze, il 27 luglio 1833, compera dal nipote Antonio 128, con rogito Antonio Vegezzi, la parte di casa civile già assegnata al padre di quello nelle divisioni fra i fratelli — in Lugano, contrada di Verla, civico n. 204, con giardino, cortile in comunione, due magazzini e sale — per 6.600 lire cantonali. Nel 1835 è inoltre proprietario della parte del Palazzo in Verla acquistata dagli eredi del fratello Rodolfo, del <strong>Ronco di Giroggio</strong> (22 pertiche e 3 tavole, comprato dallo zio Raffaele 115) e del <strong>Ciosetto in Caragna</strong>, acquistato da Giacomo Bernasconi.</p>
+<p>Negli anni Trenta e Quaranta la sua attività è soprattutto quella del possidente e del prestatore: assiste l'ing. Pasquale Lucchini al pubblico incanto di Bioggio del 7 gennaio 1836; presta 6.000 lire cantonali al consigliere Stefano Riva 341 (1837), 5.000 a Giov. Battista Maderni di Capolago (1839), 2.000 ad Antonio Porta di Manno (1840); vende ai Ferrari di Rancate un terreno nel quale, verso il 1820, «s'erano scoperti dei vasi di origine etrusca». Quale <strong>amministratore del fidecommesso perpetuo Riva</strong> liquida nel 1840 le obbligazioni pertinenti agli studi del fratello <a href="R121.html">Stefano 121</a> rimaste dall'amministrazione del fratello <a href="R119.html">Giovanni Battista 119</a>, e in quella veste sostiene diverse cause — contro Gaetano Riva 173 nel 1841-1842 e contro Giosuè Rainoni nel 1842.</p>
+<p>L'11 gennaio 1842 il Gran Consiglio lo elegge <strong>supplementario d'appello</strong> in sostituzione di Pietro Grassi di Bioggio, dimissionario; è riconfermato il 5 maggio 1843. Raccoglie una notevole collezione d'armi, oggi dispersa, e fa erigere nel cimitero di Lugano il sarcofago di famiglia, opera giovanile dello scultore Lucchini.</p>
+<p>Muore il 18 giugno 1849, a 64 anni. Lo stesso giorno il figlio Antonio 138 consegna al notaio Crispino Lurati il testamento olografo del 2 gennaio 1846, con un codicillo e alcune dichiarazioni: eredi universali sono i due figli, Antonio e Regina 139, con un fidecommesso di oltre 172.000 lire da tramandarsi ad Antonio.</p>
+<details class="sez" open><summary><h3>Cronologia</h3></summary><div class="corpo-sez">
+<ul>
+<li>1784-12-23: nasce, col nome di Giovanni Pietro</li>
+<li>1804: frequenta il corso di filosofia al Collegio di S. Antonio</li>
+<li>1805-05: primo esame a pieni voti a Pavia; vi consegue la laurea in legge</li>
+<li>1820: nasce il figlio naturale avuto da Rosa (Eurosia) Cantù</li>
+<li>1829-06: ricorre al Gran Consiglio per la grazia sovrana di legittimarlo; Chiara 306 ricorre a tutela della propria prole</li>
+<li>1829-06-27: il Gran Consiglio discute il ricorso</li>
+<li>1830-03-09: il landamano G. B. Quadri nomina una nuova commissione (avv. Antonio Quadri, Caglioni, Polloni, Pietro Rossi, Poglia), che riferisce il 13 marzo</li>
+<li>1830-07-26: il Gran Consiglio delibera di non accogliere l'istanza e lascia «l'oggetto sul tappeto» <em>(il libro espone questi passaggi in ordine non cronologico: la delibera del 26 luglio 1830 è enunciata prima del nuovo ricorso del 9 marzo 1830)</em></li>
+<li>1833-06-26: sposa Rosa (Eurosia) Cantù; il figlio è legittimato per susseguente matrimonio</li>
+<li>1833-07-27: rogito Antonio Vegezzi — compera dal nipote Antonio 128 parte della casa in contrada di Verla (civico n. 204) per L. 6.600 cantonali</li>
+<li>1835: è proprietario della parte del Palazzo in Verla degli eredi di <a href="R123.html">Rodolfo 123</a>, del Ronco di Giroggio e del Ciosetto in Caragna</li>
+<li>1836-01-07: assiste l'ing. Pasquale Lucchini al pubblico incanto sulla piazza di Bioggio</li>
+<li>1837-02-14: l'Amministrazione patriziale di Bioggio lo invita ad adattare il suo banco nella chiesa parrocchiale</li>
+<li>1837-10-05: presta L. cant. 6.000 al consigliere Stefano Riva 341 per la masseria al Molinazzo di Castagnola</li>
+<li>1839-03-09: presta L. 5.000 a Giov. Battista Maderni di Capolago</li>
+<li>1839-04-30: vende ai Ferrari di Rancate un terreno dove verso il 1820 erano affiorati «vasi di origine etrusca»</li>
+<li>1840-01-17: presta L. cant. 2.000 ad Antonio Porta di Manno</li>
+<li>1840-08-20 / 1840-09-07: quale amministratore del fidecommesso perpetuo salda le obbligazioni per gli studi del fratello <a href="R121.html">Stefano 121</a></li>
+<li>1841–1842: in causa contro Gaetano Riva 173; appella dalla sentenza 12 novembre 1841 del Tribunale civile di prima istanza</li>
+<li>1842-01-11: il Gran Consiglio lo elegge supplementario d'appello</li>
+<li>1842: in causa con Giosuè Rainoni di Lugano; appella dalla sentenza 2 agosto 1842</li>
+<li>1843-05-05: riconfermato supplementario d'appello per Lugano</li>
+<li>1845-07-18: rogito Giuseppe Caldelari — dona al figlio Antonio 138, per le nozze con Agnese Grasselli, L. milanesi 50.000 quale parte della legittima</li>
+<li>1846-01-02: redige il testamento olografo (codicillo 3 marzo 1847; dichiarazioni 16 maggio e 29 dicembre 1845)</li>
+<li>1849-06-18: muore; lo stesso giorno il figlio consegna il testamento al notaio Crispino Lurati</li>
+<li>1850-07-29: inventario successorio, eretto dal can. Giovanni Solari e dal figlio Antonio, perito estimatore Pasquale Lurati</li>
+<li>1850-09: Odoardo 323, che cura le pratiche successorie, riceve dagli eredi L. 1.032,18 a titolo di onorario</li>
+</ul>
+</div></details><details class="sez" open><summary><h3>Patrimonio</h3></summary><div class="corpo-sez">
+<p>Nel 1835 possiede la sua parte del <strong>Palazzo in Verla</strong> (in parte acquistata dagli eredi del fratello <a href="R123.html">Rodolfo 123</a>, in parte dal nipote Antonio 128 nel 1833), il <strong>Ronco di Giroggio</strong> di 22 pertiche e 3 tavole comprato dallo zio Raffaele 115 e il <strong>Ciosetto in Caragna</strong> comprato da Giacomo Bernasconi; più tardi la <strong>masseria del Chioso di Bioggio</strong>, la <strong>masseria di Rancate</strong>, i prati del <strong>Molinazzo di Bioggio</strong>, il <strong>bosco di Pian Scairolo</strong> e la <strong>cantina di Caprino</strong>.</p>
+<p>Il testamento del 2 gennaio 1846 nomina eredi universali i due figli:</p>
+<ul>
+<li>a <strong>Regina 139</strong> possono assegnarsi la masseria di Rancate (L. 50.000 cantonali), il prato (L. 4.000) e parte della casa d'abitazione di Lugano con i mobili (L. 24.000), da abitarsi da lei e dalla madre; passando Regina a nozze la casa torna ad Antonio dietro bonifico di L. 20.000, restando alla madre il diritto di abitazione sull'appartamento nobile e sui mezzanini sottoposti;</li>
+<li>ad <strong>Antonio 138</strong> la masseria del Chioso di Bioggio (L. 60.000 cantonali) e, quale sostanza fidecommissaria, la masseria del Ronco di Giroggio con il bosco di Pian Scairolo (L. 36.000, di cui 20.000 fidecommissarie e 16.000 per compera e spese), oltre ai prati del Molinazzo e alla cantina di Caprino, da godersi a metà con la sorella. Morendo Regina senza successione legittima, la sua parte torna ad Antonio.</li>
+</ul>
+<p>La sostanza fidecommissaria da tramandarsi ad Antonio è stabilita in <strong>L. 172.941.12</strong>; quella lasciatagli dallo zio <a href="R121.html">Stefano 121</a> in <strong>L. cantonali 154.096.4</strong>. Esecutore testamentario è il canonico Giovanni Solari, cui lascia L. 2.000 milanesi e L. 30.000 cantonali «perché ne disponga come alle istruzioni contenute in lettera separata». Dispone inoltre 50 messe presso ciascuno dei conventi dei religiosi di Lugano e 200 micche grosse di frumento ai poveri della città; lega L. 200 ciascuno ai pronipoti Pietro fu Domenico Lucchini di Arasio e Marianna Rusca di Locarno e ad Antonio di Bartolomeo Bettelini di Ascona e di Carlotta Rusca di Locarno, e L. 100 ciascuno a Elisabetta Ghirlanda, «cognata (?)», e a Filippo Doninelli fu Giuseppe.</p>
+<details class="sez" open><summary><h4>La legittimazione del figlio naturale (1829-1833)</h4></summary><div class="corpo-sez">
+<p class="trascrizione">«Nel giugno 1829 presenta un ricorso al Gran Consiglio, con il quale chiede la grazia sovrana di poter legittimare un figlio naturale avuto sin dal 1820 da Rosa o Eurosia Cantù di Antonio e di Domenica Trivella, originaria della Valsolda, nata il 6 gennaio 1797 e morta il 17 novembre 1887, divenuta sua moglie il 26 giugno 1833. Chiara vedova fu conte Rodolfo (122 [<em>recte</em> 123]) ricorre per la propria prole, perchè la decisione sul ricorso del cognato Pietro non abbia ad influire sulla sostanza legata a vincolo fideicommissario. […] Il Gran Consiglio risolve di lasciare l'oggetto sul tappeto, quindi… non risolve nulla! Detto figlio viene poi legittimato per successivo matrimonio di Pietro con Rosa Cantù» (<em>Storia della famiglia Riva</em>, vol. II, p. 300)</p>
+</div></details><details class="sez" open><summary><h4>I vasi etruschi di Rancate (1839)</h4></summary><div class="corpo-sez">
+<p>«Con rogito Antonio Vegezzi 30 aprile 1839 vende a Felice, Domenico e Giovanni Ferrari fu Francesco di Rancate un terreno prativo e ortivo a Rancate per lire milanesi 327, nel quale fondo, verso il 1820, s'erano scoperti dei vasi di origine etrusca» (<em>Storia della famiglia Riva</em>, vol. II, p. 302)</p>
+</div></details><details class="sez" open><summary><h4>Il sarcofago nel cimitero di Lugano</h4></summary><div class="corpo-sez">
+<p>Il Pasqualigo, descrivendo il cimitero di Lugano, ricorda la tomba che Pietro vi fece erigere: «maestoso è pure il sarcofago eretto dal conte don Pietro Riva, ai cui lati si posero due statue, una raffigurante la fede, con il calice e l'ostia d'amore, l'altra, a sinistra, rappresentante la religione, che impugna il vessillo di Cristo, voglio dire la croce. Rigida è un po' la seconda figura, dure le pieghe dei veli, ecco le sole mende, d'altro canto ben perdonabili ad un giovine che cominciava l'ardua carriera dello scultore, che si rinvengono in quest'opera del Lucchini» (<em>Storia della famiglia Riva</em>, vol. II, p. 305)</p>
+</div></details><details class="sez" open><summary><h4>L'iscrizione dettata da Odoardo (323)</h4></summary><div class="corpo-sez">
+<p>Odoardo 323 — che il libro chiama Edoardo — detta l'iscrizione «per il portale della Chiesa»:</p>
+<blockquote>
+<p>VIVEVA FELICE
+NELLA STIMA DEI BUONI E DI SE STESSO
+NELLE SANTE GIOIE DELLA FAMIGLIA
+IL CONTE PIETRO RIVA
+CHE COSA DURA QUAGGIU?…
+POCHE ORE DI SPASIMO E PIU' NON ERA
+AGONIZZANTE VOLTO AI CONGIUNTI DICEVA:
+MIEI DILETTI
+NON MI PESA IL MORIRE, MA L'ABBANDONARVI
+OH INEFFABIL DOLORE!…
+LA RELIGIONE SUA GUIDA IN VITA
+GLI CONCULCAVA IL TRAPASSO
+VISSE ANNI 64.</p>
+</blockquote>
+<p>(<em>Storia della famiglia Riva</em>, vol. II, p. 305)</p>
+</div></details><details class="sez" open><summary><h4>Refusi del libro</h4></summary><div class="corpo-sez">
+<p>A p. 300 il fratello Rodolfo è designato due volte con il numero <strong>122</strong> — «Chiara vedova fu conte Rodolfo (122)» e «della parte acquistata dagli eredi fu Rodolfo (122) del Palazzo in Verla» —, ma 122 è la sorella <a href="R122.html">Carlotta 122</a>: il numero di Rodolfo è <strong>123</strong>, come da titolo del capitolo «123. RODOLFO» (p. 285). Nelle citazioni la correzione è segnata fra parentesi quadre; nel testo della scheda il rinvio è già a <a href="R123.html">Rodolfo 123</a>. Lo stesso refuso ricorre alle pp. 285 e 292 (v. <a href="R123.html">Rodolfo 123</a>).</p>
+<p>Non sono invece refusi certi, e restano riportati come stampati: il perito dell'inventario del 1850, chiamato a p. 304 <strong>Pasquale Lurati</strong> mentre a p. 302 compare l'ing. <strong>Pasquale Lucchini</strong> (e il notaio è Crispino Lurati); e la forma <strong>Edoardo</strong> per Odoardo 323.</p>
+</div></details></div></details></div></details><details class="sez" open><summary><h2>Documenti</h2></summary><div class="corpo-sez">
+<details class="sez" open><summary><h5>Lettera dell'Amministrazione patriziale di Bioggio (1837)</h5></summary><div class="corpo-sez">
+<p>Il patriziato di Bioggio chiede al conte Pietro di far adattare il proprio banco nella chiesa parrocchiale, perché non è uniforme agli altri.</p>
+<figure class="scan"><a href="../../img/II-303.jpg" target="_blank"><img src="../../img/II-303.jpg" loading="lazy" alt=""></a></figure>
+
+<p>Didascalia del libro: <em>«Lettera 14 febbraio 1837 dell'Amministrazione patriziale di Bioggio a Pietro (126), relativa al banco in Chiesa»</em> (p. 303)</p>
+<p>Trascrizione: «Bioggio li 14 Febbrajo 1837. — L'Amministraz.e Patriziale del Comune di Bioggio. — Al Sig.r Conte D.n Pietro Riva. — Avendo codesta Amministraz.e rilevato che il banco da Voi posto nella nostra Chiesa Parrocchiale non è uniforme agli altri, e volendo nel modo più possibile conservare l'uniformità, vi prega di volere il più presto possibile fare adattare il vostro banco, in modo di assomigliarlo agli altri. Nella speranza di essere esauditi vi anticipa i suoi ringraziamenti. Salute e rispetto. — Per l'Amministraz.e Patriziale, Il Presid.te G. B. Rossi. — Il Segretario G. B. B[…]»</p></div></details></div></details>
+</article></div>
+<script>try{document.querySelectorAll('.lingue a').forEach(a=>a.addEventListener('click',()=>localStorage.setItem('lang',a.dataset.l)))}catch(e){}</script></body></html>

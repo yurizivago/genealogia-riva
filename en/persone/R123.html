@@ -1,0 +1,226 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Rodolfo Giovanni Riva — Riva Family Genealogical Archive</title>
+<style>
+:root{--bg:#f4f1ea;--card:#fffdf8;--ink:#2a2620;--muted:#8a8272;--line:#c9c2b4;--gold:#b08d57}
+@media(prefers-color-scheme:dark){:root{--bg:#1a1815;--card:#242019;--ink:#ece7dc;--muted:#9a9284;--line:#4a4335;--gold:#c9a86a}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:-apple-system,Segoe UI,Roboto,sans-serif;
+  line-height:1.62;padding:30px 20px 60px}
+a{color:inherit;text-decoration-color:var(--line);text-underline-offset:2px}
+a:hover{text-decoration-color:var(--gold)}
+h1,h2,h3,h4,h5{font-family:"Iowan Old Style","Palatino Linotype",Palatino,Georgia,serif;line-height:1.25}
+.ord{text-transform:none}
+.kick{font-size:12px;letter-spacing:3px;text-transform:uppercase;color:var(--gold);font-weight:600}
+.wrap{max-width:900px;margin:0 auto}
+.sheet{background:var(--card);border:1px solid var(--line);border-radius:16px;
+  box-shadow:0 10px 40px rgba(0,0,0,.07)}
+.badge{display:inline-block;font-size:11.5px;letter-spacing:.4px;border:1px solid var(--gold);
+  color:var(--gold);border-radius:999px;padding:2px 10px}
+.badge.grezza{border-color:var(--line);color:var(--muted)}
+figure{margin:18px 0}
+figure img{width:100%;height:auto;border:1px solid var(--line);border-radius:8px;display:block;background:#fff}
+.ritratto{max-width:340px;margin:0 auto 22px}
+.trascrizione{background:rgba(176,141,87,.07);border-left:3px solid var(--gold);
+  padding:12px 16px;border-radius:0 8px 8px 0;font-size:14.5px}
+.lingue{display:flex;gap:4px;justify-content:center;font-size:12.5px}
+.topbar .lingue{justify-content:flex-end}
+.lingue a{padding:2px 10px;border:1px solid var(--line);border-radius:999px;text-decoration:none;color:var(--muted)}
+.lingue a:hover{border-color:var(--gold);color:var(--ink)}
+.lingue a.on{background:var(--gold);border-color:var(--gold);color:#fff}
+header .lingue{margin-bottom:14px}
+.avviso{font-size:12.5px;color:var(--muted);margin:0 0 14px;font-style:italic}
+blockquote{border-left:3px solid var(--line);margin:16px 0;padding:2px 16px;color:var(--muted)}
+
+.topbar{max-width:900px;margin:0 auto 18px;display:flex;justify-content:space-between;
+  align-items:center;font-size:13px;color:var(--muted);gap:14px;flex-wrap:wrap}
+article{padding:34px 40px 40px}
+article h1{font-size:34px;margin:0 0 4px}
+.sub{color:var(--muted);font-size:15px;margin:0 0 4px}
+.tit{color:var(--gold);font-size:13.5px;letter-spacing:.6px;text-transform:uppercase;margin:0 0 18px}
+.dati{display:grid;grid-template-columns:max-content 1fr;gap:6px 18px;margin:0 0 26px;
+  padding:18px 20px;background:rgba(176,141,87,.06);border-radius:12px;font-size:14px}
+.dati dt{color:var(--muted);font-size:11.5px;text-transform:uppercase;letter-spacing:.4px;padding-top:3px}
+.dati dd{margin:0}
+article h2{font-size:23px;margin:30px 0 10px;padding-bottom:6px;border-bottom:1px solid var(--line)}
+article h3{font-size:18px;margin:24px 0 8px}
+article h5{font-size:15px;margin:26px 0 6px;color:var(--gold)}
+.vuota{color:var(--muted);font-style:italic}
+.riassunto{margin:0 0 26px;padding:16px 22px;background:var(--card);border:1px solid var(--line);
+  border-left:4px solid var(--gold);border-radius:0 12px 12px 0;font-size:15.5px;line-height:1.7}
+.riassunto p{margin:0}
+.riassunto p:first-child{font-size:16.5px}
+.sez > summary{list-style:none;cursor:pointer;position:relative;outline:none}
+.sez > summary::-webkit-details-marker{display:none}
+.sez > summary::before{content:"▾";position:absolute;left:-20px;top:.55em;font-size:12px;
+  color:var(--muted);transition:transform .15s ease;display:inline-block}
+.sez:not([open]) > summary::before{transform:rotate(-90deg)}
+.sez > summary:hover::before{color:var(--gold)}
+.sez > summary h2,.sez > summary h3,.sez > summary h5{margin-top:26px}
+.sez:not([open]) > summary h2{border-bottom-style:dashed}
+.corpo-sez{margin-left:0}
+@media(max-width:640px){article{padding:24px 20px 30px}.dati{grid-template-columns:1fr;gap:2px 0}
+  .dati dd{margin-bottom:8px}}
+</style></head><body>
+<div class="topbar">
+  <a href="../index.html">‹ Family tree</a>
+  <nav class="lingue"><a class="" href="../../it/persone/R123.html" hreflang="it" data-l="it">Italiano</a><a class="on" href="../../en/persone/R123.html" hreflang="en" data-l="en">English</a><a class="" href="../../es/persone/R123.html" hreflang="es" data-l="es">Español</a><a class="" href="../../fr/persone/R123.html" hreflang="fr" data-l="fr">Français</a><a class="" href="../../de/persone/R123.html" hreflang="de" data-l="de">Deutsch</a></nav>
+  <span><span class="badge">record verified against the book</span></span>
+  <span><a href="R122.html">‹ previous</a> · <a href="R124.html">next ›</a></span>
+</div>
+<div class="wrap sheet"><article>
+  <h1>Rodolfo Giovanni Riva</h1>
+  <p class="sub">b. 22 June 1780 · † 2 January 1827</p>
+  <p class="tit">123</p>
+  
+  <dl class='dati'><dt>Title</dt><dd>Conte</dd><dt>Occupation</dt><dd>Ufficiale del 1. reggimento svizzero, poi avvocato e presidente del Tribunale di Lugano</dd><dt>Offices</dt><dd>Primo tenente nel 1. reggimento svizzero capitolato per la Francia (1797)<br>Capitano e capo del partito cisalpino nella Rivoluzione di Lugano (1798)<br>Comandante della compagnia ticinese del 1. Reggimento svizzero (1805–1810)<br>Municipale di Lugano (1811)<br>Sindaco di Lugano (1813–1815)<br>Presidente del Tribunale di I. istanza (distrettuale) di Lugano (1818/1819–1827)</dd><dt>Born</dt><dd>22 June 1780</dd><dt>Died</dt><dd>2 January 1827</dd><dt>Father</dt><dd><a href="R110.html">Antonio Francesco Riva 110</a></dd><dt>Mother</dt><dd><a href="S005.html">Marianna Riva 336</a></dd><dt>Wife</dt><dd>Chiara Riva 306</dd><dt>Marriage</dt><dd>1 December 1809</dd><dt>Children</dt><dd>Antonio Giovan Battista 128<br>Marianna 129<br>Regina Lucrezia 130<br>Carlotta 131</dd><dt>Siblings</dt><dd><a href="R119.html">Giovanni Battista 119</a><br><a href="R120.html">Regina Lucrezia 120</a><br><a href="R121.html">Stefano Francesco 121</a><br><a href="R122.html">Carlotta 122</a><br><a href="R124.html">Margherita Francesca 124</a><br><a href="R125.html">Maria Maddalena 125</a><br><a href="R126.html">Giovanni Pietro 126</a></dd><dt>Residence</dt><dd>Lugano (nel 1809 a dozzina presso il fratello Stefano); un quarto della casa in Verla</dd><dt>Burial</dt><dd>Lugano, chiesa di Sant&#x27;Antonio (sepolcro gentilizio)</dd><dt>Source</dt><dd>Storia della famiglia Riva, vol. II, pp. 285–295</dd></dl>
+  <aside class="riassunto"><p><strong>Count · captain in the «Revolution of Lugano» (1798) · Napoleonic officer · mayor and president of the Tribunal of Lugano</strong><br />
+b. 22 June 1780, Lugano · d. 2 January 1827, Lugano<br />
+son of <a href="R110.html">Antonio Francesco Riva 110</a> and <a href="S005.html">Marianna Riva 336</a><br />
+⚭ Chiara Riva 306 (1 December 1809)</p></aside>
+  
+  <figure class="scan"><a href="../../img/II-287.jpg" target="_blank"><img src="../../img/II-287.jpg" loading="lazy" alt=""></a></figure>
+
+<p><em>«123. RODOLFO, 1780-1827. Owner: Dr Waldo Riva.»</em></p>
+<details class="sez" open><summary><h2>Biography</h2></summary><div class="corpo-sez">
+<p>Fifth of the eight children of <a href="R110.html">Antonio Francesco Riva 110</a> and <a href="S005.html">Marianna Riva 336</a>, he was born on 22 June 1780. He studied at the college of S. Antonio — the Lugano college of the Somaschi Fathers — and on 5 December 1790 was admitted as a confrater of the Congregation of the SS. Annunziata.</p>
+<p>At seventeen he entered service in the 1st Swiss regiment, later capitulated to France, as a first lieutenant: thus began a military career of eleven campaigns and twelve years of service.</p>
+<p>With his brother <a href="R121.html">Stefano Francesco 121</a> he was among the promoters of the <strong>Lugano revolution of 14-15 February 1798</strong>, of which he was leader of the Cisalpine party and a captain. Together with Zaccaria Rè of Sonvico and Stefano, he commanded the detachment of fifteen patriots who on the night of 15 February burst into the Albergo svizzero as far as the rooms of the Helvetic representatives Stockmann and Bumann and took them prisoner. Accomplices in the plot were the patriots who had taken refuge at Campione and Bissone, joined by Giacomo Barca of Bioggio, G. B. Quadri of the Vigotti, Giovanni Reali of Cadro, Zaccaria Rè, Giuseppe and Paolo Galeazzi and Dr Gerolamo Lepori of Lugano. On 12 June 1799 the Provisional Government sequestrated his property and Stefano's, together with that of the other conspirators.</p>
+<p>Back in the French ranks, he was in the 1st Helvetic half-brigade raised by the Directory in 1799 and placed under Masséna's command; after the battle of Zurich he was a captain in the 1st Swiss Regiment under Napoleon and from 1805 to 1810 commanded the Ticinese company. He campaigned in Germany, then on the borders of Spain; he was part of the Army of the West destined to descend on England and kept the sea for many months in command of a flotilla (the obituary recalls the garrisoning of the islands of Ré and Oléron). His regiment having been incorporated into the Army of Italy, he took part in the campaigns of Friuli and of the kingdom of Naples, suppressed brigandage in the mountains of Piacenza and Parma and operated in Calabria — the sieges of Reggio and Scilla — where he was wounded in a skirmish.</p>
+<p>Having obtained the command of the general depot of his corps at Turin, but worn down in health «by long, disastrous military labours», he asked for and obtained an honourable discharge: he returned home at twenty-nine. He then devoted himself to legal science — he had long been a captain Rapporteur in the Council of War —, gained the rank of lawyer and was called to the presidency of the Tribunal of Lugano, «where to knowledge, justice and impartiality he knows how to join disinterestedness, zeal for the orphan, love for the wretched and the oppressed, and the welfare of the citizens».</p>
+<p>On 1 December 1809 he married Chiara Riva 306, daughter of the marquis Giacomo 298 and of Chiara Guaita, born on 3 December 1786; by an instrument of dotal security of 1 October 1809 he named her general usufructuary, together with the children, should she be left a widow. They had four children: Antonio Giovan Battista 128, Marianna 129, Regina Lucrezia 130 and Carlotta 131.</p>
+<p>Municipal councillor in 1811 and <strong>mayor of Lugano from 1813 to 1815</strong>, he played a leading part in the events that led to and followed the so-called revolution of Giubiasco, the movement of democratic tenor opposing the new constitutions decreed in February 1814 by the Swiss Diet assembled at Zurich. On 13 September 1814, by decision of the Municipality of Lugano, he went to Bellinzona with the priest don Filippo Bianchi, a former Capuchin, to induce the federal commissioner Col. Sonnenberg and the restored Small Council to set free the detained members of the Provisional Regency: he succeeded that very evening, and dissuaded Sonnenberg from any act of force «by speaking to him as soldier to soldier». He also obtained that the Small Council order the convening of the assemblies of the circles to draw up a new constitution.</p>
+<p>He was president of the Tribunal of First Instance of Lugano; in recognition of the services rendered to the Community of Lugano in the dispute with the Reformed Fathers of the Angeli he obtained the grant of a right to a pew in the church of S. Maria dell'Ospitale. He was guardian of Felice Bellasi — declared legally incapable on 10 November 1824 by decree of the Tribunal of First Instance for mismanagement — and was later replaced in that office by his brother <a href="R119.html">Giovanni Battista 119</a>; a long dispute followed, in which the Council of State also intervened.</p>
+<p>He died on 2 January 1827, struck by apoplexy, without leaving a will; carried in pomp to S. Antonio, he was interred in the family tomb. He was at that time an elector of the circle of Lugano and a candidate proposed by the electoral college for the Grand Council and for the Tribunal of First Instance. The «Gazzetta Ticinese» of 7 January 1827 published a lengthy obituary.</p>
+<p>The estate — a net fortune of 66,922 lire — was assigned to his son Antonio 128 as fideicommissary heir and opened a long conflict among the widow Chiara, her brothers-in-law <a href="R119.html">Giovanni Battista 119</a> and <a href="R126.html">Pietro 126</a> and the children, by now of age, over the guardianship of the minors and the administration of the property.</p>
+<details class="sez" open><summary><h3>Chronology</h3></summary><div class="corpo-sez">
+<ul>
+<li>1780-06-22: born in Lugano</li>
+<li>1790-12-05: studies at the college of S. Antonio; admitted as a confrater of the Congregation of the SS. Annunziata</li>
+<li>1797: at 17, first lieutenant in the 1st Swiss regiment capitulated to France</li>
+<li>1798-02-14/15: captain and leader of the Cisalpine party in the revolution of Lugano; with Zaccaria Rè and <a href="R121.html">Stefano 121</a> captures the Helvetic representatives Stockmann and Bumann at the Albergo svizzero</li>
+<li>1799-06-12: the Provisional Government sequestrates his property and Stefano's <em>(p. 285 calls him «Rodolfo (122)»: a misprint, see <a href="#misprints-of-the-number-in-the-book">Misprints of the number in the book</a>)</em></li>
+<li>1799: in the 1st Helvetic half-brigade under Masséna; captain after the battle of Zurich</li>
+<li>1805–1810: commander of the Ticinese company of the 1st Swiss Regiment</li>
+<li>1809: discharged, returns home at 29</li>
+<li>1809-04-19: the Municipality replies to his inquiry about the hearth tax — he is liable even though lodging as a boarder with <a href="R121.html">Stefano 121</a></li>
+<li>1809-10-01: instrument of dotal security in favour of his future wife, named general usufructuary with the children in case of widowhood</li>
+<li>1809-11-11: gives his brother <a href="R119.html">Giovanni Battista 119</a> a receipt for L. 495 in settlement of the redemption of the <em>livello</em> on the Colombera of Genestrerio</li>
+<li>1809-12-01: marries Chiara Riva 306</li>
+<li>1811: municipal councillor of Lugano</li>
+<li>1813–1815: mayor of Lugano</li>
+<li>1814-09-13: mission to Bellinzona with don Filippo Bianchi; obtains from the federal commissioner Sonnenberg the release of the members of the Provisional Regency</li>
+<li>1818-02-27: the Council of State thanks him for having conciliated the dispute between the Commune of Sessa and the heirs of the late provost Alberti, styling him «President of the District Tribunal of Lugano»</li>
+<li>1819: president of the Tribunal of First Instance <em>(so p. 288; but the letter of 27 February 1818 already calls him president, and the obituary of 1827 speaks of an office held «for 13 years now», that is from about 1814)</em></li>
+<li>1824-11-10: Felice Bellasi, of whom he is guardian, is declared legally incapable for mismanagement; his brother <a href="R119.html">Giovanni Battista 119</a> takes over</li>
+<li>1825 (spring): after the disappearance of an exanthematic eruption, he suffers the first of three attacks of apoplexy</li>
+<li>1827-01-02: dies of apoplexy, without a will; interred at S. Antonio in the family tomb</li>
+<li>1827-01-03: the Municipality informs the Council of State</li>
+<li>1827-01-07: the «Gazzetta Ticinese» publishes the obituary</li>
+<li>1827-07-06: the inventory of the estate is approved; net fortune L. 66,922:5:5</li>
+<li>1845-03-11: division of the remaining estate (deed of the notary Giuseppe Reali)</li>
+</ul>
+</div></details><details class="sez" open><summary><h3>Estate</h3></summary><div class="corpo-sez">
+<p>The inventory of the estate, drawn up by Pasquale Lucchini and approved on <strong>6 July 1827</strong>, shows a net fortune of <strong>66,922 lire, 5 soldi and 5 denari</strong>.</p>
+<table>
+<thead>
+<tr>
+<th>Assets</th>
+<th style="text-align: right;">Valuation</th>
+<th style="text-align: right;">Increases</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>House in Verla, 1/4</td>
+<td style="text-align: right;">L. 10,000</td>
+<td style="text-align: right;">+ L. 3,000</td>
+</tr>
+<tr>
+<td>Farm Genestrè</td>
+<td style="text-align: right;">L. 12,000</td>
+<td style="text-align: right;">+ L. 3,983</td>
+</tr>
+<tr>
+<td>Farm Genestrè Colombara</td>
+<td style="text-align: right;">L. 9,000</td>
+<td style="text-align: right;">+ L. 4,903</td>
+</tr>
+<tr>
+<td>House plot Colombara</td>
+<td style="text-align: right;">L. 6,000</td>
+<td style="text-align: right;"></td>
+</tr>
+<tr>
+<td>Farm Besazio</td>
+<td style="text-align: right;">L. 43,000</td>
+<td style="text-align: right;">+ L. 12,226</td>
+</tr>
+<tr>
+<td>Cellar Caprino</td>
+<td style="text-align: right;">L. 2,941</td>
+<td style="text-align: right;"></td>
+</tr>
+<tr>
+<td>Wood Stabio</td>
+<td style="text-align: right;">L. 1,385</td>
+<td style="text-align: right;"></td>
+</tr>
+<tr>
+<td>Meadow Meride</td>
+<td style="text-align: right;">L. 1,440</td>
+<td style="text-align: right;"></td>
+</tr>
+<tr>
+<td>Meadow Genestrè</td>
+<td style="text-align: right;">L. 1,410</td>
+<td style="text-align: right;"></td>
+</tr>
+<tr>
+<td>Land Besazio</td>
+<td style="text-align: right;">L. 1,680</td>
+<td style="text-align: right;"></td>
+</tr>
+</tbody>
+</table>
+<p>Among the liabilities, the dotal claims of the widow under the deed of 1 December 1809 (L. 10,000), the <em>antifatto</em> (L. 5,000) and the jewels promised <em>ante nuptias</em> (L. 1,500).</p>
+<p>The property is assigned to Antonio 128, fideicommissary heir. By instrument of 11 March 1845, deed of the notary Giuseppe Reali, the heirs proceed to the division of the remaining estate into two parts: the first, of L. 213,272 cantonal, to the son, the lawyer Giov. Battista Riva (128), represented by proxy from Milan by the lawyer Massimiliano Magatti; the second, of L. 59,647:5 + 12,000, «to the heirs of the late Emilio Riva» — and includes for L. 12,000 the house <em>alias</em> Cusani in Lugano, contrada di Santa Catterina, bordering on one side the cantonal road, on the other the lawyer Pietro Peri and also Antonio Riva (Istituto S. Anna).</p>
+<details class="sez" open><summary><h4>The revolution of Lugano (14-15 February 1798)</h4></summary><div class="corpo-sez">
+<p class="trascrizione">«Rodolfo is one of the promoters of the Lugano revolution of 14-15 February 1798, leader of the Cisalpine party and a captain. Together with Zaccaria Rè of Sonvico and Stefano (121) he commands the detachment of fifteen patriots who on the night of 15 February 1798 manage to burst into the Albergo svizzero, as far as the rooms of the Helvetic representatives Stockmann and Bumann, and take them prisoner» (<em>Storia della famiglia Riva</em>, vol. II, p. 285)</p>
+</div></details><details class="sez" open><summary><h4>The mission to Bellinzona (13 September 1814)</h4></summary><div class="corpo-sez">
+<p>«By decision of the Municipality of Lugano he goes to Bellinzona on 13 September 1814, with the priest don Filippo Bianchi, a former Capuchin, to induce the Federal Commissioner Col. Sonnenberg and the restored Small Council to set free the detained members of the Provisional Regency, and he succeeds that very evening. He also dissuades Sonnenberg from any act of force that might further excite the population, speaking to him as soldier to soldier» (<em>Storia della famiglia Riva</em>, vol. II, p. 288)</p>
+</div></details><details class="sez" open><summary><h4>His death (2 January 1827)</h4></summary><div class="corpo-sez">
+<p>The following day the Municipality writes to the Council of State: «yesterday evening passed to a better life as a consequence of a stroke of apoplexy Mr Rodolfo Riva, one of the electors of the circle of Lugano, and a candidate proposed by the electoral college for the Grand Council and for the Tribunal of First Instance. In communicating this ill-fated event to the Council of State the Municipality awaits its superior directions so that, should it see fit, the circle may be convened anew in order to proceed to the replacement of the illustrious deceased in his capacity as elector» (<em>Storia della famiglia Riva</em>, vol. II, p. 288)</p>
+</div></details><details class="sez" open><summary><h4>The obituary in the «Gazzetta Ticinese» (7 January 1827)</h4></summary><div class="corpo-sez">
+<p>«He was the recently deceased Most Illustrious Count Rodolfo Riva, President of the Tribunal in his native city, an office which he had exercised for 13 years to universal satisfaction. […] Born in Lugano in the year 1780, and having rapidly completed his humane studies at the renewed college of the Somaschi Fathers of his native city, he undertook to pursue the military career, to which the vivacity of his spirit inclined him; at the age of 17 he received the post of first lieutenant in the first Swiss regiment capitulated with France» (<em>Storia della famiglia Riva</em>, vol. II, p. 293)</p>
+<p>«After finally eleven campaigns and twelve years of assiduous service he was appointed to the command of the general depot of military recruitment at Turin, which he could fulfil only for a short time, since, his health weakened and impaired by the labours under the heavy banners of Mars, he was obliged to ask for his discharge. This having been obtained in the most honourable forms, he returned to his homeland at the age of only 29. […] After the disappearance in the spring of 1825 of an exanthematic eruption, this intrepid soldier, upright citizen and most honest magistrate succumbed to three attacks of apoplexy, the last of which fatally snatched him from the affection of his admirers on 2 January 1827» (<em>Storia della famiglia Riva</em>, vol. II, p. 294)</p>
+</div></details><details class="sez" open><summary><h4>The widow Chiara and the guardianship of the children (1827-1830)</h4></summary><div class="corpo-sez">
+<p>On 10 January 1827 the Municipality, considering provisional the appointment of Messrs Gio. Batta and Pietro Riva as guardians and curators of the minors, resolves to add the widow Chiara as well; on 30 January the municipal councillor Giovanni Morosini is called to replace all three, and on 8 February — Chiara having «claims to assert over the guardianship of Rodolfo's inheritance» — the Municipality confirms Morosini as curator. On 26 July 1827 Chiara complains again because she was not appointed guardian of the children as the law requires; on 19 September the Council of State appoints her curator of the underage daughter Carlotta 131 alone.</p>
+<p>On 28 December 1829 the Municipality denounces her to the Council of State for failing to present the accounts of the minor children; on 3 February 1830, having seen the certificate of the physician Dr Giuseppe Tela confirmed by the physician Dr Leoni (she suffers from a periodic fever), it grants her a new deadline, but on 3 March the accounts are rejected. On 15 March 1830 <a href="R119.html">Giovanni Battista 119</a>, attorney of his nephew and niece Antonio 128 and Marianna 129 — declared of age by deed of Crispino Lurati of 10 November 1829 and sentence of 9 March 1830 —, has a proclamation published enjoining the tenant farmers and debtors of the late Rodolfo not to pay into the hands of the mother and former curator; on 1 April Chiara replies with a counter-proclamation to protect her own dotal and usufruct rights and those of the underage daughter Carlotta.</p>
+<p>In June 1829 Chiara had meanwhile appealed to the Grand Council to oppose the petition of her brother-in-law <a href="R126.html">Pietro 126</a>, who was asking for the sovereign grace of the recognition of a natural son born in 1820 to Rosa Cantù: the Grand Council denies the legitimation. Chiara dies on 2 July 1866.</p>
+</div></details><details class="sez" open><summary><h4><a id="misprints-of-the-number-in-the-book"></a>Misprints of the number in the book</h4></summary><div class="corpo-sez">
+<p>In four places the book designates Rodolfo with the number <strong>122</strong>, which is instead that of his sister <a href="R122.html">Carlotta 122</a>. The misprint is certain: the chapter devoted to him is entitled «123. RODOLFO» (p. 285) and the context is unequivocal each time. In the quotations given in this record the number is left as printed, with the correction in square brackets.</p>
+<ul>
+<li>p. 285: «the Provisional Government places under sequestration the property of Stefano (121) and Rodolfo (122 [<em>recte</em> 123])»</li>
+<li>p. 292: «to all the tenant farmers and debtors of the late Rodolfo (122 [<em>recte</em> 123])»</li>
+<li>p. 300: «Chiara widow of the late Count Rodolfo (122 [<em>recte</em> 123])»</li>
+<li>p. 300: «of the part of the Palazzo in Verla acquired by the heirs of the late Rodolfo (122 [<em>recte</em> 123])»</li>
+</ul>
+<p>On p. 292 the widow too is called «the widow Chiara Riva (122)» and «donna Chiara Riva (122)»: the number of Chiara Riva 306 is <strong>306</strong>; 122 remains Carlotta.</p>
+<p>In the records the number is already the correct one. Still <strong>unresolved</strong>, because the book is not enough to decide them, are the starting date of the presidency of the Tribunal (see Chronology, 1819) and the identity of the «heirs of the late Emilio Riva» (see Estate).</p>
+</div></details></div></details></div></details><details class="sez" open><summary><h2>Documents</h2></summary><div class="corpo-sez">
+<details class="sez" open><summary><h5>Receipt to his brother Giovanni Battista (1809)</h5></summary><div class="corpo-sez">
+<p>Captain Rodolfo declares that he has received from his brother, the Councillor of State <a href="R119.html">Giovanni Battista 119</a>, L. 495 cantonal in settlement of the redemption of his portion of the <em>livello</em> on the estate of the Colombera at Genestrerio, and frees that property in perpetuity from the annual rent. Witnesses Carlo Battaglini and Pietro Riva.</p>
+<figure class="scan"><a href="../../img/II-289.jpg" target="_blank"><img src="../../img/II-289.jpg" loading="lazy" alt=""></a></figure>
+
+<p>Caption in the book: <em>«Receipt of 11 November 1809 from Rodolfo (123) to his brother Gio. Battista (119)»</em> (p. 289)</p>
+<p>Transcription: «Lugano, 11 November 1809. — By the present private writing, which shall have the force of a sworn public Instrument, Citizen Captain Rodolfo Riva, son of the former Count Antonio, brother of Gio: Batta of Lugano, confesses to have had and received from Citizen Councillor of State Gio: Batta Riva his brother the sum of four hundred and ninety-five lire Cantonal, which are in settlement of the redemption price of that portion of <em>livello</em> imposed on the estate of the Colombera, Territory of Genestre[rio], District of Mendrisio, belonging to the aforesaid Councillor of State Citizen Gio: Batta, formerly belonging to his late Father and allotted to the aforesaid Citizen Cap. Rodolfo in the divisions made with his brothers, and consisting in the annual payment of three <em>staia</em> of wheat and four <em>staia</em> of millet, all in accordance with what is prescribed by the law of the Grand Council of this Canton on the redemption of Tithes and <em>Livelli</em>. On payment of the said £. 495 the aforenamed Citizen Cap. Rodolfo has freed, and does free in perpetuity, the said estate of the Colombera from such annual rent, this with the obligation of his person and goods in due form, and under the making good of every damage and expense, […]. — Rodolfo Riva. — Carlo Battaglini Witness. — Pietro Riva Witness»</p>
+</div></details><details class="sez" open><summary><h5>Letter from the Council of State (1818)</h5></summary><div class="corpo-sez">
+<p>The Landamman and Council of State thank Rodolfo, president of the District Tribunal of Lugano, for having conciliated the dispute between the Commune of Sessa and the heirs of the late provost Alberti — the same Sessa towards which his father <a href="R110.html">Antonio Francesco 110</a> held a credit.</p>
+<figure class="scan"><a href="../../img/II-290.jpg" target="_blank"><img src="../../img/II-290.jpg" loading="lazy" alt=""></a></figure>
+
+<p>Caption in the book: <em>«Letter from the Council of State to Rodolfo (123) signed by the landamman Maggi and by the secretary V. Dalberti»</em> (p. 290)</p>
+<p>Transcription: «No. 3240. Bellinzona, 27 February 1818. — The Landamman and Council of State of the Republic and Canton of Ticino. — To the Very Illustrious Mr Rodolfo Riva, President of the District Tribunal of Lugano. — We have learned with pleasure from your letter of the day before yesterday that the dispute agitated between the Commune of Sessa and the Heirs of the late Provost Alberti has been conciliated by your means. Expressing to you our full satisfaction at such a result of your work, we greet you distinctly. — For the Council of State, The Regent Landamman Maggi. — The Secretary of State V. Dalberti»</p></div></details></div></details>
+</article></div>
+<script>try{document.querySelectorAll('.lingue a').forEach(a=>a.addEventListener('click',()=>localStorage.setItem('lang',a.dataset.l)))}catch(e){}</script></body></html>
